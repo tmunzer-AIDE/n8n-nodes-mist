@@ -37,7 +37,9 @@ if (process.argv.includes('--publish')) {
   if (!pkg.homepage?.startsWith('https://')) errors.push('HTTPS homepage');
   const repo=process.env.GITHUB_REPOSITORY;
   if (!repo || pkg.repository?.url!=='git+https://github.com/'+repo+'.git') errors.push('matching GitHub repository');
-  if (process.env.GITHUB_ACTIONS!=='true' || process.env.GITHUB_REF!=='refs/tags/v'+pkg.version ||
-    !process.env.GITHUB_WORKFLOW_REF?.startsWith(repo+'/.github/workflows/publish.yml@refs/tags/v')) errors.push('approved version workflow');
+  const ref = 'refs/tags/v'+pkg.version;
+  if (process.env.GITHUB_ACTIONS!=='true' || process.env.GITHUB_EVENT_NAME!=='push' ||
+    process.env.GITHUB_REF_PROTECTED!=='true' || process.env.GITHUB_REF!==ref ||
+    process.env.GITHUB_WORKFLOW_REF!==repo+'/.github/workflows/publish.yml@'+ref) errors.push('approved version workflow');
   if (errors.length) throw Error('Publication blocked. Missing '+errors.join(', '));
 }

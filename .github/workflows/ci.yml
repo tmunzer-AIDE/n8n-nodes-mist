@@ -1,7 +1,7 @@
 name: Mist candidate
 on:
   push:
-    branches: ["**"]
+    branches: [main]
   pull_request:
   workflow_dispatch:
   workflow_call:
@@ -62,14 +62,18 @@ jobs:
           retention-days: 7
 
   installed:
+    # Keep required check names stable when image versions and digests change.
+    name: installed (${{ matrix.profile }})
     runs-on: ubuntu-latest
     timeout-minutes: 65
     strategy:
       fail-fast: false
       matrix:
-        image:
-          - docker.n8n.io/n8nio/n8n:2.50.19@sha256:c13f3d1f5ee1bc65d38d4f6c9b55119e2a2f358af75d80fa4133281cc418ae45
-          - docker.n8n.io/n8nio/n8n:3.7.5@sha256:ffdb8e7579dc895a636f2454beddc52d2fdb96877b5469f89bc5d0d95b955f67
+        include:
+          - profile: compatibility
+            image: docker.n8n.io/n8nio/n8n:2.50.19@sha256:c13f3d1f5ee1bc65d38d4f6c9b55119e2a2f358af75d80fa4133281cc418ae45
+          - profile: deployment
+            image: docker.n8n.io/n8nio/n8n:3.7.5@sha256:ffdb8e7579dc895a636f2454beddc52d2fdb96877b5469f89bc5d0d95b955f67
     env:
       MIST_TEST_IMAGE: ${{ matrix.image }}
     steps:
@@ -81,6 +85,6 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts && npm run release:pack
       # 2.x is isolated compatibility evidence only. The 3.x deployment must also pass the host dependency gate.
-      - if: startsWith(matrix.image, 'docker.n8n.io/n8nio/n8n:3.')
+      - if: matrix.profile == 'deployment'
         run: npm run release:profile
       - run: npm run release:smoke
