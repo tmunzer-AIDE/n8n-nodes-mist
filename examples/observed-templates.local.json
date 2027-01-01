@@ -1,0 +1,72 @@
+{
+  "name": "Mist — Observed router templates (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:sites",
+        "operation": "createOrgSite",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyMode": "fields",
+        "bodyField_createOrgSite_name": "Example Office",
+        "bodyFields_createOrgSite": {
+          "routertemplate_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000118",
+            "cachedResultName": "router-alpha"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-site-router-template",
+      "name": "Preview Create Site"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview Create Site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

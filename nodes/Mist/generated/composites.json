@@ -1,0 +1,763 @@
+[
+  {
+    "resource": "orgs:webhookDiagnostics",
+    "scope": "orgs",
+    "owner": "org",
+    "read": "getOrgWebhook",
+    "orgInput": "path_org_id",
+    "selectors": [
+      "path_org_id",
+      "path_webhook_id"
+    ],
+    "name": "Webhook Diagnostics",
+    "actions": [
+      {
+        "id": "diagnoseOrgWebhookSetup",
+        "kind": "setup",
+        "source": "getOrgWebhook",
+        "name": "Check Setup",
+        "action": "Organization Webhook Diagnostics: Check Setup"
+      },
+      {
+        "id": "diagnoseOrgWebhookHistory",
+        "kind": "history",
+        "source": "searchOrgWebhooksDeliveries",
+        "name": "Delivery History",
+        "action": "Organization Webhook Diagnostics: Delivery History"
+      },
+      {
+        "id": "diagnoseOrgWebhookCounts",
+        "kind": "counts",
+        "source": "countOrgWebhooksDeliveries",
+        "name": "Delivery Counts",
+        "action": "Organization Webhook Diagnostics: Delivery Counts"
+      },
+      {
+        "id": "diagnoseOrgWebhookPing",
+        "kind": "ping",
+        "source": "pingOrgWebhook",
+        "name": "Send Ping",
+        "action": "Organization Webhook Diagnostics: Send Ping"
+      }
+    ],
+    "inputs": [
+      {
+        "displayName": "Operation",
+        "name": "operation",
+        "type": "options",
+        "noDataExpression": true,
+        "default": "diagnoseOrgWebhookSetup",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ]
+          }
+        },
+        "options": [
+          {
+            "value": "diagnoseOrgWebhookSetup",
+            "name": "Check Setup",
+            "action": "Organization Webhook Diagnostics: Check Setup"
+          },
+          {
+            "value": "diagnoseOrgWebhookHistory",
+            "name": "Delivery History",
+            "action": "Organization Webhook Diagnostics: Delivery History"
+          },
+          {
+            "value": "diagnoseOrgWebhookCounts",
+            "name": "Delivery Counts",
+            "action": "Organization Webhook Diagnostics: Delivery Counts"
+          },
+          {
+            "value": "diagnoseOrgWebhookPing",
+            "name": "Send Ping",
+            "action": "Organization Webhook Diagnostics: Send Ping"
+          }
+        ]
+      },
+      {
+        "displayName": "Organization",
+        "name": "path_org_id",
+        "type": "resourceLocator",
+        "required": true,
+        "default": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "description": "Select the organization that owns this webhook or enter its ID",
+        "modes": [
+          {
+            "displayName": "From List",
+            "name": "list",
+            "type": "list",
+            "typeOptions": {
+              "searchListMethod": "searchOrganizations",
+              "searchable": true
+            }
+          },
+          {
+            "displayName": "By ID",
+            "name": "id",
+            "type": "string",
+            "placeholder": "Uses the credential organization ID when left empty"
+          }
+        ],
+        "typeOptions": {
+          "loadOptionsDependsOn": [
+            "executionMode",
+            "allowLiveLookups"
+          ]
+        },
+        "placeholder": "",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookSetup",
+              "diagnoseOrgWebhookHistory",
+              "diagnoseOrgWebhookCounts",
+              "diagnoseOrgWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "displayName": "Webhook",
+        "name": "path_webhook_id",
+        "type": "resourceLocator",
+        "required": true,
+        "default": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "description": "Search the scoped resource list or enter an ID directly. Expressions and legacy string IDs are supported. Loading lists uses the selected Mist credential.",
+        "modes": [
+          {
+            "displayName": "From List",
+            "name": "list",
+            "type": "list",
+            "typeOptions": {
+              "searchListMethod": "lookup_listOrgWebhooks_webhook_id",
+              "searchable": true
+            }
+          },
+          {
+            "displayName": "By ID",
+            "name": "id",
+            "type": "string",
+            "placeholder": "Webhook ID"
+          }
+        ],
+        "typeOptions": {
+          "loadOptionsDependsOn": [
+            "executionMode",
+            "allowLiveLookups",
+            "path_org_id"
+          ]
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookSetup",
+              "diagnoseOrgWebhookHistory",
+              "diagnoseOrgWebhookCounts",
+              "diagnoseOrgWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "name": "expectedUrl",
+        "displayName": "Expected Trigger URL",
+        "type": "string",
+        "default": "",
+        "required": false,
+        "description": "Exact HTTPS callback of the Mist Trigger",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookSetup"
+            ]
+          }
+        }
+      },
+      {
+        "name": "expectedUrl",
+        "displayName": "Expected Trigger URL",
+        "type": "string",
+        "default": "",
+        "required": true,
+        "description": "Exact HTTPS callback of the Mist Trigger",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "name": "confirmPing",
+        "displayName": "Confirm Ping",
+        "type": "boolean",
+        "default": false,
+        "noDataExpression": true,
+        "description": "Whether to send one ping, which can start a workflow",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookPing"
+            ],
+            "executionMode": [
+              "request"
+            ]
+          }
+        }
+      },
+      {
+        "name": "deliveryTopic",
+        "displayName": "Delivery Topic",
+        "type": "options",
+        "default": "ping",
+        "options": [
+          {
+            "name": "alarms",
+            "value": "alarms"
+          },
+          {
+            "name": "audits",
+            "value": "audits"
+          },
+          {
+            "name": "device-updowns",
+            "value": "device-updowns"
+          },
+          {
+            "name": "occupancy-alerts",
+            "value": "occupancy-alerts"
+          },
+          {
+            "name": "ping",
+            "value": "ping"
+          }
+        ],
+        "description": "Availability depends on the selected Mist cloud",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookHistory",
+              "diagnoseOrgWebhookCounts"
+            ]
+          }
+        }
+      },
+      {
+        "name": "deliveryDuration",
+        "displayName": "Time Range",
+        "type": "options",
+        "default": "1h",
+        "options": [
+          {
+            "name": "Last Hour",
+            "value": "1h"
+          },
+          {
+            "name": "Last 6 Hours",
+            "value": "6h"
+          },
+          {
+            "name": "Last 24 Hours",
+            "value": "24h"
+          }
+        ],
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookHistory",
+              "diagnoseOrgWebhookCounts"
+            ]
+          }
+        }
+      },
+      {
+        "name": "historySize",
+        "displayName": "History Size",
+        "type": "number",
+        "default": 50,
+        "typeOptions": {
+          "minValue": 1,
+          "maxValue": 100,
+          "numberPrecision": 0
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "orgs"
+            ],
+            "resource": [
+              "orgs:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseOrgWebhookHistory"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "resource": "sites:webhookDiagnostics",
+    "scope": "sites",
+    "owner": "site",
+    "read": "getSiteWebhook",
+    "orgInput": "lookupOrgId",
+    "selectors": [
+      "lookupOrgId",
+      "path_site_id",
+      "path_webhook_id"
+    ],
+    "name": "Webhook Diagnostics",
+    "actions": [
+      {
+        "id": "diagnoseSiteWebhookSetup",
+        "kind": "setup",
+        "source": "getSiteWebhook",
+        "name": "Check Setup",
+        "action": "Site Webhook Diagnostics: Check Setup"
+      },
+      {
+        "id": "diagnoseSiteWebhookHistory",
+        "kind": "history",
+        "source": "searchSiteWebhooksDeliveries",
+        "name": "Delivery History",
+        "action": "Site Webhook Diagnostics: Delivery History"
+      },
+      {
+        "id": "diagnoseSiteWebhookCounts",
+        "kind": "counts",
+        "source": "countSiteWebhooksDeliveries",
+        "name": "Delivery Counts",
+        "action": "Site Webhook Diagnostics: Delivery Counts"
+      },
+      {
+        "id": "diagnoseSiteWebhookPing",
+        "kind": "ping",
+        "source": "pingSiteWebhook",
+        "name": "Send Ping",
+        "action": "Site Webhook Diagnostics: Send Ping"
+      }
+    ],
+    "inputs": [
+      {
+        "displayName": "Operation",
+        "name": "operation",
+        "type": "options",
+        "noDataExpression": true,
+        "default": "diagnoseSiteWebhookSetup",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ]
+          }
+        },
+        "options": [
+          {
+            "value": "diagnoseSiteWebhookSetup",
+            "name": "Check Setup",
+            "action": "Site Webhook Diagnostics: Check Setup"
+          },
+          {
+            "value": "diagnoseSiteWebhookHistory",
+            "name": "Delivery History",
+            "action": "Site Webhook Diagnostics: Delivery History"
+          },
+          {
+            "value": "diagnoseSiteWebhookCounts",
+            "name": "Delivery Counts",
+            "action": "Site Webhook Diagnostics: Delivery Counts"
+          },
+          {
+            "value": "diagnoseSiteWebhookPing",
+            "name": "Send Ping",
+            "action": "Site Webhook Diagnostics: Send Ping"
+          }
+        ]
+      },
+      {
+        "displayName": "Organization",
+        "name": "lookupOrgId",
+        "type": "resourceLocator",
+        "required": true,
+        "default": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "description": "Select the organization that owns this webhook or enter its ID",
+        "modes": [
+          {
+            "displayName": "From List",
+            "name": "list",
+            "type": "list",
+            "typeOptions": {
+              "searchListMethod": "searchOrganizations",
+              "searchable": true
+            }
+          },
+          {
+            "displayName": "By ID",
+            "name": "id",
+            "type": "string",
+            "placeholder": "Uses the credential organization when empty"
+          }
+        ],
+        "typeOptions": {
+          "loadOptionsDependsOn": [
+            "executionMode",
+            "allowLiveLookups"
+          ]
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookSetup",
+              "diagnoseSiteWebhookHistory",
+              "diagnoseSiteWebhookCounts",
+              "diagnoseSiteWebhookPing"
+            ]
+          }
+        },
+        "placeholder": ""
+      },
+      {
+        "displayName": "Site",
+        "name": "path_site_id",
+        "type": "resourceLocator",
+        "required": true,
+        "default": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "description": "Search the scoped resource list or enter an ID directly. Expressions and legacy string IDs are supported. Loading lists uses the selected Mist credential.",
+        "modes": [
+          {
+            "displayName": "From List",
+            "name": "list",
+            "type": "list",
+            "typeOptions": {
+              "searchListMethod": "lookup_listOrgSites_site_id",
+              "searchable": true
+            }
+          },
+          {
+            "displayName": "By ID",
+            "name": "id",
+            "type": "string",
+            "placeholder": "Site ID"
+          }
+        ],
+        "typeOptions": {
+          "loadOptionsDependsOn": [
+            "executionMode",
+            "allowLiveLookups",
+            "lookupOrgId"
+          ]
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookSetup",
+              "diagnoseSiteWebhookHistory",
+              "diagnoseSiteWebhookCounts",
+              "diagnoseSiteWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "displayName": "Webhook",
+        "name": "path_webhook_id",
+        "type": "resourceLocator",
+        "required": true,
+        "default": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "description": "Search the scoped resource list or enter an ID directly. Expressions and legacy string IDs are supported. Loading lists uses the selected Mist credential.",
+        "modes": [
+          {
+            "displayName": "From List",
+            "name": "list",
+            "type": "list",
+            "typeOptions": {
+              "searchListMethod": "lookup_listSiteWebhooks_webhook_id",
+              "searchable": true
+            }
+          },
+          {
+            "displayName": "By ID",
+            "name": "id",
+            "type": "string",
+            "placeholder": "Webhook ID"
+          }
+        ],
+        "typeOptions": {
+          "loadOptionsDependsOn": [
+            "executionMode",
+            "allowLiveLookups",
+            "path_site_id"
+          ]
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookSetup",
+              "diagnoseSiteWebhookHistory",
+              "diagnoseSiteWebhookCounts",
+              "diagnoseSiteWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "name": "expectedUrl",
+        "displayName": "Expected Trigger URL",
+        "type": "string",
+        "default": "",
+        "required": false,
+        "description": "Exact HTTPS callback of the Mist Trigger",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookSetup"
+            ]
+          }
+        }
+      },
+      {
+        "name": "expectedUrl",
+        "displayName": "Expected Trigger URL",
+        "type": "string",
+        "default": "",
+        "required": true,
+        "description": "Exact HTTPS callback of the Mist Trigger",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookPing"
+            ]
+          }
+        }
+      },
+      {
+        "name": "confirmPing",
+        "displayName": "Confirm Ping",
+        "type": "boolean",
+        "default": false,
+        "noDataExpression": true,
+        "description": "Whether to send one ping, which can start a workflow",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookPing"
+            ],
+            "executionMode": [
+              "request"
+            ]
+          }
+        }
+      },
+      {
+        "name": "deliveryTopic",
+        "displayName": "Delivery Topic",
+        "type": "options",
+        "default": "ping",
+        "options": [
+          {
+            "name": "alarms",
+            "value": "alarms"
+          },
+          {
+            "name": "audits",
+            "value": "audits"
+          },
+          {
+            "name": "device-updowns",
+            "value": "device-updowns"
+          },
+          {
+            "name": "occupancy-alerts",
+            "value": "occupancy-alerts"
+          },
+          {
+            "name": "ping",
+            "value": "ping"
+          }
+        ],
+        "description": "Availability depends on the selected Mist cloud",
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookHistory",
+              "diagnoseSiteWebhookCounts"
+            ]
+          }
+        }
+      },
+      {
+        "name": "deliveryDuration",
+        "displayName": "Time Range",
+        "type": "options",
+        "default": "1h",
+        "options": [
+          {
+            "name": "Last Hour",
+            "value": "1h"
+          },
+          {
+            "name": "Last 6 Hours",
+            "value": "6h"
+          },
+          {
+            "name": "Last 24 Hours",
+            "value": "24h"
+          }
+        ],
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookHistory",
+              "diagnoseSiteWebhookCounts"
+            ]
+          }
+        }
+      },
+      {
+        "name": "historySize",
+        "displayName": "History Size",
+        "type": "number",
+        "default": 50,
+        "typeOptions": {
+          "minValue": 1,
+          "maxValue": 100,
+          "numberPrecision": 0
+        },
+        "displayOptions": {
+          "show": {
+            "scope": [
+              "sites"
+            ],
+            "resource": [
+              "sites:webhookDiagnostics"
+            ],
+            "operation": [
+              "diagnoseSiteWebhookHistory"
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

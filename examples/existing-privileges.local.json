@@ -1,0 +1,135 @@
+{
+  "name": "Mist — Existing account privileges (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "account",
+        "resource": "account:account",
+        "operation": "updateSelf",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "bodyFields_updateSelf": {
+          "privileges": {
+            "entry": [
+              {
+                "scope": "msp",
+                "role": "read",
+                "_optional": {
+                  "msp_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000000103",
+                    "cachedResultName": "Example MSP"
+                  }
+                }
+              },
+              {
+                "scope": "org",
+                "role": "read",
+                "_optional": {
+                  "org_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000000104",
+                    "cachedResultName": "Synthetic Organization"
+                  }
+                }
+              },
+              {
+                "scope": "orggroup",
+                "role": "read",
+                "_optional": {
+                  "orggroup_ids_selection": {
+                    "selection": {
+                      "ids": [
+                        {
+                          "__rl": true,
+                          "mode": "list",
+                          "value": "00000000-0000-4000-8000-000000000105",
+                          "cachedResultName": "Group One"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "scope": "site",
+                "role": "read",
+                "_optional": {
+                  "site_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000000106",
+                    "cachedResultName": "Paris Office"
+                  }
+                }
+              },
+              {
+                "scope": "sitegroup",
+                "role": "read",
+                "_optional": {
+                  "sitegroup_ids_selection": {
+                    "selection": {
+                      "ids": [
+                        {
+                          "__rl": true,
+                          "mode": "list",
+                          "value": "00000000-0000-4000-8000-000000000107",
+                          "cachedResultName": "group-north"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-self-privileges",
+      "name": "Preview Existing Privileges"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview Existing Privileges",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

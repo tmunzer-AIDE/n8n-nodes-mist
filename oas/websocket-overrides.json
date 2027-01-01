@@ -1,0 +1,30 @@
+{
+  "exclude": {
+    "pcaps": "Packet capture session",
+    "cmd": "Finite command"
+  },
+  "events": {
+    "fwupdate": [
+      "config_devices",
+      "mxedges"
+    ]
+  },
+  "standalone": {
+    "/sites/{site_id}/stats/maps/{map_id}/assets": [
+      "mac",
+      "x",
+      "y"
+    ],
+    "/orgs/{org_id}/insights/summary": [
+      "timestamp",
+      "num_sites"
+    ],
+    "/orgs/{org_id}/otherdevices/sync": [
+      "vendor",
+      "status"
+    ]
+  },
+  "missingNumericCommas": [
+    "site-clients-stats"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Mist — WLAN tunnel sessions (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:security-policies",
+        "operation": "createOrgSecPolicy",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyFields_createOrgSecPolicy": {
+          "wlans": {
+            "entry": [
+              {
+                "ssid": "Staff",
+                "_optional": {
+                  "interface": "wxtunnel",
+                  "wxtunnel_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001561",
+                    "cachedResultName": "Paris Edge"
+                  },
+                  "wxtunnel_remote_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "Tunnel-1-Staff",
+                    "cachedResultName": "Tunnel-1-Staff"
+                  }
+                }
+              },
+              {
+                "ssid": "Guest",
+                "_optional": {
+                  "interface": "wxtunnel",
+                  "wxtunnel_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001562",
+                    "cachedResultName": "Lyon Edge"
+                  },
+                  "wxtunnel_remote_id_selection": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "apmac",
+                    "cachedResultName": "apmac"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-wlan-tunnel-sessions",
+      "name": "Preview WLAN Tunnel Sessions"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview WLAN Tunnel Sessions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

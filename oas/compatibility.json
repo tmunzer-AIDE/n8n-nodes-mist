@@ -1,0 +1,21 @@
+{
+  "readAliases": {
+    "searchSiteDeviceFlowRecords": {
+      "target": "searchSiteDeviceFlows",
+      "resource": "sites:utilities-lan",
+      "path": "/api/v1/sites/{site_id}/devices/{device_id}/flows/search",
+      "queries": ["start","end","limit","sort","src_ip","dst_ip","src_port","dst_port","protocol","state","direction","search_after"]
+    }
+  },
+  "splitForms": {
+    "account_oauth_update": {
+      "original": "account_oauth_config",
+      "alternate": "account_infoblox_update",
+      "path": "app_name",
+      "equals": "infoblox"
+    }
+  },
+  "topicRules": {
+    "webhook": { "permit": "accept", "block": "drop" }
+  }
+}

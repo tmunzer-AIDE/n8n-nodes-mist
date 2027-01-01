@@ -1,0 +1,145 @@
+{
+  "name": "Mist — SDK client recording selectors (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:rfdiags",
+        "operation": "startSiteRecording",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "bodyField_startSiteRecording_name": "Lobby Tablet",
+        "bodyField_startSiteRecording_type": "sdkclient",
+        "bodyFields_startSiteRecording": {
+          "sdkclient_id_selection": {
+            "selection": {
+              "lookupParent": {
+                "__rl": true,
+                "mode": "list",
+                "value": "50000000-0000-4000-8000-000000000028",
+                "cachedResultName": "Lobby Floor"
+              },
+              "id": {
+                "__rl": true,
+                "mode": "list",
+                "value": "00000000-0000-4000-8000-000000000119",
+                "cachedResultName": "Lobby Floor Tablet"
+              }
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-startSiteRecording",
+      "name": "Preview Start Recording"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:rfdiags",
+        "operation": "updateSiteRfdiagRecording",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "bodyField_updateSiteRfdiagRecording_name": "Lobby Tablet",
+        "bodyField_updateSiteRfdiagRecording_type": "sdkclient",
+        "bodyFields_updateSiteRfdiagRecording": {
+          "sdkclient_id_selection": {
+            "selection": {
+              "lookupParent": {
+                "__rl": true,
+                "mode": "list",
+                "value": "50000000-0000-4000-8000-000000000028",
+                "cachedResultName": "Lobby Floor"
+              },
+              "id": {
+                "__rl": true,
+                "mode": "list",
+                "value": "00000000-0000-4000-8000-000000000119",
+                "cachedResultName": "Lobby Floor Tablet"
+              }
+            }
+          }
+        },
+        "path_rfdiag_id": "50000000-0000-4000-8000-000000000025"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "id": "preview-updateSiteRfdiagRecording",
+      "name": "Preview Update Recording"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview Start Recording",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Start Recording": {
+      "main": [
+        [
+          {
+            "node": "Preview Update Recording",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

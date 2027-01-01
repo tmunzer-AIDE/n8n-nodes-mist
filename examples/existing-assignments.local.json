@@ -1,0 +1,445 @@
+{
+  "name": "Mist — Saved assignments (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:details",
+        "operation": "updateSiteInfo",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "bodyField_updateSiteInfo_name": "Paris Office",
+        "bodyFields_updateSiteInfo": {
+          "sitetemplate_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000001",
+            "cachedResultName": "site-template-a"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-updateSiteInfo",
+      "name": "Preview Site Info"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:service-policies",
+        "operation": "updateOrgServicePolicy",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "path_servicepolicy_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000011"
+        },
+        "bodyFields_updateOrgServicePolicy": {
+          "secintel": {
+            "secintelprofile_id_selection": {
+              "__rl": true,
+              "mode": "list",
+              "value": "secintel-a",
+              "cachedResultName": "secintel-a"
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ],
+      "id": "preview-updateOrgServicePolicy",
+      "name": "Preview Org Service Policy"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:gateway-templates",
+        "operation": "updateOrgGatewayTemplate",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "path_gatewaytemplate_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000012"
+        },
+        "bodyField_updateOrgGatewayTemplate_name": "Example",
+        "bodyFields_updateOrgGatewayTemplate": {
+          "service_policies": {
+            "entry": [
+              {
+                "_optional": {
+                  "secintel": {
+                    "secintelprofile_id_selection": {
+                      "__rl": true,
+                      "mode": "list",
+                      "value": "secintel-a",
+                      "cachedResultName": "secintel-a"
+                    }
+                  }
+                }
+              },
+              {
+                "_optional": {
+                  "secintel": {
+                    "secintelprofile_id_selection": {
+                      "__rl": true,
+                      "mode": "list",
+                      "value": "secintel-b",
+                      "cachedResultName": "secintel-b"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        780,
+        0
+      ],
+      "id": "preview-updateOrgGatewayTemplate",
+      "name": "Preview Org Gateway Template"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:device-profiles",
+        "operation": "updateOrgDeviceProfile",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "path_deviceprofile_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000013"
+        },
+        "bodyFields_updateOrgDeviceProfile": {
+          "deviceprofile_gateway": {
+            "entry": {
+              "name": "Example",
+              "type": "gateway",
+              "_optional": {
+                "service_policies": {
+                  "entry": [
+                    {
+                      "_optional": {
+                        "secintel": {
+                          "secintelprofile_id_selection": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "secintel-a",
+                            "cachedResultName": "secintel-a"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "_optional": {
+                        "secintel": {
+                          "secintelprofile_id_selection": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "secintel-b",
+                            "cachedResultName": "secintel-b"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "preview-updateOrgDeviceProfile",
+      "name": "Preview Org Device Profile"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices",
+        "operation": "updateSiteDevice",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000014"
+        },
+        "bodyFields_updateSiteDevice": {
+          "device_gateway": {
+            "service_policies": {
+              "entry": [
+                {
+                  "_optional": {
+                    "secintel": {
+                      "secintelprofile_id_selection": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "secintel-a",
+                        "cachedResultName": "secintel-a"
+                      }
+                    }
+                  }
+                },
+                {
+                  "_optional": {
+                    "secintel": {
+                      "secintelprofile_id_selection": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "secintel-b",
+                        "cachedResultName": "secintel-b"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1300,
+        0
+      ],
+      "id": "preview-updateSiteDevice",
+      "name": "Preview Site Device"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:setting",
+        "operation": "updateSiteSettings",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "bodyFields_updateSiteSettings": {
+          "gateway": {
+            "entry": {
+              "name": "Example",
+              "_optional": {
+                "service_policies": {
+                  "entry": [
+                    {
+                      "_optional": {
+                        "secintel": {
+                          "secintelprofile_id_selection": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "secintel-a",
+                            "cachedResultName": "secintel-a"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "_optional": {
+                        "secintel": {
+                          "secintelprofile_id_selection": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "secintel-b",
+                            "cachedResultName": "secintel-b"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1560,
+        0
+      ],
+      "id": "preview-updateSiteSettings",
+      "name": "Preview Site Settings"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview Site Info",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Site Info": {
+      "main": [
+        [
+          {
+            "node": "Preview Org Service Policy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Org Service Policy": {
+      "main": [
+        [
+          {
+            "node": "Preview Org Gateway Template",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Org Gateway Template": {
+      "main": [
+        [
+          {
+            "node": "Preview Org Device Profile",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Org Device Profile": {
+      "main": [
+        [
+          {
+            "node": "Preview Site Device",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview Site Device": {
+      "main": [
+        [
+          {
+            "node": "Preview Site Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

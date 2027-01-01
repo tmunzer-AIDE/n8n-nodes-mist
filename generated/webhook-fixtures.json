@@ -1,0 +1,698 @@
+[
+  {
+    "topic": "alarms",
+    "events": [
+      {
+        "aps": [
+          "synthetic"
+        ],
+        "bssids": [
+          "020000000001"
+        ],
+        "count": 1,
+        "event_id": "50000000-0000-4000-8000-000000000003",
+        "for_site": false,
+        "id": "50000000-0000-4000-8000-000000000003",
+        "last_seen": 1,
+        "node": "node0",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "ssids": [
+          "synthetic"
+        ],
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "update": false
+      }
+    ]
+  },
+  {
+    "topic": "asset-raw-rssi",
+    "events": [
+      {
+        "ap_loc": [
+          1
+        ],
+        "beam": 1,
+        "device_id": "50000000-0000-4000-8000-000000000003",
+        "ibeacon_major": 1,
+        "ibeacon_minor": 1,
+        "ibeacon_uuid": "50000000-0000-4000-8000-000000000003",
+        "is_asset": false,
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "mfg_company_id": 1,
+        "mfg_data": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "rssi": 1,
+        "service_packets": [
+          {
+            "service_data": "synthetic",
+            "service_uuid": "synthetic"
+          }
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "audits",
+    "events": [
+      {
+        "admin_id": "50000000-0000-4000-8000-000000000003",
+        "admin_name": "synthetic",
+        "after": {},
+        "before": {},
+        "device_id": "50000000-0000-4000-8000-000000000003",
+        "for_site": false,
+        "id": "50000000-0000-4000-8000-000000000003",
+        "message": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "src_ip": "192.0.2.1",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "client-info",
+    "events": [
+      {
+        "hostname": "synthetic",
+        "ip": "192.0.2.1",
+        "mac": "020000000001",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "client-join",
+    "events": [
+      {
+        "ap": "synthetic",
+        "ap_name": "synthetic",
+        "band": "synthetic",
+        "bssid": "020000000001",
+        "connect": 1,
+        "connect_float": 1,
+        "mac": "020000000001",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "rssi": 1,
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "site_name": "synthetic",
+        "ssid": "synthetic",
+        "timestamp": 1700000000,
+        "version": 1,
+        "wlan_id": "50000000-0000-4000-8000-000000000003"
+      }
+    ]
+  },
+  {
+    "topic": "client-latency",
+    "events": [
+      {
+        "avg_auth": 1,
+        "avg_dhcp": 1,
+        "avg_dns": 1,
+        "max_auth": 1,
+        "max_dhcp": 1,
+        "max_dns": 1,
+        "min_auth": 1,
+        "min_dhcp": 1,
+        "min_dns": 1,
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "client-sessions",
+    "events": [
+      {
+        "ap": "synthetic",
+        "ap_name": "synthetic",
+        "band": "synthetic",
+        "bssid": "020000000001",
+        "client_family": "synthetic",
+        "client_manufacture": "synthetic",
+        "client_model": "synthetic",
+        "client_os": "synthetic",
+        "connect": 1,
+        "connect_float": 1,
+        "disconnect": 1,
+        "disconnect_float": 1,
+        "duration": 1,
+        "mac": "020000000001",
+        "next_ap": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "rssi": 1,
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "site_name": "synthetic",
+        "ssid": "synthetic",
+        "termination_reason": 1,
+        "timestamp": 1700000000,
+        "version": 1,
+        "wlan_id": "50000000-0000-4000-8000-000000000003"
+      }
+    ]
+  },
+  {
+    "topic": "device-events",
+    "events": [
+      {
+        "ap": "synthetic",
+        "ap_name": "synthetic",
+        "apfw": "synthetic",
+        "audit_id": "50000000-0000-4000-8000-000000000003",
+        "bandwidth": 1,
+        "channel": 1,
+        "chassis_mac": "020000000001",
+        "count": 1,
+        "device_name": "synthetic",
+        "device_type": "ap",
+        "ev_type": "notice",
+        "ext_ip": "192.0.2.1",
+        "job_id": "50000000-0000-4000-8000-000000000003",
+        "mac": "020000000001",
+        "model": "synthetic",
+        "node": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "port_id": "synthetic",
+        "power": 1,
+        "pre_bandwidth": 1,
+        "pre_channel": 1,
+        "pre_power": 1,
+        "pre_usage": 1,
+        "reason": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "site_name": "synthetic",
+        "status": "synthetic",
+        "template_id": "50000000-0000-4000-8000-000000000003",
+        "text": "synthetic",
+        "timestamp": 1700000000,
+        "tunnel_name": "synthetic",
+        "type": "synthetic",
+        "usage": 1,
+        "version": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "device-updowns",
+    "events": [
+      {
+        "ap": "synthetic",
+        "ap_name": "synthetic",
+        "for_site": false,
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "site_name": "synthetic",
+        "timestamp": 1700000000,
+        "type": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "discovered-raw-rssi",
+    "events": [
+      {
+        "ap_loc": [
+          1
+        ],
+        "beam": 1,
+        "device_id": "50000000-0000-4000-8000-000000000003",
+        "ibeacon_major": 1,
+        "ibeacon_minor": 1,
+        "ibeacon_uuid": "50000000-0000-4000-8000-000000000003",
+        "is_asset": false,
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "mfg_company_id": "synthetic",
+        "mfg_data": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "rssi": 1,
+        "service_packets": [
+          {
+            "service_data": "synthetic",
+            "service_uuid": "synthetic"
+          }
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "guest-authorizations",
+    "events": [
+      {
+        "ap": "synthetic",
+        "auth_method": "synthetic",
+        "authorized_expiring_time": 1,
+        "authorized_time": 1,
+        "carrier": "synthetic",
+        "client": "synthetic",
+        "company": "synthetic",
+        "email": "demo@example.invalid",
+        "field1": "synthetic",
+        "field2": "synthetic",
+        "field3": "synthetic",
+        "field4": "synthetic",
+        "mobile": "synthetic",
+        "name": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "sms_gateway": "synthetic",
+        "sponsor_email": "demo@example.invalid",
+        "ssid": "synthetic",
+        "wlan_id": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "location",
+    "events": [
+      {
+        "battery_voltage": 1,
+        "eddystone_uid_instance": "synthetic",
+        "eddystone_uid_namespace": "synthetic",
+        "eddystone_url_url": "synthetic",
+        "ibeacon_major": 1,
+        "ibeacon_minor": 1,
+        "ibeacon_uuid": "50000000-0000-4000-8000-000000000003",
+        "id": "50000000-0000-4000-8000-000000000003",
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "mfg_company_id": 1,
+        "mfg_data": "synthetic",
+        "name": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "wifi_beacon_extended_info": [
+          {
+            "frame_ctrl": 1,
+            "payload": "synthetic",
+            "seq_ctrl": 1
+          }
+        ],
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "location-asset",
+    "events": [
+      {
+        "battery_voltage": 1,
+        "eddystone_uid_instance": "synthetic",
+        "eddystone_uid_namespace": "synthetic",
+        "eddystone_url_url": "synthetic",
+        "ibeacon_major": 1,
+        "ibeacon_minor": 1,
+        "ibeacon_uuid": "50000000-0000-4000-8000-000000000003",
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "mfg_company_id": 1,
+        "mfg_data": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "location-centrak",
+    "events": [
+      {
+        "mac": "020000000001",
+        "map_id": "synthetic",
+        "mfg_company_id": 1,
+        "mfg_data": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "wifi",
+        "wifi_beacon_extended_info": [
+          {
+            "frame_ctrl": 1,
+            "payload": "synthetic",
+            "seq_ctrl": 1
+          }
+        ],
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "location-client",
+    "events": [
+      {
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "wifi_beacon_extended_info": [
+          {
+            "frame_ctrl": 1,
+            "payload": "synthetic",
+            "seq_ctrl": 1
+          }
+        ],
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "location-sdk",
+    "events": [
+      {
+        "id": "50000000-0000-4000-8000-000000000003",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "name": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "location-unclient",
+    "events": [
+      {
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "wifi_beacon_extended_info": [
+          {
+            "frame_ctrl": 1,
+            "payload": "synthetic",
+            "seq_ctrl": 1
+          }
+        ],
+        "x": 1,
+        "y": 1
+      }
+    ]
+  },
+  {
+    "topic": "minis-application",
+    "events": [
+      {
+        "device_mac": "020000000001",
+        "ip": "192.0.2.1",
+        "latency": 1,
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "probe_name": "synthetic",
+        "probe_type": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "src_ip": "192.0.2.1",
+        "success": false,
+        "test_type": "application",
+        "timestamp": 1700000000,
+        "vlan": 1
+      }
+    ]
+  },
+  {
+    "topic": "minis-reachability",
+    "events": [
+      {
+        "avg_latency": 1,
+        "device_mac": "020000000001",
+        "loss_percentage": 1,
+        "max_latency": 1,
+        "min_latency": 1,
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "probe_name": "synthetic",
+        "probe_target": "synthetic",
+        "probe_type": "synthetic",
+        "protocol": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "test_type": "synthetic",
+        "timestamp": 1700000000,
+        "vlan": 1
+      }
+    ]
+  },
+  {
+    "topic": "mxedge-events",
+    "events": [
+      {
+        "audit_id": "50000000-0000-4000-8000-000000000003",
+        "component": "synthetic",
+        "device_id": "50000000-0000-4000-8000-000000000003",
+        "device_type": "synthetic",
+        "from_version": "synthetic",
+        "mac": "020000000001",
+        "mxcluster_id": "synthetic",
+        "mxedge_id": "synthetic",
+        "mxedge_name": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "package": "synthetic",
+        "service": "synthetic",
+        "severity": "normal",
+        "sys_info.usage": {
+          "resource": "synthetic",
+          "severity": "normal"
+        },
+        "text": "synthetic",
+        "timestamp": 1700000000,
+        "to_version": "synthetic",
+        "type": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "nac-accounting",
+    "events": [
+      {
+        "ap": "synthetic",
+        "auth_type": "cert",
+        "bssid": "020000000001",
+        "client_ip": "192.0.2.1",
+        "client_type": "synthetic",
+        "mac": "020000000001",
+        "nas_vendor": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "rx_pkts": 1,
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "ssid": "synthetic",
+        "timestamp": 1700000000,
+        "tx_pkts": 1,
+        "type": "synthetic",
+        "username": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "nac-events",
+    "events": [
+      {
+        "ap": "synthetic",
+        "auth_type": "cert",
+        "bssid": "020000000001",
+        "client_type": "wireless",
+        "device_mac": "020000000001",
+        "dryrun_nacrule_id": "50000000-0000-4000-8000-000000000003",
+        "dryrun_nacrule_matched": false,
+        "idp_id": "50000000-0000-4000-8000-000000000003",
+        "idp_role": [
+          "synthetic"
+        ],
+        "idp_username": "synthetic",
+        "mac": "020000000001",
+        "mxedge_id": "synthetic",
+        "nacrule_id": "50000000-0000-4000-8000-000000000003",
+        "nacrule_matched": false,
+        "nas_vendor": "synthetic",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "port_id": "synthetic",
+        "port_type": "wireless",
+        "random_mac": "true",
+        "resp_attrs": [
+          "synthetic"
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "ssid": "synthetic",
+        "timestamp": 1700000000,
+        "type": "synthetic",
+        "usermac_label": [
+          "020000000001"
+        ],
+        "username": "synthetic",
+        "vlan": "synthetic",
+        "vlan_source": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "occupancy-alerts",
+    "events": [
+      {
+        "alert_events": [
+          {
+            "current_occupancy": 1,
+            "map_id": "50000000-0000-4000-8000-000000000003",
+            "occupancy_limit": 1,
+            "org_id": "50000000-0000-4000-8000-000000000001",
+            "timestamp": 1700000000,
+            "type": "COMPLIANCE-OK",
+            "zone_id": "50000000-0000-4000-8000-000000000003",
+            "zone_name": "synthetic"
+          }
+        ],
+        "for_site": false,
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "site_name": "synthetic"
+      }
+    ]
+  },
+  {
+    "topic": "ping",
+    "events": [
+      {
+        "id": "50000000-0000-4000-8000-000000000003",
+        "name": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "rssizone",
+    "events": [
+      {
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "rssizone_id": "50000000-0000-4000-8000-000000000003",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "trigger": "enter",
+        "type": "asset"
+      }
+    ]
+  },
+  {
+    "topic": "sdkclient-scan-data",
+    "events": [
+      {
+        "connection_ap": "synthetic",
+        "connection_band": "synthetic",
+        "connection_bssid": "020000000001",
+        "connection_channel": 1,
+        "connection_rssi": 1,
+        "last_seen": 1,
+        "mac": "020000000001",
+        "scan_data": [
+          {
+            "ap": "synthetic",
+            "band": "2.4",
+            "bssid": "020000000001",
+            "channel": 1,
+            "rssi": 1,
+            "ssid": "synthetic",
+            "timestamp": 1700000000
+          }
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002"
+      }
+    ]
+  },
+  {
+    "topic": "site-sle",
+    "events": [
+      {
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "sle": {
+          "ap-availability": 1,
+          "successful-connect": 1,
+          "time-to-connect": 1
+        },
+        "timestamp": 1700000000
+      }
+    ]
+  },
+  {
+    "topic": "wifi-conn-raw",
+    "events": [
+      {
+        "ap_id": "synthetic",
+        "ap_loc": [
+          1
+        ],
+        "client_id": "synthetic",
+        "connected_site": false,
+        "extended_info_list": [
+          {
+            "frame_ctrl": 1,
+            "payload": "synthetic",
+            "sequence_ctrl": 1
+          }
+        ],
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "packets": [
+          {
+            "band": "synthetic",
+            "rssi": 1
+          }
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002"
+      }
+    ]
+  },
+  {
+    "topic": "wifi-unconn-raw",
+    "events": [
+      {
+        "ap_id": "synthetic",
+        "ap_loc": [
+          1
+        ],
+        "client_id": "synthetic",
+        "connected_site": false,
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "org_id": "50000000-0000-4000-8000-000000000001",
+        "packets": [
+          {
+            "band": "synthetic",
+            "rssi": 1
+          }
+        ],
+        "site_id": "50000000-0000-4000-8000-000000000002"
+      }
+    ]
+  },
+  {
+    "topic": "zone",
+    "events": [
+      {
+        "asset_id": "50000000-0000-4000-8000-000000000003",
+        "id": "50000000-0000-4000-8000-000000000003",
+        "mac": "020000000001",
+        "map_id": "50000000-0000-4000-8000-000000000003",
+        "name": "synthetic",
+        "site_id": "50000000-0000-4000-8000-000000000002",
+        "timestamp": 1700000000,
+        "trigger": "enter",
+        "type": "asset",
+        "zone_id": "50000000-0000-4000-8000-000000000003"
+      }
+    ]
+  }
+]

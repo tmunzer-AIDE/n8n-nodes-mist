@@ -1,0 +1,196 @@
+{
+  "name": "Mist object references — templates, map stacks and sites",
+  "nodes": [
+    {
+      "id": "references-v7-trigger",
+      "name": "When clicking Execute workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        100
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "references-v7-templates",
+      "name": "Preview Site Templates",
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        280,
+        -120
+      ],
+      "parameters": {
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "scope": "sites",
+        "resource": "sites:details",
+        "operation": "updateSiteInfo",
+        "lookupOrgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "bodyMode": "fields",
+        "bodyField_updateSiteInfo_name": "Paris Office",
+        "bodyFields_updateSiteInfo": {
+          "networktemplate_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000117",
+            "cachedResultName": "Branch Switching"
+          },
+          "rftemplate_id_selection": {
+            "__rl": true,
+            "mode": "id",
+            "value": "={{ null }}"
+          },
+          "sitegroup_ids_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "00000000-0000-4000-8000-000000000101",
+                  "cachedResultName": "France"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      }
+    },
+    {
+      "id": "references-v7-maps",
+      "name": "Read Maps in Selected Stack",
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        280,
+        100
+      ],
+      "parameters": {
+        "executionMode": "request",
+        "allowLiveLookups": true,
+        "scope": "sites",
+        "resource": "sites:maps",
+        "operation": "listSiteMaps",
+        "lookupOrgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "returnAll": true,
+        "apiFilters": {
+          "mapstack_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "50000000-0000-4000-8000-000000000031",
+            "cachedResultName": "Headquarters"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      }
+    },
+    {
+      "id": "references-v7-stats",
+      "name": "Preview Multi-site Device Stats",
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        280,
+        320
+      ],
+      "parameters": {
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "scope": "orgs",
+        "resource": "orgs:stats-devices",
+        "operation": "listOrgDevicesStats",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "queryParameters": {
+          "site_id_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "50000000-0000-4000-8000-000000000001",
+                  "cachedResultName": "Paris Office"
+                },
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "50000000-0000-4000-8000-000000000002",
+                  "cachedResultName": "Lyon Office"
+                }
+              ]
+            }
+          },
+          "type": "all"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview Site Templates",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Read Maps in Selected Stack",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Preview Multi-site Device Stats",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,86 @@
+{
+  "org": {
+    "list": "listOrgWebhooks",
+    "create": "createOrgWebhook",
+    "read": "getOrgWebhook",
+    "remove": "deleteOrgWebhook",
+    "diagnostics": {
+      "ping": "pingOrgWebhook",
+      "history": "searchOrgWebhooksDeliveries",
+      "counts": "countOrgWebhooksDeliveries",
+      "topics": [
+        "alarms",
+        "audits",
+        "device-updowns",
+        "occupancy-alerts",
+        "ping"
+      ],
+      "statuses": [
+        "failure",
+        "success"
+      ]
+    },
+    "topics": [
+      "alarms",
+      "audits",
+      "client-info",
+      "client-join",
+      "client-sessions",
+      "device-events",
+      "device-updowns",
+      "mxedge-events"
+    ]
+  },
+  "site": {
+    "list": "listSiteWebhooks",
+    "create": "createSiteWebhook",
+    "read": "getSiteWebhook",
+    "remove": "deleteSiteWebhook",
+    "owner": "getSiteInfo",
+    "diagnostics": {
+      "ping": "pingSiteWebhook",
+      "history": "searchSiteWebhooksDeliveries",
+      "counts": "countSiteWebhooksDeliveries",
+      "topics": [
+        "alarms",
+        "audits",
+        "device-updowns",
+        "occupancy-alerts",
+        "ping"
+      ],
+      "statuses": [
+        "failure",
+        "success"
+      ]
+    },
+    "topics": [
+      "alarms",
+      "audits",
+      "client-info",
+      "client-join",
+      "client-sessions",
+      "device-events",
+      "device-updowns",
+      "mxedge-events",
+      "client-latency",
+      "guest-authorizations",
+      "occupancy-alerts",
+      "sdkclient-scan-data",
+      "location",
+      "location-asset",
+      "location-centrak",
+      "location-client",
+      "location-sdk",
+      "location-unclient"
+    ],
+    "exclusive": [
+      "location",
+      "location-asset",
+      "location-centrak",
+      "location-client",
+      "location-sdk",
+      "location-unclient"
+    ]
+  },
+  "capabilities": "listWebhookTopics"
+}

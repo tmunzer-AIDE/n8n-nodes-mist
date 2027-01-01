@@ -1,0 +1,13 @@
+{
+  "journals": 1,
+  "parents": 1,
+  "maps": 1,
+  "records": {
+    "listSiteZones": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    }
+  }
+}

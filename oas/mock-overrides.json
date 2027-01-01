@@ -1,0 +1,67 @@
+{
+  "operations": {
+    "enableOrgE911Report": { "status": "scheduled", "reason": "Enabling schedules generation before a file is available." },
+    "disableOrgE911Report": { "status": "disabled", "reason": "Disabled reports have no available download." },
+    "getOrgE911Report": { "status": "disabled", "reason": "Use a stateless disabled report until an available report is simulated." },
+    "getOrgSitesSle": { "example": "Wi-Fi SLE", "reason": "Use a documented Wi-Fi variant and retain the whole SLE object, including its nested results." },
+    "exportSiteDevices": { "fileName": "devices.csv", "mimeType": "text/csv", "reason": "CSV export documented as a generic octet stream." },
+    "downloadOrgSamlMetadata": { "fileName": "metadata.xml", "mimeType": "application/xml", "reason": "SAML metadata download." },
+    "downloadOrgNacPortalSamlMetadata": { "fileName": "metadata.xml", "mimeType": "application/xml", "reason": "SAML metadata download." },
+    "downloadMspSamlMetadata": { "fileName": "metadata.xml", "mimeType": "application/xml", "reason": "SAML metadata download." }
+  },
+  "policies": {
+    "deviceMac": {
+      "methods": ["GET"], "responses": ["response_msp_inventory_device", "stats_device_other"],
+      "reason": "The terminal device MAC identifies only the top-level mac."
+    },
+    "recording": {
+      "methods": ["GET", "POST", "PUT"], "responses": ["rf_diag_info"],
+      "maxDuration": 120,
+      "reason": "One recording per response. Use the response duration cap of 120 seconds despite the 180-second request maximum."
+    },
+    "automation": {
+      "methods": ["POST"], "responses": ["response_autoplacement", "response_auto_orientation", "response_auto_map_assignment"],
+      "reason": "Simulate validation without starting a dry run. Key per-device results by validated AP MACs."
+    },
+    "assignment": {
+      "methods": ["POST"], "responses": ["response_auto_map_assignment_apply", "response_auto_map_assignment_clear", "response_set_devices_map"],
+      "targets": ["accepted_maps", "rejected_maps", "moved"],
+      "reason": "Simulate success for all submitted IDs. Empty map selections stand for all synthetic pending assignments."
+    },
+    "batch": {
+      "methods": ["PUT"], "responses": ["user_macs_update"], "example": "Sync",
+      "reason": "Use the synchronous success shape. The operation explicitly requires each user MAC ID despite its read-only schema."
+    },
+    "pins": {
+      "methods": ["PUT"], "responses": ["device_iot_config"], "pinSchema": "ap_iot", "outputSchema": "ap_iot_output",
+      "reason": "Allow only documented output pins with integer states zero or one."
+    },
+    "labels": {
+      "methods": ["POST"], "responses": ["response_pcap_bucket_config", "account_jse_info"],
+      "formats": { "bucket": "bucket", "cloud_name": "hostname" },
+      "reason": "Project only the validated bucket or cloud hostname. Ignore account and credential fields."
+    },
+    "network": {
+      "methods": ["PUT"], "responses": ["skyatp_list"],
+      "formats": { "domains": "hostname", "ip": "address" },
+      "reason": "Return validated network values only, excluding comments and unknown fields."
+    },
+    "feedback": {
+      "methods": ["POST"], "responses": ["marvis_config_feedback_response"],
+      "reason": "Project only the enum type into feedback_type. Ignore the submitted note."
+    },
+    "tickets": {
+      "methods": ["GET"], "responses": ["tickets"], "timestamp": "created_at",
+      "reason": "Filter synthetic tickets by creation time in epoch seconds, with a fixed sample clock."
+    },
+    "privileges": {
+      "methods": ["GET"], "responses": ["admins"],
+      "reason": "Bind only a matching synthetic privilege scope. Listing alone never establishes a grant."
+    },
+    "profiles": {
+      "methods": ["GET"], "responses": ["deviceprofiles"], "suffix": "/derived",
+      "localTypes": ["ap", "switch"],
+      "reason": "Model AP and switch examples as local and the gateway example as inherited."
+    }
+  }
+}

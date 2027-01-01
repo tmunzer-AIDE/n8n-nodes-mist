@@ -1,0 +1,478 @@
+{
+  "getOrgInventory": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "getSiteAssetsOfInterest": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "getSiteWirelessClientsStatsByMap": {
+    "rows": 0,
+    "body": "array",
+    "page": null,
+    "size": null,
+    "total": null
+  },
+  "listOrgAlarmTemplates": {
+    "rows": 1,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 1
+  },
+  "listOrgAntivirusProfiles": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgApsMacs": {
+    "rows": 0,
+    "body": "array",
+    "page": null,
+    "size": null,
+    "total": null
+  },
+  "listOrgAptemplates": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgAssetFilters": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgAssets": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgAssetsStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgDeviceProfiles": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgDevicesStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgEvpnTopologies": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgGatewayTemplates": {
+    "rows": 2,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 2,
+    "forced": {
+      "size": 1,
+      "allPages": 2,
+      "limit": 1,
+      "limitPages": 1,
+      "ordered": true
+    }
+  },
+  "listOrgIdpProfiles": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgMxEdges": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgMxEdgesStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgMxTunnels": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgNacRules": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgNacTags": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgNetworks": {
+    "rows": 3,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 3,
+    "forced": {
+      "size": 1,
+      "allPages": 3,
+      "limit": 2,
+      "limitPages": 2,
+      "ordered": true
+    }
+  },
+  "listOrgNetworkTemplates": {
+    "rows": 2,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 2,
+    "forced": {
+      "size": 1,
+      "allPages": 2,
+      "limit": 1,
+      "limitPages": 1,
+      "ordered": true
+    }
+  },
+  "listOrgOtherDevices": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgRfTemplates": {
+    "rows": 1,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 1
+  },
+  "listOrgSecIntelProfiles": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgSecurityZones": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgServicePolicies": {
+    "rows": 2,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 2,
+    "forced": {
+      "size": 1,
+      "allPages": 2,
+      "limit": 1,
+      "limitPages": 1,
+      "ordered": true
+    }
+  },
+  "listOrgServices": {
+    "rows": 4,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 4,
+    "forced": {
+      "size": 1,
+      "allPages": 4,
+      "limit": 3,
+      "limitPages": 3,
+      "ordered": true
+    }
+  },
+  "listOrgSiteGroups": {
+    "rows": 2,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 2,
+    "forced": {
+      "size": 1,
+      "allPages": 2,
+      "limit": 1,
+      "limitPages": 1,
+      "ordered": true
+    }
+  },
+  "listOrgSites": {
+    "rows": 6,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 6,
+    "forced": {
+      "size": 2,
+      "allPages": 3,
+      "limit": 5,
+      "limitPages": 3,
+      "ordered": true
+    }
+  },
+  "listOrgSiteStats": {
+    "rows": 6,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 6,
+    "forced": {
+      "size": 2,
+      "allPages": 3,
+      "limit": 5,
+      "limitPages": 3,
+      "ordered": true
+    }
+  },
+  "listOrgSiteTemplates": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgTemplates": {
+    "rows": 1,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 1
+  },
+  "listOrgVpns": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgWlans": {
+    "rows": 2,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 2,
+    "forced": {
+      "size": 1,
+      "allPages": 2,
+      "limit": 1,
+      "limitPages": 1,
+      "ordered": true
+    }
+  },
+  "listOrgWxRules": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgWxTags": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listOrgZonePolicies": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteAAMWProfilesDerived": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteAntivirusProfilesDerived": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteAssetFilters": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteAssets": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteAssetsStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteBeacons": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteDevices": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteDevicesStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteDiscoveredAssets": {
+    "rows": 0,
+    "body": "zeroBytes",
+    "page": null,
+    "size": null,
+    "total": null
+  },
+  "listSiteEvpnTopologies": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteIdpProfilesDerived": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteMaps": {
+    "rows": 1,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 1
+  },
+  "listSiteMapStacks": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteMxEdgesStats": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteOtherDevices": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteRssiZones": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteVBeacons": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteWlans": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteWxRules": {
+    "rows": 1,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 1
+  },
+  "listSiteWxTags": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  },
+  "listSiteZones": {
+    "rows": 0,
+    "body": "array",
+    "page": 1,
+    "size": 100,
+    "total": 0
+  }
+}

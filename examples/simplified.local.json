@@ -1,0 +1,145 @@
+{
+  "name": "Mist Simplified — Site Settings and WLAN",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "executionMode": "preview",
+        "allowLiveLookups": false,
+        "scope": "sites",
+        "resource": "sites:wlans",
+        "operation": "updateSiteWlan",
+        "lookupOrgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "path_wlan_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000007",
+          "cachedResultName": "Corporate Wi-Fi"
+        },
+        "bodyMode": "fields",
+        "bodyField_updateSiteWlan_ssid": "Example Wi-Fi",
+        "bodyFields_updateSiteWlan": {
+          "auth": {
+            "entry": {
+              "type": "open",
+              "_optional": {
+                "eap_reauth": false
+              }
+            }
+          },
+          "auth_servers": {
+            "entry": [
+              {
+                "host": "radius.example.test",
+                "secret": "synthetic-secret",
+                "_optional": {
+                  "port": "1812"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "body-fields-wlan",
+      "name": "Preview WLAN Fields"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:setting",
+        "operation": "updateSiteSettings",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "bodyMode": "fields",
+        "bodyFields_updateSiteSettings": {
+          "led": {
+            "brightness": 0,
+            "enabled": false
+          },
+          "auto_upgrade": {
+            "enabled": false,
+            "day_of_week": "mon"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "id": "nested-settings",
+      "name": "Preview Site Settings"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview WLAN Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview WLAN Fields": {
+      "main": [
+        [
+          {
+            "node": "Preview Site Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,43 @@
+{
+  "inventoryPaths": {
+    "fpc0_mac": {
+      "route": "installer/orgs/{org_id}/devices/{fpc0_mac}/vc",
+      "type": "switch",
+      "includeMembers": "vc",
+      "membership": "vc_mac",
+      "roleField": "chassis_mac",
+      "standalone": { "methods": ["POST"], "field": "mac", "require": "site_id", "exclude": ["chassis_serial"] },
+      "existing": { "methods": ["GET", "PUT"] }
+    }
+  },
+  "pathPolicies": [
+    { "scope":"sites", "routes":["anomaly/device"], "parameter":"device_mac", "sources":["listSiteDevices"], "field":"mac", "types":["all"] },
+    { "scope":"sites", "routes":["insights/device"], "parameter":"device_mac", "sources":["listSiteDevices"], "field":"mac", "types":["ap"], "metricEntity":"ap" },
+    { "scope":"sites", "routes":["insights/switch"], "parameter":"device_mac", "sources":["listSiteDevices"], "field":"mac", "types":["switch"] },
+    { "scope":"sites", "routes":["insights/mxedge"], "parameter":"device_mac", "sources":["listSiteMxEdges"], "field":"mac" },
+    { "scope":"orgs", "routes":["stats/otherdevices"], "parameter":"device_mac", "sources":["listOrgOtherDevices"], "field":"mac" },
+    { "scope":"sites", "routes":["anomaly/client","insights/client"], "parameter":"client_mac", "sources":["searchSiteWirelessClients","searchSiteWiredClients"], "field":"mac", "observed":true },
+    { "scope":"sites", "routes":["stats/clients"], "parameter":"client_mac", "sources":["listSiteWirelessClientsStats"], "field":"mac", "wired":true, "observed":true },
+    { "scope":"sites", "routes":["stats/calls/client"], "parameter":"client_mac", "sources":["searchSiteCalls"], "field":"mac", "observed":true },
+    { "scope":"sites", "routes":["rogues"], "parameter":"rogue_bssid", "sources":["listSiteRogueAPs"], "field":"bssid", "types":["honeypot","lan","spoof"], "observed":true },
+    { "scope":"orgs", "routes":["insights/marvisclient"], "parameter":"marvisclient_id", "sources":["searchOrgMarvisClientsStats"], "field":"device_id", "observed":true },
+    { "scope":"sites", "routes":["mxtunnels"], "parameter":"mxtunnel_id", "sources":["listOrgMxTunnels"], "field":"id", "siteOwned":true },
+    { "scope":"sites", "routes":["stats/sdkclients"], "parameter":"sdkclient_id", "sources":["getSiteSdkStatsByMap"], "field":"id", "map":true, "observed":true, "chainFrom":["orgs"] }
+  ],
+  "filteredResources": {
+    "ssr_id": {
+      "collection": "devices",
+      "type": "gateway",
+      "statisticsSource": "listOrgDevicesStats",
+      "modelFilter": { "source": "listDeviceModels", "capability": "t128_device" }
+    },
+    "ap_id": { "collection": "devices", "type": "ap", "statisticsSource": "listOrgDevicesStats" }
+  },
+  "fallbacks": {
+    "device_id": { "operationId": "listSiteDevices", "parents": ["site_id"] },
+    "map_id": { "operationId": "listSiteMaps", "parents": ["site_id"] },
+    "mxedge_id": { "operationId": "listOrgMxEdges", "parents": ["org_id"] },
+    "asset_id": { "operationId": "listSiteAssets", "parents": ["site_id"] },
+    "wlan_id": { "operationId": "listSiteWlans", "parents": ["site_id"] }
+  }
+}

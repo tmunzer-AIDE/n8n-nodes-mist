@@ -1,0 +1,8 @@
+{
+  "disposableCreates": {"createOrgSiteGroup":"deleteOrgSiteGroup"},
+  "deferredPagination": {
+    "listSiteMxEdges": {"review": "emptyInventory", "reason": "Only after a fresh complete empty parent inventory and verified site ownership."},
+    "searchOrgUserMacs": {"review": "prerequisite", "reason": "Dedicated synthetic records and an approved exact MAC filter."}
+  },
+  "sensitiveReads": []
+}

@@ -1,0 +1,3053 @@
+[
+  {
+    "operation": "activateSdkInvite",
+    "location": "body",
+    "field": "device_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "Activation identifier supplied by the registering device",
+    "disposition": "manual"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_jamf_config.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_vmware_config.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_mobicontrol_config.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_zdx_config.key_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_zdx_config.zdx_org_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_crowdstrike_config.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_crowdstrike_config.customer_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_prisma_config.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "location": "body",
+    "field": "account_prisma_config.tsg_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "clearSiteDeviceMacTable",
+    "location": "body",
+    "field": "port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "Port statistics cannot establish the intended MAC clearing scope.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "clearSiteDeviceMacTable",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "clearSiteDeviceSession",
+    "location": "body",
+    "field": "session_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "Transient live device session",
+    "disposition": "value"
+  },
+  {
+    "operation": "clearSiteSsrArpCache",
+    "location": "body",
+    "field": "port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "No verified mapping to the target ARP interface and HA node.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createInstallerMap",
+    "location": "body",
+    "field": "wayfinding.micello.default_level_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createInstallerMap",
+    "location": "body",
+    "field": "wayfinding.micello.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "createInstallerVirtualChassis",
+    "location": "body",
+    "field": "members.member_id",
+    "blocker": "Unsupported ID shape",
+    "category": "structure",
+    "reason": "Virtual chassis member number.",
+    "disposition": "value"
+  },
+  {
+    "operation": "createMspOrg",
+    "location": "body",
+    "field": "alarmtemplate_id",
+    "blocker": "An existing organization's alarm templates cannot establish ownership for a new organization",
+    "category": "unverified",
+    "reason": "No owning organization exists yet",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createMspSso",
+    "location": "body",
+    "field": "oauth_cc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createMspSso",
+    "location": "body",
+    "field": "oauth_ropc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createMspSso",
+    "location": "body",
+    "field": "oauth_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrg",
+    "location": "body",
+    "field": "alarmtemplate_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "No owning organization exists yet",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createOrg",
+    "location": "body",
+    "field": "orggroup_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "context",
+    "reason": "No verified MSP parent for the new organization.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createOrgAsset",
+    "location": "body",
+    "field": "tag_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "No verified BLE tag collection",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.esl_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth0.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth0.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth1.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth1.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth2.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth2.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth3.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth3.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.module.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.module.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.wds.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.wds.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.usb_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.extended_pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.vostio_network_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "Vostio network netId, not a Mist network UUID.",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_switch.snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgEvpnTopology",
+    "location": "body",
+    "field": "switches.config.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "location": "body",
+    "field": "snmp_config.v3_config.usm.remote_engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_igmp_snooping_config.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.mdns.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.ssdp.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_port_config.upstream_port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgMxTunnel",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgNetwork",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "location": "body",
+    "field": "multicast_config.sbd_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "location": "body",
+    "field": "snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "location": "body",
+    "field": "snmp_config.v3_config.usm.remote_engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgPsk",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgPskPortal",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgSiteTemplate",
+    "location": "body",
+    "field": "routertemplate_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "The site template schema lacks readable owner and target IDs. Gateway templates are a separate resource.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createOrgSso",
+    "location": "body",
+    "field": "oauth_cc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSso",
+    "location": "body",
+    "field": "oauth_ropc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgSso",
+    "location": "body",
+    "field": "oauth_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgUserMac",
+    "location": "body",
+    "field": "site_ids",
+    "blocker": "Array items marked read-only by OAS",
+    "category": "restricted",
+    "reason": "Array items marked read-only by OAS",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "location": "body",
+    "field": "oauth2_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWlan",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWxTag",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createOrgWxTunnel",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteAsset",
+    "location": "body",
+    "field": "tag_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "No verified BLE tag collection",
+    "disposition": "manual"
+  },
+  {
+    "operation": "createSiteEvpnTopology",
+    "location": "body",
+    "field": "switches.config.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteMap",
+    "location": "body",
+    "field": "wayfinding.micello.default_level_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteMap",
+    "location": "body",
+    "field": "wayfinding.micello.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSitePsk",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteVirtualChassis",
+    "location": "body",
+    "field": "members.member_id",
+    "blocker": "Unsupported ID shape",
+    "category": "structure",
+    "reason": "Virtual chassis member number.",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "location": "body",
+    "field": "oauth2_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "createSiteWlan",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWxRule",
+    "location": "body",
+    "field": "template_id",
+    "blocker": "Organization-only field",
+    "category": "restricted",
+    "reason": "Organization-only field",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "createSiteWxTag",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "createSiteWxTunnel",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "exchangeOauthToken",
+    "location": "body",
+    "field": "oauth_token_request_authorization_code.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "exchangeOauthToken",
+    "location": "body",
+    "field": "oauth_token_request_refresh_token.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "location": "query",
+    "field": "client_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "getOrg128TRegistrationCommands",
+    "location": "query",
+    "field": "asset_ids",
+    "blocker": "Router registration assets are not BLE assets",
+    "category": "unverified",
+    "reason": "Router registration assets are not BLE assets",
+    "disposition": "manual"
+  },
+  {
+    "operation": "getOrgSsrRegistrationCommands",
+    "location": "query",
+    "field": "asset_ids",
+    "blocker": "Router registration assets are not BLE assets",
+    "category": "unverified",
+    "reason": "Router registration assets are not BLE assets",
+    "disposition": "manual"
+  },
+  {
+    "operation": "grantOauthAuthorization",
+    "location": "body",
+    "field": "client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "importOrgPsks",
+    "location": "body",
+    "field": "items.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "importOrgUserMacs",
+    "location": "body",
+    "field": "items.site_ids",
+    "blocker": "Array items marked read-only by OAS",
+    "category": "restricted",
+    "reason": "Array items marked read-only by OAS",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.esl_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.usb_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.zigbee_config.extended_pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.zigbee_config.pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteDevices",
+    "location": "body",
+    "field": "items.zigbee_config.vostio_network_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "Vostio network netId, not a Mist network UUID.",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSitePsks",
+    "location": "body",
+    "field": "items.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_jibestream.client_id",
+    "blocker": "Required nested field",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_jibestream.customer_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_jibestream.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_jibestream.venue_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_micello.default_level_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_micello.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_maze_map.building_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "MazeMap identifiers belong to the imported campus map.",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_maze_map.campus_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "MazeMap identifiers belong to the imported campus map.",
+    "disposition": "external"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "location": "body",
+    "field": "map_maze_map.floor_id",
+    "blocker": "Required nested field",
+    "category": "structure",
+    "reason": "MazeMap identifiers belong to the imported campus map.",
+    "disposition": "external"
+  },
+  {
+    "operation": "releaseSiteDeviceDhcpLease",
+    "location": "body",
+    "field": "port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "Interface statistics do not identify eligible active DHCP leases.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "releaseSiteSsrDhcpLease",
+    "location": "body",
+    "field": "port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "No verified active lease and SSR node mapping.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "replaceOrgDevices",
+    "location": "body",
+    "field": "tunterm_port_config.upstream_port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "searchOrgPskPortalLogs",
+    "location": "query",
+    "field": "name_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "searchSiteServicePathEvents",
+    "location": "query",
+    "field": "peer_port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "The service path search returns only a local port.",
+    "disposition": "value"
+  },
+  {
+    "operation": "setupOrgCradlepointConnectionToMist",
+    "location": "body",
+    "field": "cp_api_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "setupOrgCradlepointConnectionToMist",
+    "location": "body",
+    "field": "ecm_api_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "showSiteDeviceMacTable",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "showSiteSsrAndSrxSessions",
+    "location": "body",
+    "field": "session_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "Transient live device session",
+    "disposition": "value"
+  },
+  {
+    "operation": "suppressOrgAlarm",
+    "location": "body",
+    "field": "applies.org_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "review",
+    "reason": "Scope and targeting evidence conflict.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "testSiteWlanTelstraSetup",
+    "location": "body",
+    "field": "telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "triggerSiteDeviceSyntheticTest",
+    "location": "body",
+    "field": "port_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "operational",
+    "reason": "No verified mapping to eligible SSR speed test interfaces.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "triggerSiteDeviceSyntheticTest",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateInstallerMap",
+    "location": "body",
+    "field": "wayfinding.micello.default_level_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateInstallerMap",
+    "location": "body",
+    "field": "wayfinding.micello.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateInstallerVirtualChassisMember",
+    "location": "body",
+    "field": "members.member_id",
+    "blocker": "Unsupported ID shape",
+    "category": "structure",
+    "reason": "Virtual chassis member number.",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateMspSso",
+    "location": "body",
+    "field": "oauth_cc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateMspSso",
+    "location": "body",
+    "field": "oauth_ropc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateMspSso",
+    "location": "body",
+    "field": "oauth_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgCradlepointConnectionToMist",
+    "location": "body",
+    "field": "cp_api_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgCradlepointConnectionToMist",
+    "location": "body",
+    "field": "ecm_api_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.esl_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth0.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth0.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth1.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth1.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth2.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth2.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth3.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.eth3.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.module.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.module.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.wds.port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.switch_config.wds.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.usb_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.extended_pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_ap.zigbee_config.vostio_network_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "Vostio network netId, not a Mist network UUID.",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_gateway.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "location": "body",
+    "field": "deviceprofile_switch.snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgEvpnTopology",
+    "location": "body",
+    "field": "switches.config.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "location": "body",
+    "field": "snmp_config.v3_config.usm.remote_engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMultiplePsks",
+    "location": "body",
+    "field": "items.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMultipleUserMacs",
+    "location": "body",
+    "field": "items.site_ids",
+    "blocker": "Array items marked read-only by OAS",
+    "category": "restricted",
+    "reason": "Array items marked read-only by OAS",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_igmp_snooping_config.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.mdns.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.ssdp.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "location": "body",
+    "field": "tunterm_port_config.upstream_port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgMxTunnel",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgNetwork",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "location": "body",
+    "field": "multicast_config.sbd_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "location": "body",
+    "field": "snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "location": "body",
+    "field": "snmp_config.v3_config.usm.remote_engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgPsk",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgPskPortal",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "location": "body",
+    "field": "wlans.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "location": "body",
+    "field": "jcloud.org_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "location": "body",
+    "field": "jcloud_ra.org_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "location": "body",
+    "field": "synthetic_test.vlans.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgSiteTemplate",
+    "location": "body",
+    "field": "routertemplate_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "The site template schema lacks readable owner and target IDs. Gateway templates are a separate resource.",
+    "disposition": "manual"
+  },
+  {
+    "operation": "updateOrgSso",
+    "location": "body",
+    "field": "oauth_cc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSso",
+    "location": "body",
+    "field": "oauth_ropc_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgSso",
+    "location": "body",
+    "field": "oauth_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgUserMac",
+    "location": "body",
+    "field": "site_ids",
+    "blocker": "Array items marked read-only by OAS",
+    "category": "restricted",
+    "reason": "Array items marked read-only by OAS",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "location": "body",
+    "field": "oauth2_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWxTag",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateOrgWxTunnel",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.esl_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.usb_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.zigbee_config.extended_pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.zigbee_config.pan_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_ap.zigbee_config.vostio_network_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "unverified",
+    "reason": "Vostio network netId, not a Mist network UUID.",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_switch.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_switch.snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_switch.virtual_chassis.members.member_id",
+    "blocker": "Unsupported ID shape",
+    "category": "structure",
+    "reason": "Virtual chassis member number.",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_gateway.networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_gateway.oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_gateway.oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "location": "body",
+    "field": "device_gateway.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteEvpnTopology",
+    "location": "body",
+    "field": "switches.config.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteMap",
+    "location": "body",
+    "field": "wayfinding.micello.default_level_id",
+    "blocker": "Unsupported ID shape",
+    "category": "external",
+    "reason": "External account or wayfinding identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteMap",
+    "location": "body",
+    "field": "wayfinding.micello.map_id",
+    "blocker": "External wayfinding provider map ID",
+    "category": "external",
+    "reason": "External wayfinding provider map ID",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteMultiplePsks",
+    "location": "body",
+    "field": "items.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "location": "body",
+    "field": "tunterm_igmp_snooping_config.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.mdns.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "location": "body",
+    "field": "tunterm_multicast_config.ssdp.vlan_ids",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "location": "body",
+    "field": "tunterm_port_config.upstream_port_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSitePsk",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "ap_synthetic_test.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "critical_url_monitoring.monitors.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "gateway.networks.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "gateway.oob_ip_config.node1.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "gateway.oob_ip_config.vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "gateway.router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "gateway.snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "iotproxy.visionline.access_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "Identifier supplied by the linked service or identity provider",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "mxtunnel.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "rogue.allowed_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "snmp_config.engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "snmp_config.v3_config.usm.remote_engine_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "synthetic_test.vlans.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "tunterm_monitoring.src_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "tunterm_multicast_config.mdns.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "location": "body",
+    "field": "tunterm_multicast_config.ssdp.vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteVirtualChassisMember",
+    "location": "body",
+    "field": "members.member_id",
+    "blocker": "Unsupported ID shape",
+    "category": "structure",
+    "reason": "Virtual chassis member number.",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "location": "body",
+    "field": "oauth2_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "auth_servers_nas_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "bonjour.additional_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "dynamic_psk.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "dynamic_psk.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.default_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "dynamic_vlan.local_vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "inject_dhcp_option_82.circuit_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.amazon_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.azure_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.azure_tenant_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.broadnet_user_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.facebook_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.google_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.microsoft_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.puzzel_service_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "portal.telstra_client_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "external",
+    "reason": "External integration identifier",
+    "disposition": "external"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "location": "body",
+    "field": "vlan_ids",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWxRule",
+    "location": "body",
+    "field": "template_id",
+    "blocker": "Organization-only field",
+    "category": "restricted",
+    "reason": "Organization-only field",
+    "disposition": "restricted"
+  },
+  {
+    "operation": "updateSiteWxTag",
+    "location": "body",
+    "field": "vlan_id",
+    "blocker": "Unsupported ID shape",
+    "category": "manual",
+    "reason": "VLAN configuration or filter value",
+    "disposition": "value"
+  },
+  {
+    "operation": "updateSiteWxTunnel",
+    "location": "body",
+    "field": "router_id",
+    "blocker": "No unique scoped collection with a verified identifier",
+    "category": "manual",
+    "reason": "Network or radio protocol identifier",
+    "disposition": "value"
+  }
+]

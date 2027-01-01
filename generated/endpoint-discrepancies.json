@@ -1,0 +1,132 @@
+[
+  {
+    "id": "countOrgVtepStats",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/orgs/{org_id}/stats/vtep_peers/count",
+    "effective": "/api/v1/orgs/{org_id}/stats/vtep_peers/count",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  },
+  {
+    "id": "countSiteVtepStats",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/stats/vtep_peers/count",
+    "effective": "/api/v1/sites/{site_id}/stats/vtep_peers/count",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  },
+  {
+    "id": "countSiteWanUsage",
+    "method": "GET",
+    "status": 400,
+    "documented": "/api/v1/sites/{site_id}/wan_usages/count",
+    "effective": "/api/v1/sites/{site_id}/wan_usages/count",
+    "documentedStatus": true,
+    "guidance": "Ambiguous 400",
+    "evidence": "0.8.4 verified ambiguous400 with default and filtered requests. Cause remains unresolved."
+  },
+  {
+    "id": "countSiteZoneSessions",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/{zone_type}/count",
+    "effective": "/api/v1/sites/{site_id}/{zone_type}/count",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-13. HTML 404 for zones and rssizones with site scope and distinct=scope. Diagnostics verified."
+  },
+  {
+    "id": "getOrgApplicationList",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/orgs/{org_id}/wxtags/apps",
+    "effective": "/api/v1/orgs/{org_id}/wxtags/apps",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+  },
+  {
+    "id": "getOrgCurrentMatchingClientsOfAWxTag",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/orgs/{org_id}/wxtags/{wxtag_id}/clients",
+    "effective": "/api/v1/orgs/{org_id}/wxtags/{wxtag_id}/clients",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-15 and LIVE-16. HTML 404 on verified route on both saved versions between successful detail reads. No fallback or automatic replay."
+  },
+  {
+    "id": "getSiteInsightMetrics",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/insights",
+    "effective": "/api/v1/sites/{site_id}/insights",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-11. HTML 404 with one and two metrics on different sites."
+  },
+  {
+    "id": "listSiteApps",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/apps",
+    "effective": "/api/v1/sites/{site_id}/apps",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  },
+  {
+    "id": "listSiteSecurityZonesDerived",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/securityzones/derived",
+    "effective": "/api/v1/sites/{site_id}/securityzones/derived",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+  },
+  {
+    "id": "listSiteZonePoliciesDerived",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/zonepolicies/derived",
+    "effective": "/api/v1/sites/{site_id}/zonepolicies/derived",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+  },
+  {
+    "id": "searchOrgVtepStats",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/orgs/{org_id}/stats/vtep_peers/search",
+    "effective": "/api/v1/orgs/{org_id}/stats/vtep_peers/search",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  },
+  {
+    "id": "searchSiteFlows",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/flows/search",
+    "effective": "/api/v1/sites/{site_id}/flows/search",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  },
+  {
+    "id": "searchSiteVtepStats",
+    "method": "GET",
+    "status": 404,
+    "documented": "/api/v1/sites/{site_id}/stats/vtep_peers/search",
+    "effective": "/api/v1/sites/{site_id}/stats/vtep_peers/search",
+    "documentedStatus": true,
+    "guidance": "HTML 404",
+    "evidence": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+  }
+]

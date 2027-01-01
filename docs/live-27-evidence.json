@@ -1,0 +1,30 @@
+{
+  "journals": 4,
+  "parents": 1,
+  "records": {
+    "listOrgDeviceProfiles": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgNacTags": {
+      "created": 6,
+      "deleted": 6,
+      "interrupted": 1,
+      "paged": 1
+    },
+    "listOrgSecurityZones": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgTemplates": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    }
+  }
+}

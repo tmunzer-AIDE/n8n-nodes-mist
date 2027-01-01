@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/mistsys/mist_openapi",
+  "commit": "91576b77be6477284869d11831873b799069cd84",
+  "file": "mist.openapi.json",
+  "sha256": "bf802512b0a32f33dbbf025d8be678702e1004018d3ff19be12db090b95023fd",
+  "version": "2611.1.5",
+  "upstreamSha256": "21c3fb6b83211222c43d0d2f00dfd5a2542989577b31ff90cf7745fabfc42a1a"
+}

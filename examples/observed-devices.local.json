@@ -1,0 +1,322 @@
+{
+  "name": "Mist — Observed Marvis Client and SCEP devices (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:clients-marvis",
+        "operation": "countOrgMarvisClientEvents",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "event-device-1",
+            "cachedResultName": "event-host-1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "id": "preview-countOrgMarvisClientEvents",
+      "name": "Count Client Events"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:clients-marvis",
+        "operation": "searchOrgMarvisClientEvents",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "event-device-1",
+            "cachedResultName": "event-host-1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        440,
+        0
+      ],
+      "id": "preview-searchOrgMarvisClientEvents",
+      "name": "Search Client Events"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:stats-marvis-clients",
+        "operation": "countOrgMarvisClientsStats",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "stats-device-1",
+            "cachedResultName": "stats-host-1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "id": "preview-countOrgMarvisClientsStats",
+      "name": "Count Client Stats"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:stats-marvis-clients",
+        "operation": "searchOrgMarvisClientsStats",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "stats-device-1",
+            "cachedResultName": "stats-host-1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        880,
+        0
+      ],
+      "id": "preview-searchOrgMarvisClientsStats",
+      "name": "Search Client Stats"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:scep",
+        "operation": "searchOrgScepEvents",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "50000000-0000-4000-8000-000000000024",
+            "cachedResultName": "50000000-0000-4000-8000-000000000024"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1100,
+        0
+      ],
+      "id": "preview-searchOrgScepEvents",
+      "name": "Search SCEP Events"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:scep",
+        "operation": "listOrgIssuedClientCertificates",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "device_id_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "cert-device-1",
+                  "cachedResultName": "cert-device-1"
+                },
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "cert-device-2",
+                  "cachedResultName": "cert-device-2"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1320,
+        0
+      ],
+      "id": "preview-listOrgIssuedClientCertificates",
+      "name": "List Issued Certificates"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Count Client Events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count Client Events": {
+      "main": [
+        [
+          {
+            "node": "Search Client Events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search Client Events": {
+      "main": [
+        [
+          {
+            "node": "Count Client Stats",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count Client Stats": {
+      "main": [
+        [
+          {
+            "node": "Search Client Stats",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search Client Stats": {
+      "main": [
+        [
+          {
+            "node": "Search SCEP Events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search SCEP Events": {
+      "main": [
+        [
+          {
+            "node": "List Issued Certificates",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

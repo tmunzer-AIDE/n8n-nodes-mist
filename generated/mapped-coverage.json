@@ -1,0 +1,653 @@
+{
+  "version": "2611.1.5",
+  "counts": {
+    "total": 80,
+    "dedicated": 68,
+    "multiPage": 37,
+    "livePassed": 69,
+    "manual": 5,
+    "prerequisite": 5,
+    "webhook": 2,
+    "remaining": 31
+  },
+  "journals": 1,
+  "parents": 1,
+  "maps": 1,
+  "created": 3,
+  "deleted": 3,
+  "records": {
+    "listSiteZones": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    }
+  },
+  "operations": [
+    {
+      "id": "getOrgInventory",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "getSiteAssetsOfInterest",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "getSiteSiteRfdiagRecording",
+      "source": null,
+      "status": "prerequisite",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "getSiteWirelessClientsStatsByMap",
+      "source": "LIVE-22",
+      "status": "Headerless empty array",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listInstallerListOfRecentlyClaimedDevices",
+      "source": null,
+      "status": "prerequisite",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listMspOrgStats",
+      "source": null,
+      "status": "prerequisite",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgAlarmTemplates",
+      "source": "LIVE-22",
+      "status": "Single row",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgAntivirusProfiles",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgApsMacs",
+      "source": "LIVE-22",
+      "status": "Headerless empty array",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgAptemplates",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgAssetFilters",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgAssets",
+      "source": "LIVE-28",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgAssetsStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgDeviceProfiles",
+      "source": "LIVE-27",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgDevicesStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgEvpnTopologies",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgGatewayTemplates",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgIdpProfiles",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgJsiDevices",
+      "source": null,
+      "status": "prerequisite",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgJsiPastPurchases",
+      "source": null,
+      "status": "manual",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgMxEdgeClusters",
+      "source": "LIVE-25",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgMxEdges",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgMxEdgesStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgMxTunnels",
+      "source": "LIVE-28",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgNacPortals",
+      "source": null,
+      "status": "manual",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgNacRules",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgNacTags",
+      "source": "LIVE-27",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgNetworks",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgNetworkTemplates",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgOtherDevices",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgPmaDashboards",
+      "source": null,
+      "status": "prerequisite",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgPskPortals",
+      "source": null,
+      "status": "manual",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgPsks",
+      "source": "LIVE-25E",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgRfTemplates",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Single row",
+      "rows": 4,
+      "derived": false
+    },
+    {
+      "id": "listOrgSecIntelProfiles",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgSecPolicies",
+      "source": "LIVE-25",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgSecurityZones",
+      "source": "LIVE-27",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgServicePolicies",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgServices",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgSiteGroups",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgSites",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgSiteStats",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgSiteTemplates",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgSsoRoles",
+      "source": null,
+      "status": "manual",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgSsos",
+      "source": null,
+      "status": "manual",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgTemplates",
+      "source": "LIVE-27",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Single row",
+      "rows": 4,
+      "derived": false
+    },
+    {
+      "id": "listOrgVpns",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgWebhooks",
+      "source": null,
+      "status": "webhook",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgWlans",
+      "source": "LIVE-22",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgWxRules",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listOrgWxTags",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listOrgWxTunnels",
+      "source": "LIVE-25",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listOrgZonePolicies",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteAAMWProfilesDerived",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteAntivirusProfilesDerived",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": true,
+      "profileSource": "listOrgAntivirusProfiles"
+    },
+    {
+      "id": "listSiteAssetFilters",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteAssets",
+      "source": "LIVE-28",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteAssetsStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteBeacons",
+      "source": "LIVE-28",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteBeaconsStats",
+      "source": "LIVE-21",
+      "status": "Headerless empty array",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteDevices",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteDevicesStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteDiscoveredAssets",
+      "source": "LIVE-22",
+      "status": "Zero bytes",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteEvpnTopologies",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteIdpProfilesDerived",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": true,
+      "profileSource": "listOrgIdpProfiles"
+    },
+    {
+      "id": "listSiteMaps",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Single row",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteMapStacks",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteMxEdges",
+      "source": "LIVE-23",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteMxEdgesStats",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteOtherDevices",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSitePsks",
+      "source": "LIVE-25E",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listSiteRssiZones",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteVBeacons",
+      "source": "LIVE-22",
+      "status": "Empty with headers",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteWebhooks",
+      "source": null,
+      "status": "webhook",
+      "livePassed": false,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteWlans",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteWxRules",
+      "source": "LIVE-22",
+      "status": "Single row",
+      "livePassed": true,
+      "multiPage": false
+    },
+    {
+      "id": "listSiteWxTags",
+      "source": "LIVE-26",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Empty with headers",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "listSiteWxTunnels",
+      "source": "LIVE-25",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true
+    },
+    {
+      "id": "listSiteZones",
+      "source": "LIVE-29",
+      "status": "Multi-page",
+      "livePassed": true,
+      "multiPage": true,
+      "prior": "Pilot rejected (HTTP 400)",
+      "rows": 3,
+      "derived": false
+    },
+    {
+      "id": "searchOrgUserMacs",
+      "source": "LIVE-24",
+      "status": "Multi-page cursor",
+      "livePassed": true,
+      "multiPage": true
+    }
+  ]
+}

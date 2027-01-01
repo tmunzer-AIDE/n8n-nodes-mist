@@ -1,0 +1,5 @@
+{
+  "suffix": "(?:^|_)(?:password|passwd|pwd|passphrase|secret|token|apitoken|apikey|api_key|private_key|client_key|auth_key|auth_keys|partner_key|account_key|access_key|keywrap_kek|keywrap_mack|psk|jwt|otp|totp|pin|two_factor|recaptcha|signature|cookie|credentials?|authorization_code|auth_code|invite_code|claim_code|recovery_code|verification_code|registration_code|community_name)$",
+  "exact": "^(?:key|keys|magic|authorization|headers|enrollment_url|cert|certificate|pem|client_cert)$",
+  "settings": ["dynamic_psk", "cleanup_psk", "enable_cookie", "enable_two_factor", "auth_button_passphrase"]
+}

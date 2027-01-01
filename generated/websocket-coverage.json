@@ -1,0 +1,5528 @@
+{
+  "version": "2611.1.5",
+  "owners": {
+    "org_id": "getOrg",
+    "site_id": "getSiteInfo",
+    "map_id": "getSiteMap"
+  },
+  "streams": [
+    {
+      "id": "location-ble-assets",
+      "name": "Location - BLE Assets",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-ble-assets",
+      "sha256": "5ece0104c98fa9f037b333133ba6a0600f2706a5d930661aabb90ef4aca5e45c",
+      "channel": "/sites/{site_id}/stats/maps/{map_id}/assets",
+      "fields": [
+        "mac",
+        "x",
+        "y",
+        "last_seen"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "last_seen": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "map",
+      "policy": "standalone",
+      "evidence": {},
+      "metadata": {},
+      "identity": "mac",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "mac": "020000000001",
+        "x": 12,
+        "y": 18,
+        "last_seen": 1700000000
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "x": 12,
+          "y": 18,
+          "last_seen": 1700000000
+        }
+      ]
+    },
+    {
+      "id": "location-ble-discovered-assets",
+      "name": "Location - BLE Discovered Assets",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-ble-discovered-assets",
+      "sha256": "979613f177e161d07d595bddbec0ec6fc9c2f384241d802ccd536a0a9c82f854",
+      "channel": "/sites/{site_id}/stats/maps/{map_id}/discovered_assets",
+      "fields": [
+        "mac",
+        "map_id",
+        "x",
+        "y",
+        "manufacture",
+        "last_seen"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "manufacture": [
+              "string"
+            ],
+            "last_seen": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "map",
+      "policy": "automatic",
+      "operation": "getSiteDiscoveredAssetByMap",
+      "schema": "stats_assets",
+      "evidence": {
+        "mac": "string",
+        "map_id": "string",
+        "x": "number",
+        "y": "number",
+        "manufacture": "string",
+        "last_seen": [
+          "number",
+          "null"
+        ]
+      },
+      "metadata": {
+        "mac": {
+          "type": "string",
+          "description": "Bluetooth MAC address for the asset"
+        },
+        "map_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Map where the device belongs to"
+        },
+        "x": {
+          "type": "number",
+          "format": "double",
+          "description": "Map X coordinate of the asset location, in pixels"
+        },
+        "y": {
+          "type": "number",
+          "format": "double",
+          "description": "Map Y coordinate of the asset location, in pixels"
+        },
+        "manufacture": {
+          "type": "string",
+          "description": "Vendor name resolved from the BLE manufacturer company ID"
+        },
+        "last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        }
+      },
+      "identity": "mac",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "mac": "020000000001",
+        "map_id": "11111111-2222-4333-8444-555555555555",
+        "x": 12,
+        "y": 18,
+        "manufacture": "Example",
+        "last_seen": 1700000000
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "x": 12,
+          "y": 18,
+          "manufacture": "Example",
+          "last_seen": 1700000000
+        }
+      ]
+    },
+    {
+      "id": "location-sdk-client",
+      "name": "Location - SDK Client",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-sdk-client",
+      "sha256": "d0f0b798a272edea914b7f837e37d46c9cc90f42f250885138f01a9aab25d39c",
+      "channel": "/sites/{site_id}/stats/maps/{map_id}/sdkclients",
+      "fields": [
+        "id",
+        "uuid",
+        "name",
+        "map_id",
+        "last_seen",
+        "x",
+        "y"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "id": [
+              "string"
+            ],
+            "uuid": [
+              "string"
+            ],
+            "name": [
+              "string"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "last_seen": [
+              "number"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "map",
+      "policy": "automatic",
+      "operation": "getSiteSdkStatsByMap",
+      "schema": "stats_sdkclients",
+      "evidence": {
+        "id": "string",
+        "uuid": "string",
+        "name": "string",
+        "map_id": [
+          "string",
+          "null"
+        ],
+        "last_seen": [
+          "number",
+          "null"
+        ],
+        "x": "number",
+        "y": "number"
+      },
+      "metadata": {
+        "id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Unique ID of the object instance in the Mist Organization"
+        },
+        "uuid": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Application UUID for the SDK client"
+        },
+        "name": {
+          "type": "string",
+          "description": "Display name provided for the SDK client"
+        },
+        "map_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid",
+          "description": "Map identifier for the SDK client's location, if known"
+        },
+        "last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        },
+        "x": {
+          "type": "number",
+          "format": "double",
+          "description": "Horizontal map coordinate of the SDK client location, in pixels, if known"
+        },
+        "y": {
+          "type": "number",
+          "format": "double",
+          "description": "Vertical map coordinate of the SDK client location, in pixels, if known"
+        }
+      },
+      "identity": "id",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "id": "11111111-2222-4333-8444-555555555555",
+        "uuid": "11111111-2222-4333-8444-555555555555",
+        "name": "Example",
+        "map_id": "11111111-2222-4333-8444-555555555555",
+        "last_seen": 1700000000,
+        "x": 12,
+        "y": 18
+      },
+      "examples": [
+        {
+          "id": "11111111-2222-4333-8444-555555555555",
+          "uuid": "11111111-2222-4333-8444-555555555555",
+          "name": "Example",
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "last_seen": 1700000000,
+          "x": 12,
+          "y": 18
+        }
+      ]
+    },
+    {
+      "id": "location-wi-fi-client-connected",
+      "name": "Location - Wi-Fi Client Connected",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-wi-fi-client-connected",
+      "sha256": "9fa1eb55c3f575e118f9cde38cf420deec6f611694fbf671548ef5d341aa929b",
+      "channel": "/sites/{site_id}/stats/maps/{map_id}/clients",
+      "fields": [
+        "mac",
+        "map_id",
+        "x",
+        "y",
+        "num_locating_aps"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "num_locating_aps": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "map",
+      "policy": "automatic",
+      "operation": "getSiteWirelessClientsStatsByMap",
+      "schema": "stats_wireless_clients",
+      "evidence": {
+        "mac": "string",
+        "map_id": "string",
+        "x": "number",
+        "y": "number",
+        "num_locating_aps": "integer"
+      },
+      "metadata": {
+        "mac": {
+          "type": "string",
+          "description": "Wireless client MAC address observed by Mist"
+        },
+        "map_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Estimated client location - map_id"
+        },
+        "x": {
+          "type": "number",
+          "format": "double",
+          "description": "Estimated client location in pixels"
+        },
+        "y": {
+          "type": "number",
+          "format": "double",
+          "description": "Estimated client location in pixels"
+        },
+        "num_locating_aps": {
+          "type": "integer",
+          "description": "Number of APs used to locate this client"
+        }
+      },
+      "identity": "mac",
+      "timePaths": [],
+      "sample": {
+        "mac": "020000000001",
+        "map_id": "11111111-2222-4333-8444-555555555555",
+        "x": 12,
+        "y": 18,
+        "num_locating_aps": 1
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "x": 12,
+          "y": 18,
+          "num_locating_aps": 1
+        }
+      ]
+    },
+    {
+      "id": "location-wi-fi-client-unconnected",
+      "name": "Location - Wi-Fi Client Unconnected",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-wi-fi-client-unconnected",
+      "sha256": "75028b5ecb56643330d8daecfbd410fbc00fbbb3c67b57b02e2a2b521b348f99",
+      "channel": "/sites/{site_id}/stats/maps/{map_id}/unconnected_clients",
+      "fields": [
+        "mac",
+        "ap_mac",
+        "map_id",
+        "x",
+        "y",
+        "rssi",
+        "manufacture",
+        "last_seen",
+        "num_locating_aps",
+        "x_m",
+        "y_m",
+        "_ttl"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "ap_mac": [
+              "string"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "rssi": [
+              "number"
+            ],
+            "manufacture": [
+              "string"
+            ],
+            "last_seen": [
+              "number"
+            ],
+            "num_locating_aps": [
+              "number"
+            ]
+          }
+        },
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "ap_mac": [
+              "string"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "x_m": [
+              "number"
+            ],
+            "y_m": [
+              "number"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "num_locating_aps": [
+              "number"
+            ],
+            "last_seen": [
+              "number"
+            ],
+            "_ttl": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "map",
+      "policy": "automatic",
+      "operation": "listSiteUnconnectedClientStats",
+      "schema": "stats_unconnected_clients",
+      "evidence": {
+        "mac": "string",
+        "ap_mac": "string",
+        "map_id": [
+          "string",
+          "null"
+        ],
+        "x": "number",
+        "y": "number",
+        "rssi": "integer",
+        "manufacture": "string",
+        "last_seen": [
+          "number",
+          "null"
+        ]
+      },
+      "metadata": {
+        "mac": {
+          "type": "string",
+          "description": "Unconnected client MAC address observed by an AP"
+        },
+        "ap_mac": {
+          "type": "string",
+          "description": "MAC address of the AP that heard the client"
+        },
+        "map_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uuid",
+          "description": "Map identifier for the unconnected client's location, if known"
+        },
+        "x": {
+          "type": "number",
+          "format": "double",
+          "description": "Horizontal map coordinate of the unconnected client location, in pixels, if known"
+        },
+        "y": {
+          "type": "number",
+          "format": "double",
+          "description": "Vertical map coordinate of the unconnected client location, in pixels, if known"
+        },
+        "rssi": {
+          "type": "integer",
+          "description": "Client RSSI observed by the AP that heard the client (in dBm)"
+        },
+        "manufacture": {
+          "type": "string",
+          "description": "Device manufacture, through fingerprinting or OUI"
+        },
+        "last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        }
+      },
+      "identity": "mac",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "mac": "020000000001",
+        "ap_mac": "020000000002",
+        "map_id": "11111111-2222-4333-8444-555555555555",
+        "x": 12,
+        "y": 18,
+        "rssi": -58,
+        "manufacture": "Example",
+        "last_seen": 1700000000,
+        "num_locating_aps": 1
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "ap_mac": "020000000002",
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "x": 12,
+          "y": 18,
+          "rssi": -58,
+          "manufacture": "Example",
+          "last_seen": 1700000000,
+          "num_locating_aps": 1
+        },
+        {
+          "mac": "020000000001",
+          "ap_mac": "020000000002",
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "x_m": 1.2,
+          "y_m": 1.8,
+          "x": 12,
+          "y": 18,
+          "num_locating_aps": 1,
+          "last_seen": 1700000000,
+          "_ttl": 10
+        }
+      ]
+    },
+    {
+      "id": "org-insight",
+      "name": "Org Insight",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-insight",
+      "sha256": "26722a2e337554f014ca55bd9177e52d2337a9698229d9ddd0c9bbfcf86d7d63",
+      "channel": "/orgs/{org_id}/insights/summary",
+      "fields": [
+        "sle_summary_wireless",
+        "sle_summary_wired",
+        "sle_summary_wan",
+        "timestamp",
+        "num_sites",
+        "num_degraded_sites",
+        "num_aps",
+        "num_disconnected_aps",
+        "num_switches",
+        "num_disconnected_switches",
+        "num_gateways",
+        "num_disconnected_gateways",
+        "num_mxedges",
+        "num_disconnected_mxedges",
+        "num_active_wan_tunnels",
+        "num_inactive_wan_tunnels",
+        "num_mxtunnels",
+        "num_inactive_mxtunnels",
+        "num_vpn_peers",
+        "num_inactive_vpn_peers",
+        "num_clients",
+        "num_wired_clients",
+        "num_wan_clients",
+        "num_nac_clients",
+        "num_client_auth",
+        "num_wired_client_auth",
+        "num_nac_client_auth",
+        "num_marvis_alerts",
+        "num_infra_alerts",
+        "num_security_alerts",
+        "num_device_events",
+        "num_client_events"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "sle_summary_wireless": [
+              "number"
+            ],
+            "sle_summary_wired": [
+              "number"
+            ],
+            "sle_summary_wan": [
+              "number"
+            ],
+            "timestamp": [
+              "number"
+            ],
+            "num_sites": [
+              "number"
+            ],
+            "num_degraded_sites": [
+              "number"
+            ],
+            "num_aps": [
+              "number"
+            ],
+            "num_disconnected_aps": [
+              "number"
+            ],
+            "num_switches": [
+              "number"
+            ],
+            "num_disconnected_switches": [
+              "number"
+            ],
+            "num_gateways": [
+              "number"
+            ],
+            "num_disconnected_gateways": [
+              "number"
+            ],
+            "num_mxedges": [
+              "number"
+            ],
+            "num_disconnected_mxedges": [
+              "number"
+            ],
+            "num_active_wan_tunnels": [
+              "number"
+            ],
+            "num_inactive_wan_tunnels": [
+              "number"
+            ],
+            "num_mxtunnels": [
+              "number"
+            ],
+            "num_inactive_mxtunnels": [
+              "number"
+            ],
+            "num_vpn_peers": [
+              "number"
+            ],
+            "num_inactive_vpn_peers": [
+              "number"
+            ],
+            "num_clients": [
+              "number"
+            ],
+            "num_wired_clients": [
+              "number"
+            ],
+            "num_wan_clients": [
+              "number"
+            ],
+            "num_nac_clients": [
+              "number"
+            ],
+            "num_client_auth": [
+              "number"
+            ],
+            "num_wired_client_auth": [
+              "number"
+            ],
+            "num_nac_client_auth": [
+              "number"
+            ],
+            "num_marvis_alerts": [
+              "number"
+            ],
+            "num_infra_alerts": [
+              "number"
+            ],
+            "num_security_alerts": [
+              "number"
+            ],
+            "num_device_events": [
+              "number"
+            ],
+            "num_client_events": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "org",
+      "policy": "standalone",
+      "evidence": {},
+      "metadata": {},
+      "timePaths": [
+        "timestamp"
+      ],
+      "sample": {
+        "sle_summary_wireless": 0.92,
+        "sle_summary_wired": 0.92,
+        "sle_summary_wan": 0.92,
+        "timestamp": 1700000000,
+        "num_sites": 3,
+        "num_degraded_sites": 1,
+        "num_aps": 1,
+        "num_disconnected_aps": 1,
+        "num_switches": 1,
+        "num_disconnected_switches": 1,
+        "num_gateways": 1,
+        "num_disconnected_gateways": 1,
+        "num_mxedges": 1,
+        "num_disconnected_mxedges": 1,
+        "num_active_wan_tunnels": 1,
+        "num_inactive_wan_tunnels": 1,
+        "num_mxtunnels": 1,
+        "num_inactive_mxtunnels": 1,
+        "num_vpn_peers": 1,
+        "num_inactive_vpn_peers": 1,
+        "num_clients": 12,
+        "num_wired_clients": 1,
+        "num_wan_clients": 1,
+        "num_nac_clients": 1,
+        "num_client_auth": 1,
+        "num_wired_client_auth": 1,
+        "num_nac_client_auth": 1,
+        "num_marvis_alerts": 1,
+        "num_infra_alerts": 1,
+        "num_security_alerts": 1,
+        "num_device_events": 1,
+        "num_client_events": 1
+      },
+      "examples": [
+        {
+          "sle_summary_wireless": 0.92,
+          "sle_summary_wired": 0.92,
+          "sle_summary_wan": 0.92,
+          "timestamp": 1700000000,
+          "num_sites": 3,
+          "num_degraded_sites": 1,
+          "num_aps": 1,
+          "num_disconnected_aps": 1,
+          "num_switches": 1,
+          "num_disconnected_switches": 1,
+          "num_gateways": 1,
+          "num_disconnected_gateways": 1,
+          "num_mxedges": 1,
+          "num_disconnected_mxedges": 1,
+          "num_active_wan_tunnels": 1,
+          "num_inactive_wan_tunnels": 1,
+          "num_mxtunnels": 1,
+          "num_inactive_mxtunnels": 1,
+          "num_vpn_peers": 1,
+          "num_inactive_vpn_peers": 1,
+          "num_clients": 12,
+          "num_wired_clients": 1,
+          "num_wan_clients": 1,
+          "num_nac_clients": 1,
+          "num_client_auth": 1,
+          "num_wired_client_auth": 1,
+          "num_nac_client_auth": 1,
+          "num_marvis_alerts": 1,
+          "num_infra_alerts": 1,
+          "num_security_alerts": 1,
+          "num_device_events": 1,
+          "num_client_events": 1
+        }
+      ]
+    },
+    {
+      "id": "org-mxedge-stats",
+      "name": "Org MxEdge Stats",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-mxedge-stats",
+      "sha256": "bb511b753d3270dfc06023e0aab99413f0c94244f120f37f5921a703af816508",
+      "channel": "/orgs/{org_id}/stats/mxedges",
+      "fields": [
+        "device_id",
+        "event_type",
+        "detail"
+      ],
+      "detailFields": [
+        "lag_stat",
+        "last_seen",
+        "mxcluster_id",
+        "num_tunnels",
+        "tunterm_stat",
+        "uptime",
+        "version",
+        "drop_stat",
+        "inactive_vlans",
+        "inactive_vlan_strs",
+        "svi_stat",
+        "ext_ip",
+        "port_stat",
+        "_time"
+      ],
+      "sampleEvent": "tunterm-stats",
+      "variants": [
+        {
+          "shape": {
+            "device_id": [
+              "string"
+            ],
+            "event_type": [
+              "string"
+            ],
+            "detail": [
+              "object"
+            ],
+            "detail.lag_stat": [
+              "object"
+            ],
+            "detail.last_seen": [
+              "number"
+            ],
+            "detail.mxcluster_id": [
+              "string"
+            ],
+            "detail.num_tunnels": [
+              "number"
+            ],
+            "detail.tunterm_stat": [
+              "object"
+            ],
+            "detail.tunterm_stat.monitoring_failed": [
+              "boolean"
+            ],
+            "detail.tunterm_stat.failing_resources": [
+              "array"
+            ],
+            "detail.tunterm_stat.l2tp_listener_critical_resource_failed": [
+              "boolean"
+            ],
+            "detail.uptime": [
+              "number"
+            ],
+            "detail.version": [
+              "string"
+            ],
+            "detail.drop_stat": [
+              "object"
+            ],
+            "detail.inactive_vlans": [
+              "object"
+            ],
+            "detail.inactive_vlan_strs": [
+              "object"
+            ],
+            "detail.svi_stat": [
+              "object"
+            ],
+            "detail.ext_ip": [
+              "string"
+            ],
+            "detail.port_stat": [
+              "object"
+            ],
+            "detail.port_stat.port0": [
+              "object"
+            ],
+            "detail.port_stat.port0.up": [
+              "boolean"
+            ],
+            "detail.port_stat.port0.speed": [
+              "number"
+            ],
+            "detail.port_stat.port0.full_duplex": [
+              "boolean"
+            ],
+            "detail.port_stat.port0.tx_bytes": [
+              "number"
+            ],
+            "detail.port_stat.port0.tx_pkts": [
+              "number"
+            ],
+            "detail.port_stat.port0.tx_errors": [
+              "number"
+            ],
+            "detail.port_stat.port0.rx_bytes": [
+              "number"
+            ],
+            "detail.port_stat.port0.rx_pkts": [
+              "number"
+            ],
+            "detail.port_stat.port0.rx_errors": [
+              "number"
+            ],
+            "detail.port_stat.port0.mac": [
+              "string"
+            ],
+            "detail.port_stat.port0.state": [
+              "string"
+            ],
+            "detail.port_stat.port0.rx_crc_errors": [
+              "number"
+            ],
+            "detail.port_stat.port0.sfp": [
+              "object"
+            ],
+            "detail.port_stat.port0.sfp.codes": [
+              "string"
+            ],
+            "detail.port_stat.port0.sfp.part_no": [
+              "string"
+            ],
+            "detail.port_stat.port0.sfp.sfftype": [
+              "number"
+            ],
+            "detail.port_stat.port0.sfp.vendor": [
+              "string"
+            ],
+            "detail.port_stat.port0.sfp.mbps": [
+              "number"
+            ],
+            "detail.port_stat.port0.sfp.serial_no": [
+              "string"
+            ],
+            "detail.port_stat.port0.lacp": [
+              "object"
+            ],
+            "detail.port_stat.port0.lacp.rx_state": [
+              "string"
+            ],
+            "detail.port_stat.port0.lacp.rx_lacpdu": [
+              "number"
+            ],
+            "detail.port_stat.port0.lacp.mux_state": [
+              "string"
+            ],
+            "detail.port_stat.port0.lacp.tx_lacpdu": [
+              "number"
+            ],
+            "detail.port_stat.port1": [
+              "object"
+            ],
+            "detail.port_stat.port1.up": [
+              "boolean"
+            ],
+            "detail.port_stat.port1.speed": [
+              "number"
+            ],
+            "detail.port_stat.port1.full_duplex": [
+              "boolean"
+            ],
+            "detail.port_stat.port1.tx_bytes": [
+              "number"
+            ],
+            "detail.port_stat.port1.tx_pkts": [
+              "number"
+            ],
+            "detail.port_stat.port1.tx_errors": [
+              "number"
+            ],
+            "detail.port_stat.port1.rx_bytes": [
+              "number"
+            ],
+            "detail.port_stat.port1.rx_pkts": [
+              "number"
+            ],
+            "detail.port_stat.port1.rx_errors": [
+              "number"
+            ],
+            "detail.port_stat.port1.mac": [
+              "string"
+            ],
+            "detail.port_stat.port1.state": [
+              "string"
+            ],
+            "detail.port_stat.port1.rx_crc_errors": [
+              "number"
+            ],
+            "detail.port_stat.port1.sfp": [
+              "object"
+            ],
+            "detail.port_stat.port1.sfp.codes": [
+              "string"
+            ],
+            "detail.port_stat.port1.sfp.part_no": [
+              "string"
+            ],
+            "detail.port_stat.port1.sfp.sfftype": [
+              "number"
+            ],
+            "detail.port_stat.port1.sfp.vendor": [
+              "string"
+            ],
+            "detail.port_stat.port1.sfp.mbps": [
+              "number"
+            ],
+            "detail.port_stat.port1.sfp.serial_no": [
+              "string"
+            ],
+            "detail.port_stat.port1.lacp": [
+              "object"
+            ],
+            "detail.port_stat.port1.lacp.rx_state": [
+              "string"
+            ],
+            "detail.port_stat.port1.lacp.rx_lacpdu": [
+              "number"
+            ],
+            "detail.port_stat.port1.lacp.mux_state": [
+              "string"
+            ],
+            "detail.port_stat.port1.lacp.tx_lacpdu": [
+              "number"
+            ],
+            "detail._time": [
+              "number"
+            ]
+          },
+          "event": "tunterm-stats"
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "org",
+      "policy": "automatic",
+      "operation": "listOrgMxEdgesStats",
+      "schema": "stats_mxedges",
+      "evidence": {
+        "detail.lag_stat": "object",
+        "detail.last_seen": [
+          "number",
+          "null"
+        ],
+        "detail.mxcluster_id": "string",
+        "detail.num_tunnels": "integer",
+        "detail.tunterm_stat": "object",
+        "detail.uptime": "integer",
+        "detail.drop_stat": "object",
+        "detail.inactive_vlan_strs": "object",
+        "detail.port_stat": "object",
+        "detail": "object",
+        "detail.tunterm_stat.monitoring_failed": "boolean",
+        "detail.port_stat.port0": "object",
+        "detail.port_stat.port0.up": "boolean",
+        "detail.port_stat.port0.speed": "integer",
+        "detail.port_stat.port0.full_duplex": "boolean",
+        "detail.port_stat.port0.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port0.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port0.tx_errors": "integer",
+        "detail.port_stat.port0.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port0.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port0.rx_errors": "integer",
+        "detail.port_stat.port0.mac": "string",
+        "detail.port_stat.port0.state": "string",
+        "detail.port_stat.port0.sfp": "object",
+        "detail.port_stat.port0.sfp.codes": "string",
+        "detail.port_stat.port0.sfp.part_no": "string",
+        "detail.port_stat.port0.sfp.vendor": "string",
+        "detail.port_stat.port0.sfp.mbps": "integer",
+        "detail.port_stat.port0.sfp.serial_no": "string",
+        "detail.port_stat.port0.lacp": "object",
+        "detail.port_stat.port0.lacp.rx_state": "string",
+        "detail.port_stat.port0.lacp.rx_lacpdu": "integer",
+        "detail.port_stat.port0.lacp.mux_state": "string",
+        "detail.port_stat.port0.lacp.tx_lacpdu": "integer",
+        "detail.port_stat.port1": "object",
+        "detail.port_stat.port1.up": "boolean",
+        "detail.port_stat.port1.speed": "integer",
+        "detail.port_stat.port1.full_duplex": "boolean",
+        "detail.port_stat.port1.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port1.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port1.tx_errors": "integer",
+        "detail.port_stat.port1.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port1.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "detail.port_stat.port1.rx_errors": "integer",
+        "detail.port_stat.port1.mac": "string",
+        "detail.port_stat.port1.state": "string",
+        "detail.port_stat.port1.sfp": "object",
+        "detail.port_stat.port1.sfp.codes": "string",
+        "detail.port_stat.port1.sfp.part_no": "string",
+        "detail.port_stat.port1.sfp.vendor": "string",
+        "detail.port_stat.port1.sfp.mbps": "integer",
+        "detail.port_stat.port1.sfp.serial_no": "string",
+        "detail.port_stat.port1.lacp": "object",
+        "detail.port_stat.port1.lacp.rx_state": "string",
+        "detail.port_stat.port1.lacp.rx_lacpdu": "integer",
+        "detail.port_stat.port1.lacp.mux_state": "string",
+        "detail.port_stat.port1.lacp.tx_lacpdu": "integer"
+      },
+      "metadata": {
+        "detail": {
+          "type": "object",
+          "description": "Statistics for a Mist Edge appliance returned by stats endpoints"
+        },
+        "detail.lag_stat": {
+          "type": "object",
+          "description": "Link aggregation group statistics keyed by LAG name"
+        },
+        "detail.last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        },
+        "detail.mxcluster_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Mist Edge cluster identifier associated with this Mist Edge"
+        },
+        "detail.num_tunnels": {
+          "type": "integer",
+          "description": "Number of tunnels currently terminated by the Mist Edge"
+        },
+        "detail.tunterm_stat": {
+          "type": "object",
+          "description": "Tunnel termination monitoring status reported by a Mist Edge"
+        },
+        "detail.tunterm_stat.monitoring_failed": {
+          "type": "boolean",
+          "description": "Whether tunnel termination monitoring is currently failing"
+        },
+        "detail.uptime": {
+          "type": "integer",
+          "description": "Number of seconds the Mist Edge has been running since last boot"
+        },
+        "detail.drop_stat": {
+          "type": "object",
+          "description": "Packet drop counters reported by the Mist Edge tunnel termination service. Counters not listed here may be reported as additional properties."
+        },
+        "detail.inactive_vlan_strs": {
+          "type": "object",
+          "description": "Inactive wired/L2TP VLANs. Entries can be individual VLANs or ranges."
+        },
+        "detail.port_stat": {
+          "type": "object",
+          "description": "Mist Edge port statistics keyed by port name"
+        },
+        "detail.port_stat.port0": {
+          "type": "object",
+          "description": "Mist Edge port traffic and link status statistics"
+        },
+        "detail.port_stat.port0.up": {
+          "type": "boolean",
+          "description": "Whether the Mist Edge port link is up"
+        },
+        "detail.port_stat.port0.speed": {
+          "type": "integer",
+          "description": "Current link speed of the port, in Mbps"
+        },
+        "detail.port_stat.port0.full_duplex": {
+          "type": "boolean",
+          "description": "Whether the port is operating in full-duplex mode"
+        },
+        "detail.port_stat.port0.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "detail.port_stat.port0.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "detail.port_stat.port0.tx_errors": {
+          "type": "integer",
+          "description": "Number of transmit errors observed on the port"
+        },
+        "detail.port_stat.port0.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "detail.port_stat.port0.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "detail.port_stat.port0.rx_errors": {
+          "type": "integer",
+          "description": "Number of receive errors observed on the port"
+        },
+        "detail.port_stat.port0.mac": {
+          "type": "string",
+          "description": "Mist Edge port MAC address reported by Mist"
+        },
+        "detail.port_stat.port0.state": {
+          "type": "string",
+          "description": "Forwarding or operational state reported for the port"
+        },
+        "detail.port_stat.port0.sfp": {
+          "type": "object",
+          "description": "SFP transceiver details reported for a Mist Edge port"
+        },
+        "detail.port_stat.port0.sfp.codes": {
+          "type": "string",
+          "description": "Transceiver capability codes reported by the SFP module"
+        },
+        "detail.port_stat.port0.sfp.part_no": {
+          "type": "string",
+          "description": "Manufacturer part number reported by the SFP module"
+        },
+        "detail.port_stat.port0.sfp.vendor": {
+          "type": "string",
+          "description": "Manufacturer name reported by the SFP module"
+        },
+        "detail.port_stat.port0.sfp.mbps": {
+          "type": "integer",
+          "description": "Nominal transceiver speed, in Mbps"
+        },
+        "detail.port_stat.port0.sfp.serial_no": {
+          "type": "string",
+          "description": "Manufacturer serial number reported by the SFP module"
+        },
+        "detail.port_stat.port0.lacp": {
+          "type": "object",
+          "description": "LACP state and counters for a Mist Edge port"
+        },
+        "detail.port_stat.port0.lacp.rx_state": {
+          "type": "string",
+          "description": "LACP receive state reported for the port"
+        },
+        "detail.port_stat.port0.lacp.rx_lacpdu": {
+          "type": "integer",
+          "description": "Number of LACPDUs received on the port"
+        },
+        "detail.port_stat.port0.lacp.mux_state": {
+          "type": "string",
+          "description": "LACP multiplexer state reported for the port"
+        },
+        "detail.port_stat.port0.lacp.tx_lacpdu": {
+          "type": "integer",
+          "description": "Number of LACPDUs transmitted from the port"
+        },
+        "detail.port_stat.port1": {
+          "type": "object",
+          "description": "Mist Edge port traffic and link status statistics"
+        },
+        "detail.port_stat.port1.up": {
+          "type": "boolean",
+          "description": "Whether the Mist Edge port link is up"
+        },
+        "detail.port_stat.port1.speed": {
+          "type": "integer",
+          "description": "Current link speed of the port, in Mbps"
+        },
+        "detail.port_stat.port1.full_duplex": {
+          "type": "boolean",
+          "description": "Whether the port is operating in full-duplex mode"
+        },
+        "detail.port_stat.port1.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "detail.port_stat.port1.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "detail.port_stat.port1.tx_errors": {
+          "type": "integer",
+          "description": "Number of transmit errors observed on the port"
+        },
+        "detail.port_stat.port1.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "detail.port_stat.port1.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "detail.port_stat.port1.rx_errors": {
+          "type": "integer",
+          "description": "Number of receive errors observed on the port"
+        },
+        "detail.port_stat.port1.mac": {
+          "type": "string",
+          "description": "Mist Edge port MAC address reported by Mist"
+        },
+        "detail.port_stat.port1.state": {
+          "type": "string",
+          "description": "Forwarding or operational state reported for the port"
+        },
+        "detail.port_stat.port1.sfp": {
+          "type": "object",
+          "description": "SFP transceiver details reported for a Mist Edge port"
+        },
+        "detail.port_stat.port1.sfp.codes": {
+          "type": "string",
+          "description": "Transceiver capability codes reported by the SFP module"
+        },
+        "detail.port_stat.port1.sfp.part_no": {
+          "type": "string",
+          "description": "Manufacturer part number reported by the SFP module"
+        },
+        "detail.port_stat.port1.sfp.vendor": {
+          "type": "string",
+          "description": "Manufacturer name reported by the SFP module"
+        },
+        "detail.port_stat.port1.sfp.mbps": {
+          "type": "integer",
+          "description": "Nominal transceiver speed, in Mbps"
+        },
+        "detail.port_stat.port1.sfp.serial_no": {
+          "type": "string",
+          "description": "Manufacturer serial number reported by the SFP module"
+        },
+        "detail.port_stat.port1.lacp": {
+          "type": "object",
+          "description": "LACP state and counters for a Mist Edge port"
+        },
+        "detail.port_stat.port1.lacp.rx_state": {
+          "type": "string",
+          "description": "LACP receive state reported for the port"
+        },
+        "detail.port_stat.port1.lacp.rx_lacpdu": {
+          "type": "integer",
+          "description": "Number of LACPDUs received on the port"
+        },
+        "detail.port_stat.port1.lacp.mux_state": {
+          "type": "string",
+          "description": "LACP multiplexer state reported for the port"
+        },
+        "detail.port_stat.port1.lacp.tx_lacpdu": {
+          "type": "integer",
+          "description": "Number of LACPDUs transmitted from the port"
+        }
+      },
+      "identity": "device_id",
+      "timePaths": [
+        "detail.last_seen"
+      ],
+      "sample": {
+        "device_id": "00000000-0000-0000-1000-020000000001",
+        "event_type": "tunterm-stats",
+        "detail": {
+          "lag_stat": {},
+          "last_seen": 1700000000,
+          "mxcluster_id": "11111111-2222-4333-8444-555555555555",
+          "num_tunnels": 1,
+          "tunterm_stat": {
+            "monitoring_failed": false,
+            "failing_resources": [],
+            "l2tp_listener_critical_resource_failed": false
+          },
+          "uptime": 300,
+          "version": "1.2.3",
+          "drop_stat": {},
+          "inactive_vlans": {},
+          "inactive_vlan_strs": {},
+          "svi_stat": {},
+          "ext_ip": "198.51.100.10",
+          "port_stat": {
+            "port0": {
+              "up": false,
+              "speed": 10,
+              "full_duplex": false,
+              "tx_bytes": 30000,
+              "tx_pkts": 10,
+              "tx_errors": 10,
+              "rx_bytes": 12000,
+              "rx_pkts": 10,
+              "rx_errors": 10,
+              "mac": "020000000001",
+              "state": "up",
+              "rx_crc_errors": 10,
+              "sfp": {
+                "sfftype": 10,
+                "vendor": "Example",
+                "mbps": 10
+              },
+              "lacp": {
+                "rx_lacpdu": 10,
+                "tx_lacpdu": 10
+              }
+            },
+            "port1": {
+              "up": false,
+              "speed": 10,
+              "full_duplex": false,
+              "tx_bytes": 30000,
+              "tx_pkts": 10,
+              "tx_errors": 10,
+              "rx_bytes": 12000,
+              "rx_pkts": 10,
+              "rx_errors": 10,
+              "mac": "020000000001",
+              "state": "up",
+              "rx_crc_errors": 10,
+              "sfp": {
+                "sfftype": 10,
+                "vendor": "Example",
+                "mbps": 10
+              },
+              "lacp": {
+                "rx_lacpdu": 10,
+                "tx_lacpdu": 10
+              }
+            }
+          },
+          "_time": 1700000000
+        }
+      },
+      "examples": [
+        {
+          "device_id": "00000000-0000-0000-1000-020000000001",
+          "event_type": "tunterm-stats",
+          "detail": {
+            "lag_stat": {},
+            "last_seen": 1700000000,
+            "mxcluster_id": "11111111-2222-4333-8444-555555555555",
+            "num_tunnels": 1,
+            "tunterm_stat": {
+              "monitoring_failed": false,
+              "failing_resources": [],
+              "l2tp_listener_critical_resource_failed": false
+            },
+            "uptime": 300,
+            "version": "1.2.3",
+            "drop_stat": {},
+            "inactive_vlans": {},
+            "inactive_vlan_strs": {},
+            "svi_stat": {},
+            "ext_ip": "198.51.100.10",
+            "port_stat": {
+              "port0": {
+                "up": false,
+                "speed": 10,
+                "full_duplex": false,
+                "tx_bytes": 30000,
+                "tx_pkts": 10,
+                "tx_errors": 10,
+                "rx_bytes": 12000,
+                "rx_pkts": 10,
+                "rx_errors": 10,
+                "mac": "020000000001",
+                "state": "up",
+                "rx_crc_errors": 10,
+                "sfp": {
+                  "sfftype": 10,
+                  "vendor": "Example",
+                  "mbps": 10
+                },
+                "lacp": {
+                  "rx_lacpdu": 10,
+                  "tx_lacpdu": 10
+                }
+              },
+              "port1": {
+                "up": false,
+                "speed": 10,
+                "full_duplex": false,
+                "tx_bytes": 30000,
+                "tx_pkts": 10,
+                "tx_errors": 10,
+                "rx_bytes": 12000,
+                "rx_pkts": 10,
+                "rx_errors": 10,
+                "mac": "020000000001",
+                "state": "up",
+                "rx_crc_errors": 10,
+                "sfp": {
+                  "sfftype": 10,
+                  "vendor": "Example",
+                  "mbps": 10
+                },
+                "lacp": {
+                  "rx_lacpdu": 10,
+                  "tx_lacpdu": 10
+                }
+              }
+            },
+            "_time": 1700000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "org-mxedge-upgrades",
+      "name": "Org MxEdge Upgrades",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-mxedge-upgrades",
+      "sha256": "dd27f73611ab71aef0514d1d778c8428fadcaafea4513c9290e8382a5cc332fb",
+      "channel": "/orgs/{org_id}/mxedges",
+      "fields": [
+        "device_id",
+        "event_type",
+        "detail"
+      ],
+      "detailFields": [
+        "timestamp",
+        "status",
+        "progress"
+      ],
+      "sampleEvent": "fwupdate",
+      "variants": [
+        {
+          "shape": {
+            "device_id": [
+              "string"
+            ],
+            "event_type": [
+              "string"
+            ],
+            "detail": [
+              "object"
+            ],
+            "detail.timestamp": [
+              "number"
+            ],
+            "detail.status": [
+              "string"
+            ],
+            "detail.progress": [
+              "number"
+            ]
+          },
+          "event": "fwupdate"
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "org",
+      "policy": "event",
+      "operation": "listOrgMxEdges",
+      "schema": "mxedges",
+      "eventType": "fwupdate",
+      "evidence": {},
+      "metadata": {},
+      "identity": "device_id",
+      "timePaths": [
+        "detail.timestamp"
+      ],
+      "sample": {
+        "device_id": "00000000-0000-0000-1000-020000000001",
+        "event_type": "fwupdate",
+        "detail": {
+          "timestamp": 1700000000,
+          "status": "inprogress",
+          "progress": 45
+        }
+      },
+      "examples": [
+        {
+          "device_id": "00000000-0000-0000-1000-020000000001",
+          "event_type": "fwupdate",
+          "detail": {
+            "timestamp": 1700000000,
+            "status": "inprogress",
+            "progress": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "org-other-devices-sync",
+      "name": "Org Other Devices Sync",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-other-devices-sync",
+      "sha256": "278ee9e75722a2b92b717fc6c4716bc3ea1f853bdf8e308f030583009f0f8a75",
+      "channel": "/orgs/{org_id}/otherdevices/sync",
+      "fields": [
+        "vendor",
+        "status",
+        "text"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "vendor": [
+              "string"
+            ],
+            "status": [
+              "string"
+            ],
+            "text": [
+              "string"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "org",
+      "policy": "standalone",
+      "evidence": {},
+      "metadata": {},
+      "timePaths": [],
+      "sample": {
+        "vendor": "Example",
+        "status": "success"
+      },
+      "examples": [
+        {
+          "vendor": "Example",
+          "status": "success"
+        }
+      ]
+    },
+    {
+      "id": "site-clients-stats",
+      "name": "Site Clients Stats",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-clients-stats",
+      "sha256": "d34fc5a1416229f10902f16d17a547f3b7d753dbf1aaef3e69f134c756c3b159",
+      "channel": "/sites/{site_id}/stats/clients",
+      "fields": [
+        "mac",
+        "last_seen",
+        "username",
+        "hostname",
+        "os",
+        "manufacture",
+        "family",
+        "model",
+        "ip",
+        "ip6",
+        "ap_mac",
+        "ap_id",
+        "ssid",
+        "wlan_id",
+        "psk_id",
+        "uptime",
+        "idle_time",
+        "power_saving",
+        "band",
+        "proto",
+        "key_mgmt",
+        "dual_band",
+        "channel",
+        "vlan_id",
+        "airespace_ifname",
+        "rssi",
+        "snr",
+        "tx_rate",
+        "rx_rate",
+        "tx_bytes",
+        "tx_bps",
+        "tx_packets",
+        "tx_retries",
+        "rx_bytes",
+        "rx_bps",
+        "rx_packets",
+        "rx_retries",
+        "map_id",
+        "x",
+        "y",
+        "x_m",
+        "num_locating_aps",
+        "is_guest",
+        "guest",
+        "airwatch",
+        "_ttl"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "last_seen": [
+              "number"
+            ],
+            "username": [
+              "string"
+            ],
+            "hostname": [
+              "string"
+            ],
+            "os": [
+              "string"
+            ],
+            "manufacture": [
+              "string"
+            ],
+            "family": [
+              "string"
+            ],
+            "model": [
+              "string"
+            ],
+            "ip": [
+              "string"
+            ],
+            "ip6": [
+              "string"
+            ],
+            "ap_mac": [
+              "string"
+            ],
+            "ap_id": [
+              "string"
+            ],
+            "ssid": [
+              "string"
+            ],
+            "wlan_id": [
+              "string"
+            ],
+            "psk_id": [
+              "string"
+            ],
+            "uptime": [
+              "number"
+            ],
+            "idle_time": [
+              "number"
+            ],
+            "power_saving": [
+              "boolean"
+            ],
+            "band": [
+              "string"
+            ],
+            "proto": [
+              "string"
+            ],
+            "key_mgmt": [
+              "string"
+            ],
+            "dual_band": [
+              "boolean"
+            ],
+            "channel": [
+              "number"
+            ],
+            "vlan_id": [
+              "string"
+            ],
+            "airespace_ifname": [
+              "string"
+            ],
+            "rssi": [
+              "number"
+            ],
+            "snr": [
+              "number"
+            ],
+            "tx_rate": [
+              "number"
+            ],
+            "rx_rate": [
+              "number"
+            ],
+            "tx_bytes": [
+              "number"
+            ],
+            "tx_bps": [
+              "number"
+            ],
+            "tx_packets": [
+              "number"
+            ],
+            "tx_retries": [
+              "number"
+            ],
+            "rx_bytes": [
+              "number"
+            ],
+            "rx_bps": [
+              "number"
+            ],
+            "rx_packets": [
+              "number"
+            ],
+            "rx_retries": [
+              "number"
+            ],
+            "map_id": [
+              "string"
+            ],
+            "x": [
+              "number"
+            ],
+            "y": [
+              "number"
+            ],
+            "x_m": [
+              "number"
+            ],
+            "num_locating_aps": [
+              "number"
+            ],
+            "is_guest": [
+              "boolean"
+            ],
+            "guest": [
+              "object"
+            ],
+            "guest.authorized": [
+              "boolean"
+            ],
+            "guest.authorized_time": [
+              "number"
+            ],
+            "guest.authorized_expiring_time": [
+              "number"
+            ],
+            "guest.name": [
+              "string"
+            ],
+            "guest.email": [
+              "string"
+            ],
+            "guest.company": [
+              "string"
+            ],
+            "guest.field1": [
+              "string"
+            ],
+            "guest.cross_site": [
+              "boolean"
+            ],
+            "airwatch": [
+              "object"
+            ],
+            "airwatch.authorized": [
+              "boolean"
+            ],
+            "_ttl": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "site",
+      "policy": "automatic",
+      "operation": "listSiteWirelessClientsStats",
+      "schema": "stats_client_any_of",
+      "evidence": {
+        "mac": "string",
+        "last_seen": "number",
+        "username": "string",
+        "hostname": "string",
+        "os": "string",
+        "manufacture": "string",
+        "family": "string",
+        "model": "string",
+        "ip": "string",
+        "ap_mac": "string",
+        "ap_id": "string",
+        "ssid": "string",
+        "wlan_id": "string",
+        "psk_id": "string",
+        "uptime": "number",
+        "idle_time": "number",
+        "power_saving": "boolean",
+        "band": "string",
+        "proto": "string",
+        "key_mgmt": "string",
+        "dual_band": "boolean",
+        "channel": "integer",
+        "vlan_id": "number",
+        "airespace_ifname": "string",
+        "rssi": "number",
+        "snr": "number",
+        "tx_rate": [
+          "number",
+          "null"
+        ],
+        "rx_rate": [
+          "number",
+          "null"
+        ],
+        "tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "tx_bps": [
+          "integer",
+          "null"
+        ],
+        "tx_retries": [
+          "integer",
+          "null"
+        ],
+        "rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "rx_bps": [
+          "integer",
+          "null"
+        ],
+        "rx_retries": [
+          "integer",
+          "null"
+        ],
+        "map_id": "string",
+        "x": "number",
+        "y": "number",
+        "x_m": "number",
+        "num_locating_aps": "integer",
+        "is_guest": "boolean",
+        "guest": "object",
+        "airwatch": "object",
+        "guest.authorized": "boolean",
+        "guest.authorized_time": "number",
+        "guest.authorized_expiring_time": "number",
+        "guest.name": "string",
+        "guest.email": "string",
+        "guest.company": "string",
+        "guest.field1": "string",
+        "airwatch.authorized": "boolean"
+      },
+      "metadata": {
+        "mac": {
+          "type": "string",
+          "description": "Wired client MAC address observed on the AP Ethernet port"
+        },
+        "last_seen": {
+          "type": "number",
+          "description": "Time when transmit or receive traffic was last observed for the wired client"
+        },
+        "username": {
+          "type": "string",
+          "description": "User identity learned from 802.1X, per-user PSK, or user portal authentication"
+        },
+        "hostname": {
+          "type": "string",
+          "description": "DHCP hostname learned for the wireless client"
+        },
+        "os": {
+          "type": "string",
+          "description": "Device os, through fingerprinting"
+        },
+        "manufacture": {
+          "type": "string",
+          "description": "Device manufacture, through fingerprinting or OUI"
+        },
+        "family": {
+          "type": "string",
+          "description": "Device family, through fingerprinting. iPod / Nexus Galaxy / Windows Mobile or CE …"
+        },
+        "model": {
+          "type": "string",
+          "description": "Device model, may be available if we can identify them"
+        },
+        "ip": {
+          "type": "string",
+          "description": "Current IP address reported for the wireless client"
+        },
+        "ap_mac": {
+          "type": "string",
+          "description": "AP the client is connected to"
+        },
+        "ap_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "AP ID the client is connected to"
+        },
+        "ssid": {
+          "type": "string",
+          "description": "Wireless SSID used by the client connection"
+        },
+        "wlan_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "WLAN ID the client is connected to"
+        },
+        "psk_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "PSK id (if multi-psk is used)"
+        },
+        "uptime": {
+          "type": "number",
+          "description": "Elapsed time since the wired client connected, in seconds"
+        },
+        "idle_time": {
+          "type": "number",
+          "description": "How long, in seconds, has the client been idle (since the last RX packet)"
+        },
+        "power_saving": {
+          "type": "boolean",
+          "description": "If it’s currently in power-save mode"
+        },
+        "band": {
+          "type": "string",
+          "description": "enum: `24`, `5`, `5-dedicated`, `5-selectable`, `6`, `6-dedicated`, `6-selectable`"
+        },
+        "proto": {
+          "type": "string",
+          "description": "enum: `a`, `ac`, `ax`, `b`, `be`, `g`, `n`"
+        },
+        "key_mgmt": {
+          "type": "string",
+          "description": "Security key-management and cipher suite used by the wireless client"
+        },
+        "dual_band": {
+          "type": "boolean",
+          "description": "Whether the client is dual_band capable (determined by whether we’ve seen probe requests from both bands)"
+        },
+        "channel": {
+          "type": "integer",
+          "description": "Radio channel used by the wireless client connection"
+        },
+        "vlan_id": {
+          "type": "number",
+          "description": "VLAN identifier used by the wired client, when present"
+        },
+        "airespace_ifname": {
+          "type": "string",
+          "description": "RADIUS Airespace interface name reported for the wireless client, when available"
+        },
+        "rssi": {
+          "type": "number",
+          "description": "Received signal strength indicator for the wireless client, in dBm"
+        },
+        "snr": {
+          "type": "number",
+          "description": "Signal-to-noise ratio for the wireless client connection"
+        },
+        "tx_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "float",
+          "description": "Transmit data rate reported for a wireless or mesh link, in Mbps"
+        },
+        "rx_rate": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "float",
+          "description": "Receive data rate reported for a wireless or mesh link, in Mbps"
+        },
+        "tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "tx_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Rate of transmitting traffic, bits/seconds, last known"
+        },
+        "tx_retries": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Amount of tx retries"
+        },
+        "rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "rx_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Rate of receiving traffic, bits/seconds, last known"
+        },
+        "rx_retries": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Amount of rx retries"
+        },
+        "map_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Estimated client location - map_id"
+        },
+        "x": {
+          "type": "number",
+          "format": "double",
+          "description": "Estimated client location in pixels"
+        },
+        "y": {
+          "type": "number",
+          "format": "double",
+          "description": "Estimated client location in pixels"
+        },
+        "x_m": {
+          "type": "number",
+          "format": "double",
+          "description": "Estimated client location in meter"
+        },
+        "num_locating_aps": {
+          "type": "integer",
+          "description": "Number of APs used to locate this client"
+        },
+        "is_guest": {
+          "type": "boolean",
+          "description": "Whether this is a guest"
+        },
+        "guest": {
+          "type": "object",
+          "description": "Guest authorization record at site scope"
+        },
+        "guest.authorized": {
+          "type": "boolean",
+          "description": "Whether the guest is currently authorized"
+        },
+        "guest.authorized_time": {
+          "type": "number",
+          "description": "Unix timestamp when the guest was authorized"
+        },
+        "guest.authorized_expiring_time": {
+          "type": "number",
+          "description": "Unix timestamp when the guest authorization expires"
+        },
+        "guest.name": {
+          "type": "string",
+          "description": "Optional name provided by the guest during registration"
+        },
+        "guest.email": {
+          "type": "string",
+          "format": "email",
+          "description": "Optional email address provided by the guest during registration"
+        },
+        "guest.company": {
+          "type": "string",
+          "description": "Optional company name provided by the guest during registration"
+        },
+        "guest.field1": {
+          "type": "string",
+          "description": "Optional custom field 1 value provided by the guest during registration"
+        },
+        "airwatch": {
+          "type": "object",
+          "description": "AirWatch authorization information reported for a wireless client"
+        },
+        "airwatch.authorized": {
+          "type": "boolean",
+          "description": "Whether the wireless client is authorized by AirWatch"
+        }
+      },
+      "identity": "mac",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "mac": "020000000001",
+        "last_seen": 1700000000,
+        "hostname": "demo-client",
+        "os": "Linux",
+        "manufacture": "Example",
+        "family": "Desktop",
+        "model": "Demo",
+        "ip": "192.0.2.10",
+        "ip6": "2001:db8::10",
+        "ap_mac": "020000000002",
+        "ap_id": "11111111-2222-4333-8444-555555555555",
+        "ssid": "Example",
+        "wlan_id": "11111111-2222-4333-8444-555555555555",
+        "uptime": 300,
+        "idle_time": 10,
+        "power_saving": false,
+        "band": "5",
+        "proto": "ac",
+        "dual_band": false,
+        "channel": 36,
+        "vlan_id": "20",
+        "rssi": -58,
+        "snr": 34,
+        "tx_rate": 866,
+        "rx_rate": 433,
+        "tx_bytes": 30000,
+        "tx_bps": 10,
+        "tx_packets": 10,
+        "tx_retries": 10,
+        "rx_bytes": 12000,
+        "rx_bps": 10,
+        "rx_packets": 10,
+        "rx_retries": 10,
+        "map_id": "11111111-2222-4333-8444-555555555555",
+        "x": 12,
+        "y": 18,
+        "x_m": 1.2,
+        "num_locating_aps": 1,
+        "is_guest": false,
+        "guest": {},
+        "airwatch": {
+          "authorized": false
+        },
+        "_ttl": 10
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "last_seen": 1700000000,
+          "hostname": "demo-client",
+          "os": "Linux",
+          "manufacture": "Example",
+          "family": "Desktop",
+          "model": "Demo",
+          "ip": "192.0.2.10",
+          "ip6": "2001:db8::10",
+          "ap_mac": "020000000002",
+          "ap_id": "11111111-2222-4333-8444-555555555555",
+          "ssid": "Example",
+          "wlan_id": "11111111-2222-4333-8444-555555555555",
+          "uptime": 300,
+          "idle_time": 10,
+          "power_saving": false,
+          "band": "5",
+          "proto": "ac",
+          "dual_band": false,
+          "channel": 36,
+          "vlan_id": "20",
+          "rssi": -58,
+          "snr": 34,
+          "tx_rate": 866,
+          "rx_rate": 433,
+          "tx_bytes": 30000,
+          "tx_bps": 10,
+          "tx_packets": 10,
+          "tx_retries": 10,
+          "rx_bytes": 12000,
+          "rx_bps": 10,
+          "rx_packets": 10,
+          "rx_retries": 10,
+          "map_id": "11111111-2222-4333-8444-555555555555",
+          "x": 12,
+          "y": 18,
+          "x_m": 1.2,
+          "num_locating_aps": 1,
+          "is_guest": false,
+          "guest": {},
+          "airwatch": {
+            "authorized": false
+          },
+          "_ttl": 10
+        }
+      ]
+    },
+    {
+      "id": "site-devices-stats",
+      "name": "Site Devices Stats",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-devices-stats",
+      "sha256": "a9f0a2323505cee28662d9debbafad96d45ec2929bd1adfb628a174a515d61b4",
+      "channel": "/sites/{site_id}/stats/devices",
+      "fields": [
+        "mac",
+        "version",
+        "ip",
+        "ext_ip",
+        "power_src",
+        "uptime",
+        "last_seen",
+        "num_clients",
+        "ip_stat",
+        "radio_stat",
+        "port_stat",
+        "lldp_stat",
+        "l2tp_stat",
+        "rx_bytes",
+        "rx_pkts",
+        "tx_pkts",
+        "tx_bytes",
+        "tx_bps",
+        "rx_bps",
+        "cpu_stat",
+        "memory_stat"
+      ],
+      "detailFields": [],
+      "variants": [
+        {
+          "shape": {
+            "mac": [
+              "string"
+            ],
+            "version": [
+              "string"
+            ],
+            "ip": [
+              "string"
+            ],
+            "ext_ip": [
+              "string"
+            ],
+            "power_src": [
+              "string"
+            ],
+            "uptime": [
+              "number"
+            ],
+            "last_seen": [
+              "number"
+            ],
+            "num_clients": [
+              "number"
+            ],
+            "ip_stat": [
+              "object"
+            ],
+            "ip_stat.ip": [
+              "string"
+            ],
+            "ip_stat.netmask": [
+              "string"
+            ],
+            "ip_stat.gateway": [
+              "string"
+            ],
+            "ip_stat.ip6": [
+              "string"
+            ],
+            "ip_stat.netmask6": [
+              "string"
+            ],
+            "ip_stat.gateway6": [
+              "string"
+            ],
+            "ip_stat.dns": [
+              "array"
+            ],
+            "ip_stat.dns[]": [
+              "string"
+            ],
+            "ip_stat.ips": [
+              "object"
+            ],
+            "ip_stat.ips.vlan1": [
+              "string"
+            ],
+            "radio_stat": [
+              "object"
+            ],
+            "radio_stat.band_5": [
+              "object"
+            ],
+            "radio_stat.band_5.mac": [
+              "string"
+            ],
+            "radio_stat.band_5.tx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_5.bandwidth": [
+              "number"
+            ],
+            "radio_stat.band_5.channel": [
+              "number"
+            ],
+            "radio_stat.band_5.power": [
+              "number"
+            ],
+            "radio_stat.band_5.tx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_5.rx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_5.rx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_5.num_clients": [
+              "number"
+            ],
+            "radio_stat.band_24": [
+              "object"
+            ],
+            "radio_stat.band_24.mac": [
+              "string"
+            ],
+            "radio_stat.band_24.tx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_24.bandwidth": [
+              "number"
+            ],
+            "radio_stat.band_24.channel": [
+              "number"
+            ],
+            "radio_stat.band_24.power": [
+              "number"
+            ],
+            "radio_stat.band_24.tx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_24.rx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_24.rx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_24.num_clients": [
+              "number"
+            ],
+            "radio_stat.band_6": [
+              "object"
+            ],
+            "radio_stat.band_6.mac": [
+              "string"
+            ],
+            "radio_stat.band_6.tx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_6.bandwidth": [
+              "number"
+            ],
+            "radio_stat.band_6.channel": [
+              "number"
+            ],
+            "radio_stat.band_6.power": [
+              "number"
+            ],
+            "radio_stat.band_6.tx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_6.rx_pkts": [
+              "number"
+            ],
+            "radio_stat.band_6.rx_bytes": [
+              "number"
+            ],
+            "radio_stat.band_6.num_clients": [
+              "number"
+            ],
+            "port_stat": [
+              "object"
+            ],
+            "port_stat.module": [
+              "object"
+            ],
+            "port_stat.module.tx_pkts": [
+              "number"
+            ],
+            "port_stat.module.rx_pkts": [
+              "number"
+            ],
+            "port_stat.module.rx_bytes": [
+              "number"
+            ],
+            "port_stat.module.tx_bytes": [
+              "number"
+            ],
+            "port_stat.module.rx_peak_bps": [
+              "number"
+            ],
+            "port_stat.module.tx_peak_bps": [
+              "number"
+            ],
+            "port_stat.module.full_duplex": [
+              "boolean"
+            ],
+            "port_stat.module.speed": [
+              "number"
+            ],
+            "port_stat.module.up": [
+              "boolean"
+            ],
+            "port_stat.module.rx_errors": [
+              "number"
+            ],
+            "port_stat.eth3": [
+              "object"
+            ],
+            "port_stat.eth3.tx_pkts": [
+              "number"
+            ],
+            "port_stat.eth3.rx_pkts": [
+              "number"
+            ],
+            "port_stat.eth3.rx_bytes": [
+              "number"
+            ],
+            "port_stat.eth3.tx_bytes": [
+              "number"
+            ],
+            "port_stat.eth3.rx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth3.tx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth3.full_duplex": [
+              "boolean"
+            ],
+            "port_stat.eth3.speed": [
+              "number"
+            ],
+            "port_stat.eth3.up": [
+              "boolean"
+            ],
+            "port_stat.eth3.rx_errors": [
+              "number"
+            ],
+            "port_stat.eth2": [
+              "object"
+            ],
+            "port_stat.eth2.tx_pkts": [
+              "number"
+            ],
+            "port_stat.eth2.rx_pkts": [
+              "number"
+            ],
+            "port_stat.eth2.rx_bytes": [
+              "number"
+            ],
+            "port_stat.eth2.tx_bytes": [
+              "number"
+            ],
+            "port_stat.eth2.rx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth2.tx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth2.full_duplex": [
+              "boolean"
+            ],
+            "port_stat.eth2.speed": [
+              "number"
+            ],
+            "port_stat.eth2.up": [
+              "boolean"
+            ],
+            "port_stat.eth2.rx_errors": [
+              "number"
+            ],
+            "port_stat.eth1": [
+              "object"
+            ],
+            "port_stat.eth1.tx_pkts": [
+              "number"
+            ],
+            "port_stat.eth1.rx_pkts": [
+              "number"
+            ],
+            "port_stat.eth1.rx_bytes": [
+              "number"
+            ],
+            "port_stat.eth1.tx_bytes": [
+              "number"
+            ],
+            "port_stat.eth1.rx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth1.tx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth1.full_duplex": [
+              "boolean"
+            ],
+            "port_stat.eth1.speed": [
+              "number"
+            ],
+            "port_stat.eth1.up": [
+              "boolean"
+            ],
+            "port_stat.eth1.rx_errors": [
+              "number"
+            ],
+            "port_stat.eth0": [
+              "object"
+            ],
+            "port_stat.eth0.tx_pkts": [
+              "number"
+            ],
+            "port_stat.eth0.rx_pkts": [
+              "number"
+            ],
+            "port_stat.eth0.rx_bytes": [
+              "number"
+            ],
+            "port_stat.eth0.tx_bytes": [
+              "number"
+            ],
+            "port_stat.eth0.rx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth0.tx_peak_bps": [
+              "number"
+            ],
+            "port_stat.eth0.full_duplex": [
+              "boolean"
+            ],
+            "port_stat.eth0.speed": [
+              "number"
+            ],
+            "port_stat.eth0.up": [
+              "boolean"
+            ],
+            "port_stat.eth0.rx_errors": [
+              "number"
+            ],
+            "lldp_stat": [
+              "object"
+            ],
+            "lldp_stat.system_name": [
+              "string"
+            ],
+            "lldp_stat.system_desc": [
+              "string"
+            ],
+            "lldp_stat.mgmt_addr": [
+              "string"
+            ],
+            "lldp_stat.lldp_med_supported": [
+              "boolean"
+            ],
+            "lldp_stat.port_desc": [
+              "string"
+            ],
+            "lldp_stat.port_id": [
+              "string"
+            ],
+            "lldp_stat.power_request_count": [
+              "number"
+            ],
+            "lldp_stat.power_allocated": [
+              "number"
+            ],
+            "lldp_stat.power_draw": [
+              "number"
+            ],
+            "lldp_stat.power_requested": [
+              "number"
+            ],
+            "l2tp_stat": [
+              "object"
+            ],
+            "rx_bytes": [
+              "number"
+            ],
+            "rx_pkts": [
+              "number"
+            ],
+            "tx_pkts": [
+              "number"
+            ],
+            "tx_bytes": [
+              "number"
+            ],
+            "tx_bps": [
+              "number"
+            ],
+            "rx_bps": [
+              "number"
+            ],
+            "cpu_stat": [
+              "object"
+            ],
+            "cpu_stat.system": [
+              "number"
+            ],
+            "cpu_stat.idle": [
+              "number"
+            ],
+            "cpu_stat.interrupt": [
+              "number"
+            ],
+            "cpu_stat.user": [
+              "number"
+            ],
+            "cpu_stat.load_avg": [
+              "array"
+            ],
+            "cpu_stat.load_avg[]": [
+              "number"
+            ],
+            "memory_stat": [
+              "object"
+            ],
+            "memory_stat.usage": [
+              "number"
+            ]
+          }
+        }
+      ],
+      "deviceTypes": [
+        "ap",
+        "gateway",
+        "switch"
+      ],
+      "deviceFields": {
+        "ap": [
+          "ext_ip",
+          "ip",
+          "ip_stat",
+          "l2tp_stat",
+          "last_seen",
+          "lldp_stat",
+          "mac",
+          "num_clients",
+          "port_stat",
+          "power_src",
+          "radio_stat",
+          "rx_bps",
+          "rx_bytes",
+          "rx_pkts",
+          "tx_bps",
+          "tx_bytes",
+          "tx_pkts",
+          "uptime",
+          "version"
+        ],
+        "gateway": [
+          "cpu_stat",
+          "ext_ip",
+          "ip",
+          "ip_stat",
+          "last_seen",
+          "mac",
+          "memory_stat",
+          "uptime",
+          "version"
+        ],
+        "switch": [
+          "cpu_stat",
+          "ext_ip",
+          "ip",
+          "ip_stat",
+          "last_seen",
+          "mac",
+          "memory_stat",
+          "uptime",
+          "version"
+        ]
+      },
+      "scope": "site",
+      "policy": "automatic",
+      "operation": "listSiteDevicesStats",
+      "schema": "stats_devices",
+      "evidence": {
+        "mac": "string",
+        "version": [
+          "string",
+          "null"
+        ],
+        "ip": [
+          "string",
+          "null"
+        ],
+        "ext_ip": [
+          "string",
+          "null"
+        ],
+        "power_src": [
+          "string",
+          "null"
+        ],
+        "uptime": [
+          "number",
+          "null"
+        ],
+        "last_seen": [
+          "number",
+          "null"
+        ],
+        "num_clients": [
+          "integer",
+          "null"
+        ],
+        "ip_stat": "object",
+        "radio_stat": "object",
+        "port_stat": [
+          "object",
+          "null"
+        ],
+        "lldp_stat": "object",
+        "l2tp_stat": "object",
+        "rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "tx_bps": [
+          "integer",
+          "null"
+        ],
+        "rx_bps": [
+          "integer",
+          "null"
+        ],
+        "cpu_stat": "object",
+        "memory_stat": "object",
+        "ip_stat.ip": [
+          "string",
+          "null"
+        ],
+        "ip_stat.netmask": [
+          "string",
+          "null"
+        ],
+        "ip_stat.gateway": [
+          "string",
+          "null"
+        ],
+        "ip_stat.ip6": [
+          "string",
+          "null"
+        ],
+        "ip_stat.netmask6": [
+          "string",
+          "null"
+        ],
+        "ip_stat.gateway6": [
+          "string",
+          "null"
+        ],
+        "ip_stat.dns": "array",
+        "ip_stat.dns[]": "string",
+        "ip_stat.ips": "object",
+        "ip_stat.ips.vlan1": [
+          "string",
+          "null"
+        ],
+        "radio_stat.band_5": "object",
+        "radio_stat.band_5.mac": [
+          "string",
+          "null"
+        ],
+        "radio_stat.band_5.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.bandwidth": "integer",
+        "radio_stat.band_5.channel": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.power": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_5.num_clients": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24": "object",
+        "radio_stat.band_24.mac": [
+          "string",
+          "null"
+        ],
+        "radio_stat.band_24.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.bandwidth": "integer",
+        "radio_stat.band_24.channel": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.power": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_24.num_clients": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6": "object",
+        "radio_stat.band_6.mac": [
+          "string",
+          "null"
+        ],
+        "radio_stat.band_6.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.bandwidth": "integer",
+        "radio_stat.band_6.channel": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.power": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "radio_stat.band_6.num_clients": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module": "object",
+        "port_stat.module.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.rx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.tx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.full_duplex": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.module.speed": [
+          "integer",
+          "null"
+        ],
+        "port_stat.module.up": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.module.rx_errors": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3": "object",
+        "port_stat.eth3.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.rx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.tx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.full_duplex": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth3.speed": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth3.up": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth3.rx_errors": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2": "object",
+        "port_stat.eth2.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.rx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.tx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.full_duplex": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth2.speed": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth2.up": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth2.rx_errors": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1": "object",
+        "port_stat.eth1.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.rx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.tx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.full_duplex": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth1.speed": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth1.up": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth1.rx_errors": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0": "object",
+        "port_stat.eth0.tx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.rx_pkts": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.rx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.tx_bytes": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.rx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.tx_peak_bps": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.full_duplex": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth0.speed": [
+          "integer",
+          "null"
+        ],
+        "port_stat.eth0.up": [
+          "boolean",
+          "null"
+        ],
+        "port_stat.eth0.rx_errors": [
+          "integer",
+          "null"
+        ],
+        "lldp_stat.system_name": [
+          "string",
+          "null"
+        ],
+        "lldp_stat.system_desc": [
+          "string",
+          "null"
+        ],
+        "lldp_stat.mgmt_addr": [
+          "string",
+          "null"
+        ],
+        "lldp_stat.lldp_med_supported": [
+          "boolean",
+          "null"
+        ],
+        "lldp_stat.port_desc": [
+          "string",
+          "null"
+        ],
+        "lldp_stat.port_id": [
+          "string",
+          "null"
+        ],
+        "lldp_stat.power_request_count": [
+          "integer",
+          "null"
+        ],
+        "lldp_stat.power_allocated": [
+          "number",
+          "null"
+        ],
+        "lldp_stat.power_draw": [
+          "number",
+          "null"
+        ],
+        "lldp_stat.power_requested": [
+          "number",
+          "null"
+        ],
+        "cpu_stat.system": [
+          "number",
+          "null"
+        ],
+        "cpu_stat.idle": [
+          "number",
+          "null"
+        ],
+        "cpu_stat.interrupt": [
+          "number",
+          "null"
+        ],
+        "cpu_stat.user": [
+          "number",
+          "null"
+        ],
+        "cpu_stat.load_avg": "array",
+        "cpu_stat.load_avg[]": "number",
+        "memory_stat.usage": "number"
+      },
+      "metadata": {
+        "mac": {
+          "type": "string",
+          "description": "Gateway MAC address reported by Mist"
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Software version running on the gateway"
+        },
+        "ip": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Management IP address reported for the gateway"
+        },
+        "ext_ip": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Public IP address observed for the gateway"
+        },
+        "power_src": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "DC Input / PoE 802.3at / PoE 802.3af / LLDP / ? (unknown)"
+        },
+        "uptime": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Elapsed time since the gateway last booted, in seconds"
+        },
+        "last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        },
+        "num_clients": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "How many wireless clients are currently connected"
+        },
+        "ip_stat": {
+          "type": "object",
+          "description": "Read-only IP addressing status reported by a device interface"
+        },
+        "ip_stat.ip": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv4 address for the interface, when available"
+        },
+        "ip_stat.netmask": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv4 subnet mask for the interface, when available"
+        },
+        "ip_stat.gateway": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv4 default gateway for the interface, when available"
+        },
+        "ip_stat.ip6": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv6 address for the interface, when available"
+        },
+        "ip_stat.netmask6": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv6 prefix length for the interface, when available"
+        },
+        "ip_stat.gateway6": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Current IPv6 default gateway for the interface, when available"
+        },
+        "ip_stat.dns": {
+          "type": "array",
+          "description": "Unique string values returned or accepted by this schema"
+        },
+        "ip_stat.dns[]": {
+          "type": "string"
+        },
+        "ip_stat.ips": {
+          "type": "object",
+          "description": "Per-VLAN IP address summaries keyed by VLAN name"
+        },
+        "ip_stat.ips.vlan1": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Property key is the VLAN name"
+        },
+        "radio_stat": {
+          "type": "object",
+          "description": "Per-band radio statistics reported by an AP"
+        },
+        "radio_stat.band_5": {
+          "type": "object",
+          "description": "Runtime radio statistics for an access point radio"
+        },
+        "radio_stat.band_5.mac": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Radio base MAC address; a base radio MAC can represent up to 16 BSSIDs (e.g. 5c5b350001a0-5c5b350001af)"
+        },
+        "radio_stat.band_5.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "radio_stat.band_5.bandwidth": {
+          "type": "integer",
+          "description": "channel width for the band.enum: `0`(disabled, response only), `20`, `40`, `80` (only applicable for band_5 and band_6), `160` (only for band_6)"
+        },
+        "radio_stat.band_5.channel": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Current channel the radio is running on"
+        },
+        "radio_stat.band_5.power": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Transmit power (in dBm)"
+        },
+        "radio_stat.band_5.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "radio_stat.band_5.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "radio_stat.band_5.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "radio_stat.band_5.num_clients": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of clients currently connected on this radio"
+        },
+        "radio_stat.band_24": {
+          "type": "object",
+          "description": "Runtime radio statistics for an access point radio"
+        },
+        "radio_stat.band_24.mac": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Radio base MAC address; a base radio MAC can represent up to 16 BSSIDs (e.g. 5c5b350001a0-5c5b350001af)"
+        },
+        "radio_stat.band_24.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "radio_stat.band_24.bandwidth": {
+          "type": "integer",
+          "description": "channel width for the band.enum: `0`(disabled, response only), `20`, `40`, `80` (only applicable for band_5 and band_6), `160` (only for band_6)"
+        },
+        "radio_stat.band_24.channel": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Current channel the radio is running on"
+        },
+        "radio_stat.band_24.power": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Transmit power (in dBm)"
+        },
+        "radio_stat.band_24.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "radio_stat.band_24.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "radio_stat.band_24.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "radio_stat.band_24.num_clients": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of clients currently connected on this radio"
+        },
+        "radio_stat.band_6": {
+          "type": "object",
+          "description": "Runtime radio statistics for an access point radio"
+        },
+        "radio_stat.band_6.mac": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Radio base MAC address; a base radio MAC can represent up to 16 BSSIDs (e.g. 5c5b350001a0-5c5b350001af)"
+        },
+        "radio_stat.band_6.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "radio_stat.band_6.bandwidth": {
+          "type": "integer",
+          "description": "channel width for the band.enum: `0`(disabled, response only), `20`, `40`, `80` (only applicable for band_5 and band_6), `160` (only for band_6)"
+        },
+        "radio_stat.band_6.channel": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Current channel the radio is running on"
+        },
+        "radio_stat.band_6.power": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Transmit power (in dBm)"
+        },
+        "radio_stat.band_6.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "radio_stat.band_6.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "radio_stat.band_6.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "radio_stat.band_6.num_clients": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of clients currently connected on this radio"
+        },
+        "port_stat": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Property key is the port name (e.g. `eth0`)"
+        },
+        "port_stat.module": {
+          "type": "object",
+          "description": "Ethernet port statistics reported by an AP"
+        },
+        "port_stat.module.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "port_stat.module.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "port_stat.module.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "port_stat.module.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "port_stat.module.rx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak receive throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.module.tx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak transmit throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.module.full_duplex": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port is operating in full-duplex mode"
+        },
+        "port_stat.module.speed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Negotiated Ethernet link speed for the AP port, in Mbps"
+        },
+        "port_stat.module.up": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port link is up"
+        },
+        "port_stat.module.rx_errors": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Receive error count reported for the AP Ethernet port"
+        },
+        "port_stat.eth3": {
+          "type": "object",
+          "description": "Ethernet port statistics reported by an AP"
+        },
+        "port_stat.eth3.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "port_stat.eth3.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "port_stat.eth3.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "port_stat.eth3.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "port_stat.eth3.rx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak receive throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth3.tx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak transmit throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth3.full_duplex": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port is operating in full-duplex mode"
+        },
+        "port_stat.eth3.speed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Negotiated Ethernet link speed for the AP port, in Mbps"
+        },
+        "port_stat.eth3.up": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port link is up"
+        },
+        "port_stat.eth3.rx_errors": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Receive error count reported for the AP Ethernet port"
+        },
+        "port_stat.eth2": {
+          "type": "object",
+          "description": "Ethernet port statistics reported by an AP"
+        },
+        "port_stat.eth2.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "port_stat.eth2.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "port_stat.eth2.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "port_stat.eth2.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "port_stat.eth2.rx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak receive throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth2.tx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak transmit throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth2.full_duplex": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port is operating in full-duplex mode"
+        },
+        "port_stat.eth2.speed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Negotiated Ethernet link speed for the AP port, in Mbps"
+        },
+        "port_stat.eth2.up": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port link is up"
+        },
+        "port_stat.eth2.rx_errors": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Receive error count reported for the AP Ethernet port"
+        },
+        "port_stat.eth1": {
+          "type": "object",
+          "description": "Ethernet port statistics reported by an AP"
+        },
+        "port_stat.eth1.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "port_stat.eth1.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "port_stat.eth1.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "port_stat.eth1.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "port_stat.eth1.rx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak receive throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth1.tx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak transmit throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth1.full_duplex": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port is operating in full-duplex mode"
+        },
+        "port_stat.eth1.speed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Negotiated Ethernet link speed for the AP port, in Mbps"
+        },
+        "port_stat.eth1.up": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port link is up"
+        },
+        "port_stat.eth1.rx_errors": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Receive error count reported for the AP Ethernet port"
+        },
+        "port_stat.eth0": {
+          "type": "object",
+          "description": "Ethernet port statistics reported by an AP"
+        },
+        "port_stat.eth0.tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "port_stat.eth0.rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "port_stat.eth0.rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "port_stat.eth0.tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "port_stat.eth0.rx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak receive throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth0.tx_peak_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Peak transmit throughput on the AP Ethernet port, in bits per second"
+        },
+        "port_stat.eth0.full_duplex": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port is operating in full-duplex mode"
+        },
+        "port_stat.eth0.speed": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Negotiated Ethernet link speed for the AP port, in Mbps"
+        },
+        "port_stat.eth0.up": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether the AP Ethernet port link is up"
+        },
+        "port_stat.eth0.rx_errors": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Receive error count reported for the AP Ethernet port"
+        },
+        "lldp_stat": {
+          "type": "object",
+          "description": "LLDP neighbor information and power negotiations. For backward compatibility, when multiple neighbors exist, only information from the first neighbor is displayed."
+        },
+        "lldp_stat.system_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Name of the switch"
+        },
+        "lldp_stat.system_desc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Description provided by switch"
+        },
+        "lldp_stat.mgmt_addr": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Management IP address of the switch"
+        },
+        "lldp_stat.lldp_med_supported": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "description": "Whether it support LLDP-MED"
+        },
+        "lldp_stat.port_desc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Port description, e.g. “2/20”, “Port 2 on Switch0”"
+        },
+        "lldp_stat.port_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "LLDP neighbor port identifier"
+        },
+        "lldp_stat.power_request_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Number of negotiations, if it keeps increasing, we don’ t have a stable power"
+        },
+        "lldp_stat.power_allocated": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "In mW, power allocated by PSE"
+        },
+        "lldp_stat.power_draw": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "In mW, total power needed by PD"
+        },
+        "lldp_stat.power_requested": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "In mW, power requested by PD"
+        },
+        "l2tp_stat": {
+          "type": "object",
+          "description": "L2TP tunnel status (key is the wxtunnel_id)"
+        },
+        "rx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic received since connection"
+        },
+        "rx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets received since connection"
+        },
+        "tx_pkts": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of packets sent since connection"
+        },
+        "tx_bytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Amount of traffic sent since connection"
+        },
+        "tx_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Rate of transmitting traffic, bits/seconds, last known"
+        },
+        "rx_bps": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "int64",
+          "description": "Rate of receiving traffic, bits/seconds, last known"
+        },
+        "cpu_stat": {
+          "type": "object",
+          "description": "CPU utilization breakdown for a device"
+        },
+        "cpu_stat.system": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by system processes"
+        },
+        "cpu_stat.idle": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time that is idle"
+        },
+        "cpu_stat.interrupt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by interrupts"
+        },
+        "cpu_stat.user": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by user processes"
+        },
+        "cpu_stat.load_avg": {
+          "type": "array",
+          "description": "Load averages for the last 1, 5, and 15 minutes"
+        },
+        "cpu_stat.load_avg[]": {
+          "type": "number"
+        },
+        "memory_stat": {
+          "type": "object",
+          "description": "Memory utilization statistics for a device; in a virtual chassis, this reports the master Routing Engine"
+        },
+        "memory_stat.usage": {
+          "type": "number",
+          "description": "Current memory utilization percentage for the device or master Routing Engine"
+        }
+      },
+      "identity": "mac",
+      "timePaths": [
+        "last_seen"
+      ],
+      "sample": {
+        "mac": "020000000001",
+        "version": "1.2.3",
+        "ip": "192.0.2.10",
+        "ext_ip": "198.51.100.10",
+        "power_src": "PoE",
+        "uptime": 300,
+        "last_seen": 1700000000,
+        "num_clients": 12,
+        "ip_stat": {
+          "ip": "192.0.2.10",
+          "netmask": "255.255.255.0",
+          "gateway": "192.0.2.1",
+          "ip6": "2001:db8::10",
+          "netmask6": "/64",
+          "gateway6": "2001:db8::1",
+          "dns": [
+            "192.0.2.53"
+          ],
+          "ips": {}
+        },
+        "radio_stat": {
+          "band_5": {
+            "mac": "020000000001",
+            "tx_pkts": 10,
+            "bandwidth": 40,
+            "channel": 36,
+            "power": 10,
+            "tx_bytes": 30000,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "num_clients": 12
+          },
+          "band_24": {
+            "mac": "020000000001",
+            "tx_pkts": 10,
+            "bandwidth": 40,
+            "channel": 36,
+            "power": 10,
+            "tx_bytes": 30000,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "num_clients": 12
+          },
+          "band_6": {
+            "mac": "020000000001",
+            "tx_pkts": 10,
+            "bandwidth": 40,
+            "channel": 36,
+            "power": 10,
+            "tx_bytes": 30000,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "num_clients": 12
+          }
+        },
+        "port_stat": {
+          "module": {
+            "tx_pkts": 10,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "tx_bytes": 30000,
+            "rx_peak_bps": 10,
+            "tx_peak_bps": 10,
+            "full_duplex": false,
+            "speed": 10,
+            "up": false,
+            "rx_errors": 10
+          },
+          "eth3": {
+            "tx_pkts": 10,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "tx_bytes": 30000,
+            "rx_peak_bps": 10,
+            "tx_peak_bps": 10,
+            "full_duplex": false,
+            "speed": 10,
+            "up": false,
+            "rx_errors": 10
+          },
+          "eth2": {
+            "tx_pkts": 10,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "tx_bytes": 30000,
+            "rx_peak_bps": 10,
+            "tx_peak_bps": 10,
+            "full_duplex": false,
+            "speed": 10,
+            "up": false,
+            "rx_errors": 10
+          },
+          "eth1": {
+            "tx_pkts": 10,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "tx_bytes": 30000,
+            "rx_peak_bps": 10,
+            "tx_peak_bps": 10,
+            "full_duplex": false,
+            "speed": 10,
+            "up": false,
+            "rx_errors": 10
+          },
+          "eth0": {
+            "tx_pkts": 10,
+            "rx_pkts": 10,
+            "rx_bytes": 12000,
+            "tx_bytes": 30000,
+            "rx_peak_bps": 10,
+            "tx_peak_bps": 10,
+            "full_duplex": false,
+            "speed": 10,
+            "up": false,
+            "rx_errors": 10
+          }
+        },
+        "lldp_stat": {
+          "lldp_med_supported": false,
+          "port_id": "ge-0/0/1",
+          "power_request_count": 10,
+          "power_allocated": 10,
+          "power_draw": 10,
+          "power_requested": 10
+        },
+        "l2tp_stat": {},
+        "rx_bytes": 12000,
+        "rx_pkts": 10,
+        "tx_pkts": 10,
+        "tx_bytes": 30000,
+        "tx_bps": 10,
+        "rx_bps": 10,
+        "cpu_stat": {
+          "system": 10,
+          "idle": 10,
+          "interrupt": 10,
+          "user": 10,
+          "load_avg": [
+            10
+          ]
+        },
+        "memory_stat": {
+          "usage": 34
+        }
+      },
+      "examples": [
+        {
+          "mac": "020000000001",
+          "version": "1.2.3",
+          "ip": "192.0.2.10",
+          "ext_ip": "198.51.100.10",
+          "power_src": "PoE",
+          "uptime": 300,
+          "last_seen": 1700000000,
+          "num_clients": 12,
+          "ip_stat": {
+            "ip": "192.0.2.10",
+            "netmask": "255.255.255.0",
+            "gateway": "192.0.2.1",
+            "ip6": "2001:db8::10",
+            "netmask6": "/64",
+            "gateway6": "2001:db8::1",
+            "dns": [
+              "192.0.2.53"
+            ],
+            "ips": {}
+          },
+          "radio_stat": {
+            "band_5": {
+              "mac": "020000000001",
+              "tx_pkts": 10,
+              "bandwidth": 40,
+              "channel": 36,
+              "power": 10,
+              "tx_bytes": 30000,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "num_clients": 12
+            },
+            "band_24": {
+              "mac": "020000000001",
+              "tx_pkts": 10,
+              "bandwidth": 40,
+              "channel": 36,
+              "power": 10,
+              "tx_bytes": 30000,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "num_clients": 12
+            },
+            "band_6": {
+              "mac": "020000000001",
+              "tx_pkts": 10,
+              "bandwidth": 40,
+              "channel": 36,
+              "power": 10,
+              "tx_bytes": 30000,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "num_clients": 12
+            }
+          },
+          "port_stat": {
+            "module": {
+              "tx_pkts": 10,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "tx_bytes": 30000,
+              "rx_peak_bps": 10,
+              "tx_peak_bps": 10,
+              "full_duplex": false,
+              "speed": 10,
+              "up": false,
+              "rx_errors": 10
+            },
+            "eth3": {
+              "tx_pkts": 10,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "tx_bytes": 30000,
+              "rx_peak_bps": 10,
+              "tx_peak_bps": 10,
+              "full_duplex": false,
+              "speed": 10,
+              "up": false,
+              "rx_errors": 10
+            },
+            "eth2": {
+              "tx_pkts": 10,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "tx_bytes": 30000,
+              "rx_peak_bps": 10,
+              "tx_peak_bps": 10,
+              "full_duplex": false,
+              "speed": 10,
+              "up": false,
+              "rx_errors": 10
+            },
+            "eth1": {
+              "tx_pkts": 10,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "tx_bytes": 30000,
+              "rx_peak_bps": 10,
+              "tx_peak_bps": 10,
+              "full_duplex": false,
+              "speed": 10,
+              "up": false,
+              "rx_errors": 10
+            },
+            "eth0": {
+              "tx_pkts": 10,
+              "rx_pkts": 10,
+              "rx_bytes": 12000,
+              "tx_bytes": 30000,
+              "rx_peak_bps": 10,
+              "tx_peak_bps": 10,
+              "full_duplex": false,
+              "speed": 10,
+              "up": false,
+              "rx_errors": 10
+            }
+          },
+          "lldp_stat": {
+            "lldp_med_supported": false,
+            "port_id": "ge-0/0/1",
+            "power_request_count": 10,
+            "power_allocated": 10,
+            "power_draw": 10,
+            "power_requested": 10
+          },
+          "l2tp_stat": {},
+          "rx_bytes": 12000,
+          "rx_pkts": 10,
+          "tx_pkts": 10,
+          "tx_bytes": 30000,
+          "tx_bps": 10,
+          "rx_bps": 10,
+          "cpu_stat": {
+            "system": 10,
+            "idle": 10,
+            "interrupt": 10,
+            "user": 10,
+            "load_avg": [
+              10
+            ]
+          },
+          "memory_stat": {
+            "usage": 34
+          }
+        }
+      ]
+    },
+    {
+      "id": "site-devices-upgrades",
+      "name": "Site Devices Upgrades",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-devices-upgrades",
+      "sha256": "6cadb00fbe67940ff8d2137834238a5ecc511d77ceda217b1f3ac76096177d6b",
+      "channel": "/sites/{site_id}/devices",
+      "fields": [
+        "site_id",
+        "device_id",
+        "event_type",
+        "detail"
+      ],
+      "detailFields": [
+        "timestamp",
+        "status",
+        "status_id",
+        "progress"
+      ],
+      "sampleEvent": "fwupdate",
+      "variants": [
+        {
+          "shape": {
+            "site_id": [
+              "string"
+            ],
+            "device_id": [
+              "string"
+            ],
+            "event_type": [
+              "string"
+            ],
+            "detail": [
+              "object"
+            ],
+            "detail.timestamp": [
+              "number"
+            ],
+            "detail.status": [
+              "string"
+            ],
+            "detail.status_id": [
+              "number"
+            ],
+            "detail.progress": [
+              "number"
+            ]
+          },
+          "event": "fwupdate"
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "site",
+      "policy": "event",
+      "operation": "listSiteDevices",
+      "schema": "config_devices",
+      "eventType": "fwupdate",
+      "evidence": {},
+      "metadata": {},
+      "identity": "device_id",
+      "timePaths": [
+        "detail.timestamp"
+      ],
+      "sample": {
+        "site_id": "11111111-2222-4333-8444-555555555555",
+        "device_id": "00000000-0000-0000-1000-020000000001",
+        "event_type": "fwupdate",
+        "detail": {
+          "timestamp": 1700000000,
+          "status": "inprogress",
+          "progress": 45
+        }
+      },
+      "examples": [
+        {
+          "site_id": "11111111-2222-4333-8444-555555555555",
+          "device_id": "00000000-0000-0000-1000-020000000001",
+          "event_type": "fwupdate",
+          "detail": {
+            "timestamp": 1700000000,
+            "status": "inprogress",
+            "progress": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "site-mist-edges-stats",
+      "name": "Site Mist Edges Stats",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-mist-edges-stats",
+      "sha256": "aabb3b0553811797573c502b04adf3241c35be57fc91e7773cc25ea731d9390b",
+      "channel": "/sites/{site_id}/stats/mxedges",
+      "fields": [
+        "device_id",
+        "event_type",
+        "detail"
+      ],
+      "detailFields": [
+        "cpu_stat",
+        "oob_ip_stat",
+        "ip_stat",
+        "last_seen",
+        "memory_stat",
+        "mxcluster_id",
+        "sensor_stat",
+        "service_stat",
+        "system_uptime",
+        "uptime",
+        "version",
+        "virtualization_type",
+        "hardware_revision",
+        "mx_oc_proxy_stat",
+        "serial_no",
+        "distro",
+        "fips_enabled",
+        "config_reverted",
+        "config_timestamp",
+        "ext_ip",
+        "_time"
+      ],
+      "sampleEvent": "mxagent-stats",
+      "variants": [
+        {
+          "shape": {
+            "device_id": [
+              "string"
+            ],
+            "event_type": [
+              "string"
+            ],
+            "detail": [
+              "object"
+            ],
+            "detail.cpu_stat": [
+              "object"
+            ],
+            "detail.cpu_stat.cpus": [
+              "object"
+            ],
+            "detail.cpu_stat.cpus.cpu0": [
+              "object"
+            ],
+            "detail.cpu_stat.cpus.cpu0.usage": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu0.interrupt": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu0.idle": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu0.user": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu0.system": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu1": [
+              "object"
+            ],
+            "detail.cpu_stat.cpus.cpu1.usage": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu1.interrupt": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu1.idle": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu1.user": [
+              "number"
+            ],
+            "detail.cpu_stat.cpus.cpu1.system": [
+              "number"
+            ],
+            "detail.cpu_stat.usage": [
+              "number"
+            ],
+            "detail.cpu_stat.interrupt": [
+              "number"
+            ],
+            "detail.cpu_stat.idle": [
+              "number"
+            ],
+            "detail.cpu_stat.user": [
+              "number"
+            ],
+            "detail.cpu_stat.system": [
+              "number"
+            ],
+            "detail.oob_ip_stat": [
+              "object"
+            ],
+            "detail.oob_ip_stat.raw": [
+              "object"
+            ],
+            "detail.oob_ip_stat.raw.Status": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.IP": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.Gw6": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.DNS": [
+              "array"
+            ],
+            "detail.oob_ip_stat.raw.DNS[]": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.IfNameErr": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.IP6": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.Autoconf6": [
+              "boolean"
+            ],
+            "detail.oob_ip_stat.raw.Gw": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.SearchList": [
+              "array"
+            ],
+            "detail.oob_ip_stat.raw.SearchList[]": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.LL4": [
+              "boolean"
+            ],
+            "detail.oob_ip_stat.raw.LL6": [
+              "boolean"
+            ],
+            "detail.oob_ip_stat.raw.DHCP6": [
+              "boolean"
+            ],
+            "detail.oob_ip_stat.raw.IfName": [
+              "string"
+            ],
+            "detail.oob_ip_stat.raw.DHCP4": [
+              "boolean"
+            ],
+            "detail.oob_ip_stat.raw.ResolverOptions": [
+              "array"
+            ],
+            "detail.oob_ip_stat.raw.Nm": [
+              "string"
+            ],
+            "detail.oob_ip_stat.type": [
+              "string"
+            ],
+            "detail.oob_ip_stat.type6": [
+              "string"
+            ],
+            "detail.oob_ip_stat.dns": [
+              "array"
+            ],
+            "detail.oob_ip_stat.dns[]": [
+              "string"
+            ],
+            "detail.ip_stat": [
+              "object"
+            ],
+            "detail.ip_stat.ips": [
+              "object"
+            ],
+            "detail.ip_stat.ips.ens192": [
+              "string"
+            ],
+            "detail.ip_stat.macs": [
+              "object"
+            ],
+            "detail.ip_stat.macs.ens192": [
+              "string"
+            ],
+            "detail.ip_stat.ip": [
+              "string"
+            ],
+            "detail.ip_stat.gateway": [
+              "string"
+            ],
+            "detail.last_seen": [
+              "number"
+            ],
+            "detail.memory_stat": [
+              "object"
+            ],
+            "detail.memory_stat.usage": [
+              "number"
+            ],
+            "detail.memory_stat.total": [
+              "number"
+            ],
+            "detail.memory_stat.free": [
+              "number"
+            ],
+            "detail.memory_stat.buffers": [
+              "number"
+            ],
+            "detail.memory_stat.cached": [
+              "number"
+            ],
+            "detail.memory_stat.available": [
+              "number"
+            ],
+            "detail.memory_stat.swap_cached": [
+              "number"
+            ],
+            "detail.memory_stat.active": [
+              "number"
+            ],
+            "detail.memory_stat.inactive": [
+              "number"
+            ],
+            "detail.memory_stat.swap_total": [
+              "number"
+            ],
+            "detail.memory_stat.swap_free": [
+              "number"
+            ],
+            "detail.mxcluster_id": [
+              "array"
+            ],
+            "detail.mxcluster_id[]": [
+              "string"
+            ],
+            "detail.sensor_stat": [
+              "object"
+            ],
+            "detail.service_stat": [
+              "object"
+            ],
+            "detail.service_stat.mxagent": [
+              "object"
+            ],
+            "detail.service_stat.mxagent.running_state": [
+              "string"
+            ],
+            "detail.service_stat.mxagent.package_state": [
+              "string"
+            ],
+            "detail.service_stat.mxagent.package_name": [
+              "string"
+            ],
+            "detail.service_stat.mxagent.package_version": [
+              "string"
+            ],
+            "detail.service_stat.mxagent.uptime": [
+              "number"
+            ],
+            "detail.service_stat.tunterm": [
+              "object"
+            ],
+            "detail.service_stat.tunterm.running_state": [
+              "string"
+            ],
+            "detail.service_stat.tunterm.package_state": [
+              "string"
+            ],
+            "detail.service_stat.tunterm.package_name": [
+              "string"
+            ],
+            "detail.service_stat.tunterm.package_version": [
+              "string"
+            ],
+            "detail.service_stat.tunterm.uptime": [
+              "number"
+            ],
+            "detail.system_uptime": [
+              "number"
+            ],
+            "detail.uptime": [
+              "number"
+            ],
+            "detail.version": [
+              "string"
+            ],
+            "detail.virtualization_type": [
+              "string"
+            ],
+            "detail.hardware_revision": [
+              "string"
+            ],
+            "detail.mx_oc_proxy_stat": [
+              "object"
+            ],
+            "detail.serial_no": [
+              "string"
+            ],
+            "detail.distro": [
+              "string"
+            ],
+            "detail.fips_enabled": [
+              "boolean"
+            ],
+            "detail.config_reverted": [
+              "boolean"
+            ],
+            "detail.config_timestamp": [
+              "null"
+            ],
+            "detail.ext_ip": [
+              "string"
+            ],
+            "detail._time": [
+              "number"
+            ]
+          },
+          "event": "mxagent-stats"
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "site",
+      "policy": "automatic",
+      "operation": "listSiteMxEdgesStats",
+      "schema": "stats_mxedges",
+      "evidence": {
+        "detail.cpu_stat": "object",
+        "detail.oob_ip_stat": "object",
+        "detail.ip_stat": "object",
+        "detail.last_seen": [
+          "number",
+          "null"
+        ],
+        "detail.memory_stat": "object",
+        "detail.mxcluster_id": "string",
+        "detail.service_stat": "object",
+        "detail.uptime": "integer",
+        "detail.virtualization_type": "string",
+        "detail.fips_enabled": "boolean",
+        "detail": "object",
+        "detail.cpu_stat.cpus": "object",
+        "detail.cpu_stat.cpus.cpu0": "object",
+        "detail.cpu_stat.cpus.cpu0.usage": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu0.interrupt": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu0.idle": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu0.user": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu0.system": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu1": "object",
+        "detail.cpu_stat.cpus.cpu1.usage": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu1.interrupt": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu1.idle": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu1.user": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.cpus.cpu1.system": [
+          "number",
+          "null"
+        ],
+        "detail.cpu_stat.usage": "integer",
+        "detail.cpu_stat.interrupt": "integer",
+        "detail.cpu_stat.idle": "integer",
+        "detail.cpu_stat.user": "integer",
+        "detail.cpu_stat.system": "integer",
+        "detail.oob_ip_stat.type": "string",
+        "detail.oob_ip_stat.type6": "string",
+        "detail.oob_ip_stat.dns": "array",
+        "detail.oob_ip_stat.dns[]": "string",
+        "detail.ip_stat.ips": "object",
+        "detail.ip_stat.ips.ens192": "string",
+        "detail.ip_stat.macs": "object",
+        "detail.ip_stat.macs.ens192": "string",
+        "detail.ip_stat.ip": "string",
+        "detail.memory_stat.usage": "integer",
+        "detail.memory_stat.total": "integer",
+        "detail.memory_stat.free": "integer",
+        "detail.memory_stat.buffers": "integer",
+        "detail.memory_stat.cached": "integer",
+        "detail.memory_stat.available": "integer",
+        "detail.memory_stat.swap_cached": "integer",
+        "detail.memory_stat.active": "integer",
+        "detail.memory_stat.inactive": "integer",
+        "detail.memory_stat.swap_total": "integer",
+        "detail.memory_stat.swap_free": "integer",
+        "detail.service_stat.mxagent": "object",
+        "detail.service_stat.mxagent.running_state": "string",
+        "detail.service_stat.mxagent.package_state": "string",
+        "detail.service_stat.mxagent.package_version": "string",
+        "detail.service_stat.mxagent.uptime": "integer",
+        "detail.service_stat.tunterm": "object",
+        "detail.service_stat.tunterm.running_state": "string",
+        "detail.service_stat.tunterm.package_state": "string",
+        "detail.service_stat.tunterm.package_version": "string",
+        "detail.service_stat.tunterm.uptime": "integer"
+      },
+      "metadata": {
+        "detail": {
+          "type": "object",
+          "description": "Statistics for a Mist Edge appliance returned by stats endpoints"
+        },
+        "detail.cpu_stat": {
+          "type": "object",
+          "description": "Aggregate and per-core CPU utilization statistics for a Mist Edge"
+        },
+        "detail.cpu_stat.cpus": {
+          "type": "object",
+          "description": "Per-core CPU utilization statistics keyed by CPU name"
+        },
+        "detail.cpu_stat.cpus.cpu0": {
+          "type": "object",
+          "description": "CPU utilization breakdown for a device"
+        },
+        "detail.cpu_stat.cpus.cpu0.usage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Overall CPU usage percentage"
+        },
+        "detail.cpu_stat.cpus.cpu0.interrupt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by interrupts"
+        },
+        "detail.cpu_stat.cpus.cpu0.idle": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time that is idle"
+        },
+        "detail.cpu_stat.cpus.cpu0.user": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by user processes"
+        },
+        "detail.cpu_stat.cpus.cpu0.system": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by system processes"
+        },
+        "detail.cpu_stat.cpus.cpu1": {
+          "type": "object",
+          "description": "CPU utilization breakdown for a device"
+        },
+        "detail.cpu_stat.cpus.cpu1.usage": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Overall CPU usage percentage"
+        },
+        "detail.cpu_stat.cpus.cpu1.interrupt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by interrupts"
+        },
+        "detail.cpu_stat.cpus.cpu1.idle": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time that is idle"
+        },
+        "detail.cpu_stat.cpus.cpu1.user": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by user processes"
+        },
+        "detail.cpu_stat.cpus.cpu1.system": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "description": "Percentage of CPU time being used by system processes"
+        },
+        "detail.cpu_stat.usage": {
+          "type": "integer",
+          "description": "Percentage of load, Busy/(Idle + Busy) since last sampling"
+        },
+        "detail.cpu_stat.interrupt": {
+          "type": "integer",
+          "description": "Percentage of Interrupt, (Irq + SoftIrq)/(Idle + Busy) since last sampling"
+        },
+        "detail.cpu_stat.idle": {
+          "type": "integer",
+          "description": "Percentage of Idle, Idle/(Idle + Busy) since last sampling"
+        },
+        "detail.cpu_stat.user": {
+          "type": "integer",
+          "description": "Percentage of User, User/(Idle + Busy) since last sampling"
+        },
+        "detail.cpu_stat.system": {
+          "type": "integer",
+          "description": "Percentage of System, System/(Idle + Busy) since last sampling"
+        },
+        "detail.oob_ip_stat": {
+          "type": "object",
+          "description": "Observed out-of-band management IP settings for a Mist Edge"
+        },
+        "detail.oob_ip_stat.type": {
+          "type": "string",
+          "description": "enum: `dhcp`, `disabled`, `static`"
+        },
+        "detail.oob_ip_stat.type6": {
+          "type": "string",
+          "description": "enum: `autoconf`, `dhcp`, `disabled`, `static`"
+        },
+        "detail.oob_ip_stat.dns": {
+          "type": "array",
+          "description": "Unique string values returned or accepted by this schema"
+        },
+        "detail.oob_ip_stat.dns[]": {
+          "type": "string"
+        },
+        "detail.ip_stat": {
+          "type": "object",
+          "description": "IP address statistics reported by a Mist Edge"
+        },
+        "detail.ip_stat.ips": {
+          "type": "object",
+          "description": "Interface IP addresses keyed by interface name"
+        },
+        "detail.ip_stat.ips.ens192": {
+          "type": "string"
+        },
+        "detail.ip_stat.macs": {
+          "type": "object",
+          "description": "Interface MAC addresses keyed by interface name"
+        },
+        "detail.ip_stat.macs.ens192": {
+          "type": "string",
+          "description": "MAC addresses for each net interface"
+        },
+        "detail.ip_stat.ip": {
+          "type": "string",
+          "description": "Primary IPv4 address reported for the Mist Edge"
+        },
+        "detail.last_seen": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double",
+          "description": "Timestamp indicating when the entity was last seen"
+        },
+        "detail.memory_stat": {
+          "type": "object",
+          "description": "Memory usage counters reported by a Mist Edge"
+        },
+        "detail.memory_stat.usage": {
+          "type": "integer",
+          "description": "Memory utilization percentage reported by the Mist Edge"
+        },
+        "detail.memory_stat.total": {
+          "type": "integer",
+          "description": "Usable RAM total, in kilobytes, which is physical RAM minus a number of reserved bits and the kernel binary code"
+        },
+        "detail.memory_stat.free": {
+          "type": "integer",
+          "description": "The amount of physical RAM, in kilobytes, left unused by the system"
+        },
+        "detail.memory_stat.buffers": {
+          "type": "integer",
+          "description": "The amount, in kilobytes, of temporary storage for raw disk blocks."
+        },
+        "detail.memory_stat.cached": {
+          "type": "integer",
+          "description": "The amount of physical RAM, in kilobytes, used as cache memory."
+        },
+        "detail.memory_stat.available": {
+          "type": "integer",
+          "description": "An estimate of how much memory is available for starting new applications, without swapping."
+        },
+        "detail.memory_stat.swap_cached": {
+          "type": "integer",
+          "description": "The amount of memory, in kilobytes, that has once been moved into swap, then back into the main memory, but still also remains in the swapfile."
+        },
+        "detail.memory_stat.active": {
+          "type": "integer",
+          "description": "The amount of memory, in kilobytes, that has been used more recently and is usually not reclaimed unless absolutely necessary."
+        },
+        "detail.memory_stat.inactive": {
+          "type": "integer",
+          "description": "The amount of memory, in kilobytes, that has been used less recently and is more eligible to be reclaimed for other purposes."
+        },
+        "detail.memory_stat.swap_total": {
+          "type": "integer",
+          "description": "The total amount of swap available, in kilobytes."
+        },
+        "detail.memory_stat.swap_free": {
+          "type": "integer",
+          "description": "The total amount of swap free, in kilobytes."
+        },
+        "detail.mxcluster_id": {
+          "type": "string",
+          "format": "uuid",
+          "description": "Mist Edge cluster identifier associated with this Mist Edge"
+        },
+        "detail.service_stat": {
+          "type": "object",
+          "description": "Stat for each services"
+        },
+        "detail.service_stat.mxagent": {
+          "type": "object",
+          "description": "Runtime and package state for one Mist Edge service"
+        },
+        "detail.service_stat.mxagent.running_state": {
+          "type": "string",
+          "description": "Runtime state reported by the Mist Edge service"
+        },
+        "detail.service_stat.mxagent.package_state": {
+          "type": "string",
+          "description": "Installation state of the Mist Edge service package"
+        },
+        "detail.service_stat.mxagent.package_version": {
+          "type": "string",
+          "description": "Installed version of the Mist Edge service package"
+        },
+        "detail.service_stat.mxagent.uptime": {
+          "type": "integer",
+          "description": "Elapsed running time reported by the Mist Edge service, in seconds"
+        },
+        "detail.service_stat.tunterm": {
+          "type": "object",
+          "description": "Runtime and package state for one Mist Edge service"
+        },
+        "detail.service_stat.tunterm.running_state": {
+          "type": "string",
+          "description": "Runtime state reported by the Mist Edge service"
+        },
+        "detail.service_stat.tunterm.package_state": {
+          "type": "string",
+          "description": "Installation state of the Mist Edge service package"
+        },
+        "detail.service_stat.tunterm.package_version": {
+          "type": "string",
+          "description": "Installed version of the Mist Edge service package"
+        },
+        "detail.service_stat.tunterm.uptime": {
+          "type": "integer",
+          "description": "Elapsed running time reported by the Mist Edge service, in seconds"
+        },
+        "detail.uptime": {
+          "type": "integer",
+          "description": "Number of seconds the Mist Edge has been running since last boot"
+        },
+        "detail.virtualization_type": {
+          "type": "string",
+          "description": "Virtualization platform or environment running the Mist Edge VM"
+        },
+        "detail.fips_enabled": {
+          "type": "boolean",
+          "description": "Whether FIPS mode is enabled on the Mist Edge"
+        }
+      },
+      "identity": "device_id",
+      "timePaths": [
+        "detail.last_seen"
+      ],
+      "sample": {
+        "device_id": "00000000-0000-0000-1000-020000000001",
+        "event_type": "mxagent-stats",
+        "detail": {
+          "cpu_stat": {
+            "cpus": {
+              "cpu0": {
+                "usage": 34,
+                "interrupt": 10,
+                "idle": 10,
+                "user": 10,
+                "system": 10
+              },
+              "cpu1": {
+                "usage": 34,
+                "interrupt": 10,
+                "idle": 10,
+                "user": 10,
+                "system": 10
+              }
+            },
+            "usage": 34,
+            "interrupt": 10,
+            "idle": 10,
+            "user": 10,
+            "system": 10
+          },
+          "oob_ip_stat": {
+            "raw": {},
+            "type": "static",
+            "dns": [
+              "192.0.2.53"
+            ]
+          },
+          "ip_stat": {
+            "ips": {},
+            "macs": {},
+            "ip": "192.0.2.10",
+            "gateway": "192.0.2.1"
+          },
+          "last_seen": 1700000000,
+          "memory_stat": {
+            "usage": 34,
+            "total": 10,
+            "free": 10,
+            "buffers": 10,
+            "cached": 10,
+            "available": 10,
+            "swap_cached": 10,
+            "active": 10,
+            "inactive": 10,
+            "swap_total": 10,
+            "swap_free": 10
+          },
+          "mxcluster_id": [
+            "11111111-2222-4333-8444-555555555555"
+          ],
+          "sensor_stat": {},
+          "service_stat": {
+            "mxagent": {
+              "running_state": "running",
+              "uptime": 300
+            },
+            "tunterm": {
+              "running_state": "running",
+              "uptime": 300
+            }
+          },
+          "system_uptime": 10,
+          "uptime": 300,
+          "version": "1.2.3",
+          "mx_oc_proxy_stat": {},
+          "fips_enabled": false,
+          "config_reverted": false,
+          "ext_ip": "198.51.100.10",
+          "_time": 1700000000
+        }
+      },
+      "examples": [
+        {
+          "device_id": "00000000-0000-0000-1000-020000000001",
+          "event_type": "mxagent-stats",
+          "detail": {
+            "cpu_stat": {
+              "cpus": {
+                "cpu0": {
+                  "usage": 34,
+                  "interrupt": 10,
+                  "idle": 10,
+                  "user": 10,
+                  "system": 10
+                },
+                "cpu1": {
+                  "usage": 34,
+                  "interrupt": 10,
+                  "idle": 10,
+                  "user": 10,
+                  "system": 10
+                }
+              },
+              "usage": 34,
+              "interrupt": 10,
+              "idle": 10,
+              "user": 10,
+              "system": 10
+            },
+            "oob_ip_stat": {
+              "raw": {},
+              "type": "static",
+              "dns": [
+                "192.0.2.53"
+              ]
+            },
+            "ip_stat": {
+              "ips": {},
+              "macs": {},
+              "ip": "192.0.2.10",
+              "gateway": "192.0.2.1"
+            },
+            "last_seen": 1700000000,
+            "memory_stat": {
+              "usage": 34,
+              "total": 10,
+              "free": 10,
+              "buffers": 10,
+              "cached": 10,
+              "available": 10,
+              "swap_cached": 10,
+              "active": 10,
+              "inactive": 10,
+              "swap_total": 10,
+              "swap_free": 10
+            },
+            "mxcluster_id": [
+              "11111111-2222-4333-8444-555555555555"
+            ],
+            "sensor_stat": {},
+            "service_stat": {
+              "mxagent": {
+                "running_state": "running",
+                "uptime": 300
+              },
+              "tunterm": {
+                "running_state": "running",
+                "uptime": 300
+              }
+            },
+            "system_uptime": 10,
+            "uptime": 300,
+            "version": "1.2.3",
+            "mx_oc_proxy_stat": {},
+            "fips_enabled": false,
+            "config_reverted": false,
+            "ext_ip": "198.51.100.10",
+            "_time": 1700000000
+          }
+        }
+      ]
+    },
+    {
+      "id": "site-mist-edges-upgrades",
+      "name": "Site Mist Edges Upgrades",
+      "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-mist-edges-upgrades",
+      "sha256": "f7b42bac54751c96f1ebd18af2517eaee97eb2625fcdaf5102d97acfb7cdc3d3",
+      "channel": "/sites/{site_id}/mxedges",
+      "fields": [
+        "device_id",
+        "event_type",
+        "detail"
+      ],
+      "detailFields": [
+        "timestamp",
+        "status",
+        "progress"
+      ],
+      "sampleEvent": "fwupdate",
+      "variants": [
+        {
+          "shape": {
+            "device_id": [
+              "string"
+            ],
+            "event_type": [
+              "string"
+            ],
+            "detail": [
+              "object"
+            ],
+            "detail.timestamp": [
+              "number"
+            ],
+            "detail.status": [
+              "string"
+            ],
+            "detail.progress": [
+              "number"
+            ]
+          },
+          "event": "fwupdate"
+        }
+      ],
+      "deviceTypes": [],
+      "deviceFields": {},
+      "scope": "site",
+      "policy": "event",
+      "operation": "listSiteMxEdges",
+      "schema": "mxedges",
+      "eventType": "fwupdate",
+      "evidence": {},
+      "metadata": {},
+      "identity": "device_id",
+      "timePaths": [
+        "detail.timestamp"
+      ],
+      "sample": {
+        "device_id": "00000000-0000-0000-1000-020000000001",
+        "event_type": "fwupdate",
+        "detail": {
+          "timestamp": 1700000000,
+          "status": "inprogress",
+          "progress": 45
+        }
+      },
+      "examples": [
+        {
+          "device_id": "00000000-0000-0000-1000-020000000001",
+          "event_type": "fwupdate",
+          "detail": {
+            "timestamp": 1700000000,
+            "status": "inprogress",
+            "progress": 45
+          }
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "org-pcap",
+      "channel": "/orgs/{org_id}/pcaps",
+      "reason": "Packet capture session"
+    },
+    {
+      "id": "site-device-command-output",
+      "channel": "/sites/{site_id}/devices/{device_id}/cmd",
+      "reason": "Finite command"
+    },
+    {
+      "id": "site-pcap",
+      "channel": "/sites/{site_id}/pcaps",
+      "reason": "Packet capture session"
+    }
+  ]
+}

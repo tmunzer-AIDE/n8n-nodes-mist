@@ -1,0 +1,31 @@
+{
+  "actionLabels": [
+    {"verb":"Ack","resource":"alarms","label":"Acknowledge"},
+    {"verb":"Unack","resource":"alarms","label":"Undo Acknowledgment"},
+    {"verb":"Revoke","resource":"admins","label":"Revoke Access"},
+    {"verb":"Uninvite","resource":"admins","label":"Cancel Invitation"},
+    {"verb":"Post","resource":"msps:logo","label":"Set Logo URL"},
+    {"verb":"Manage","resource":"msps:orgs","label":"Assign or Unassign"}
+  ],
+  "scopes": [
+    {"id": "account", "name": "Account", "prefixes": ["self", "invite", "login", "logout", "recover", "register"], "stripTagPrefix": "Self|Admins"},
+    {"id": "orgs", "name": "Organization", "prefixes": ["orgs"], "stripTagPrefix": "Orgs"},
+    {"id": "sites", "name": "Site", "prefixes": ["sites"], "stripTagPrefix": "Sites"},
+    {"id": "msps", "name": "MSP", "prefixes": ["msps"], "stripTagPrefix": "MSPs"},
+    {"id": "installer", "name": "Installer", "prefixes": ["installer"], "stripTagPrefix": "Installer"},
+    {"id": "constants", "name": "Constants", "prefixes": ["const"], "stripTagPrefix": "Constants"},
+    {"id": "utilities", "name": "Utilities", "prefixes": ["utils", "mobile"], "stripTagPrefix": "Utilities"}
+  ],
+  "resourceNames": {
+    "orgs:Orgs": "Details",
+    "sites:Sites": "Details",
+    "msps:MSPs": "Details"
+  },
+  "defaultResources": {
+    "account": "account:account",
+    "orgs": "orgs:sites",
+    "sites": "sites:devices",
+    "msps": "msps:orgs"
+  },
+  "operations": {}
+}

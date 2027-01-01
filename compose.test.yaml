@@ -1,0 +1,31 @@
+name: mist-profile-test
+services:
+  editor:
+    image: docker.n8n.io/n8nio/n8n:3.7.5@sha256:ffdb8e7579dc895a636f2454beddc52d2fdb96877b5469f89bc5d0d95b955f67
+    ports:
+      - "127.0.0.1:5691:5678"
+    environment:
+      MIST_PACKAGE: n8n-nodes-mist
+      NODE_PATH: /usr/local/lib/node_modules/n8n/node_modules
+      N8N_HOST: localhost
+      N8N_EDITOR_BASE_URL: http://localhost:5691
+      N8N_WEBHOOK_URL: ${MIST_CALLBACK_ORIGIN:-http://localhost:5691/}
+      N8N_SECURE_COOKIE: "true"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_TEMPLATES_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+      N8N_UNVERIFIED_PACKAGES_ENABLED: "true"
+      EXECUTIONS_DATA_SAVE_ON_ERROR: none
+      EXECUTIONS_DATA_SAVE_ON_SUCCESS: none
+      EXECUTIONS_DATA_SAVE_ON_PROGRESS: "false"
+      EXECUTIONS_DATA_SAVE_MANUAL_EXECUTIONS: "false"
+      EXECUTIONS_DATA_PRUNE: "true"
+      EXECUTIONS_DATA_MAX_AGE: "24"
+    volumes:
+      - test_storage:/home/node/.n8n
+      - ./deploy/install-mist.sh:/mist/install.sh:ro
+      - ./artifacts/${MIST_TEST_ARCHIVE:-candidate.tgz}:/mist/package.tgz:ro
+    entrypoint: ["/bin/sh","-ec","sh /mist/install.sh && exec n8n start"]
+volumes:
+  test_storage:

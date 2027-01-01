@@ -1,0 +1,85 @@
+{
+  "name": "n8n-nodes-mist",
+  "version": "1.0.0-rc.1",
+  "description": "Juniper Mist REST actions, signed webhooks, webhook diagnostics and continuous WebSocket triggers for n8n",
+  "keywords": [
+    "n8n-community-node-package",
+    "juniper",
+    "mist",
+    "openapi"
+  ],
+  "author": {
+    "name": "Thomas Munzer",
+    "email": "thomas.munzer@hpe.com",
+    "url": "https://github.com/tmunzer"
+  },
+  "homepage": "https://github.com/tmunzer-AIDE/n8n-nodes-mist#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tmunzer-AIDE/n8n-nodes-mist.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tmunzer-AIDE/n8n-nodes-mist/issues"
+  },
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": "^24.0.0 || ^26.0.0"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  },
+  "publishConfig": {
+    "access": "public",
+    "tag": "next"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/Mist/Mist.node.js",
+      "dist/nodes/MistTrigger/MistTrigger.node.js",
+      "dist/nodes/MistWebSocketTrigger/MistWebSocketTrigger.node.js"
+    ],
+    "credentials": [
+      "dist/credentials/MistTokenApi.credentials.js",
+      "dist/credentials/MistWebhookApi.credentials.js",
+      "dist/credentials/MistManagedWebhookApi.credentials.js"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "eslint": "9.39.5",
+    "n8n-workflow": "3.8.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "generate:check": "node scripts/generate.mjs --check",
+    "build": "npm run generate:check && tsc && node scripts/copy-assets.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.mts",
+    "check": "npm run generate:check && npm run typecheck && npm test && npm run build",
+    "oas:check": "node scripts/oas-upgrade.mjs check",
+    "oas:diff": "node scripts/oas-upgrade.mjs diff",
+    "oas:update": "node scripts/oas-upgrade.mjs update",
+    "websocket:check": "node scripts/websocket-upgrade.mjs check",
+    "websocket:diff": "node scripts/websocket-upgrade.mjs diff",
+    "websocket:update": "node scripts/websocket-upgrade.mjs update",
+    "mist:migrate": "node scripts/migrate-mist.mjs",
+    "live:plan": "node scripts/live-plan.mjs",
+    "live:status": "node scripts/live-status.mjs",
+    "release:pack": "npm run build && node scripts/release-check.mjs",
+    "release:lint": "CI=true PATH=./release/node_modules/.bin:$PATH n8n-node lint",
+    "release:scan": "node scripts/scan.mjs",
+    "release:smoke": "node scripts/installed-smoke.mjs --release",
+    "oas:issues": "node scripts/oas-issues.mjs",
+    "release:profile": "node scripts/verify-profile.mjs --release",
+    "lint": "npm run release:lint",
+    "source:check": "node scripts/check-source.mjs",
+    "release:gate": "node scripts/check-source.mjs --publish",
+    "prepublishOnly": "node scripts/check-source.mjs --publish"
+  }
+}

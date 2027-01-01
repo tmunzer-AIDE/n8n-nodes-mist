@@ -1,0 +1,59 @@
+name: Publish Juniper Mist
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    uses: ./.github/workflows/ci.yml
+  publish:
+    needs: verify
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    environment: npm
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - run: npm ci --ignore-scripts && npm ci --prefix release --ignore-scripts
+      - run: npm run release:gate
+      - run: npm run release:pack
+      - name: Publish the checked archive with npm provenance
+        run: |
+          version=$(node -p "require('./package.json').version")
+          tag=latest
+          if [[ "$version" == *-* ]]; then tag=next; fi
+          npm publish "artifacts/n8n-nodes-mist-$version.tgz" --ignore-scripts --access public --provenance --tag "$tag"
+      - name: Compare registry integrity and verify attested sources
+        run: node scripts/verify-published.mjs
+      - if: always()
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f
+        with:
+          name: publication-evidence
+          path: artifacts/
+  github-release:
+    runs-on: ubuntu-latest
+    needs: publish
+    permissions:
+      contents: write
+    steps:
+      - name: Create the matching release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes "${flags[@]}"

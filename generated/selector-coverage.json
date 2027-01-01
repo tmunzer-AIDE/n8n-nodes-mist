@@ -1,0 +1,855 @@
+[
+  {
+    "parameter": "org_id",
+    "total": 524,
+    "covered": 524,
+    "sources": [
+      "organizations"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "site_id",
+    "total": 453,
+    "covered": 453,
+    "sources": [
+      "listOrgSites"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "device_id",
+    "total": 88,
+    "covered": 88,
+    "sources": [
+      "listSiteDevices",
+      "listSiteDevicesStats"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "msp_id",
+    "total": 50,
+    "covered": 50,
+    "sources": [
+      "msps"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "map_id",
+    "total": 32,
+    "covered": 32,
+    "sources": [
+      "listInstallerMaps",
+      "listSiteMaps"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "metric",
+    "total": 26,
+    "covered": 26,
+    "sources": [
+      "listInsightMetrics",
+      "listSiteSlesMetrics"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "scope",
+    "total": 19,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "scope_id",
+    "total": 19,
+    "covered": 19,
+    "sources": [
+      "Selected scope"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "device_mac",
+    "total": 18,
+    "covered": 18,
+    "sources": [
+      "getOrgInventory",
+      "listInstallerListOfRecentlyClaimedDevices",
+      "listOrgJsiDevices",
+      "listOrgOtherDevices",
+      "listSiteDevices",
+      "listSiteMxEdges"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "mxedge_id",
+    "total": 18,
+    "covered": 18,
+    "sources": [
+      "listOrgMxEdges",
+      "listOrgMxEdgesStats",
+      "listSiteMxEdges",
+      "listSiteMxEdgesStats"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sso_id",
+    "total": 14,
+    "covered": 14,
+    "sources": [
+      "listMspSsos",
+      "listOrgSsos"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "client_mac",
+    "total": 13,
+    "covered": 13,
+    "sources": [
+      "listSiteWirelessClientsStats",
+      "searchOrgNacClients",
+      "searchOrgWiredClients",
+      "searchOrgWirelessClients",
+      "searchSiteCalls",
+      "searchSiteNacClients",
+      "searchSiteWiredClients",
+      "searchSiteWirelessClients",
+      "searchSiteWirelessClients + searchSiteWiredClients"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "upgrade_id",
+    "total": 13,
+    "covered": 12,
+    "sources": [
+      "listOrgDeviceUpgrades",
+      "listOrgMxEdgeUpgrades",
+      "listOrgSsrUpgrades",
+      "listSiteDeviceUpgrades",
+      "listSiteMxEdgeUpgrades"
+    ],
+    "reasons": [
+      "No matching list operation"
+    ]
+  },
+  {
+    "parameter": "webhook_id",
+    "total": 12,
+    "covered": 12,
+    "sources": [
+      "listOrgWebhooks",
+      "listSiteWebhooks"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "wlan_id",
+    "total": 12,
+    "covered": 12,
+    "sources": [
+      "listOrgWlans",
+      "listSiteWlans"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "asset_id",
+    "total": 9,
+    "covered": 9,
+    "sources": [
+      "listOrgAssets",
+      "listSiteAssets",
+      "listSiteAssetsStats"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "nacportal_id",
+    "total": 9,
+    "covered": 9,
+    "sources": [
+      "listOrgNacPortals"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "site_name",
+    "total": 8,
+    "covered": 7,
+    "sources": [
+      "listInstallerSites",
+      "listOrgSites"
+    ],
+    "reasons": [
+      "No matching list operation"
+    ]
+  },
+  {
+    "parameter": "psk_id",
+    "total": 7,
+    "covered": 7,
+    "sources": [
+      "listOrgPsks",
+      "listSitePsks"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "wxtag_id",
+    "total": 7,
+    "covered": 7,
+    "sources": [
+      "listOrgWxTags",
+      "listSiteWxTags"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "apitoken_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listApiTokens",
+      "listOrgApiTokens"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "assetfilter_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgAssetFilters",
+      "listSiteAssetFilters"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "evpn_topology_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgEvpnTopologies",
+      "listSiteEvpnTopologies"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "guest_mac",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgGuestAuthorizations",
+      "listSiteAllGuestAuthorizations"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "pskportal_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgPskPortals"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sdkinvite_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listSdkInvites"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "uisetting_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgUiSettings",
+      "listSiteUiSettings"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "wxrule_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgWxRules",
+      "listSiteWxRules"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "wxtunnel_id",
+    "total": 6,
+    "covered": 6,
+    "sources": [
+      "listOrgWxTunnels",
+      "listSiteWxTunnels"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "admin_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "listMspAdmins",
+      "listOrgAdmins"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "deviceprofile_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "listOrgDeviceProfiles"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "provider",
+    "total": 5,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "rfdiag_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "getSiteSiteRfdiagRecording"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "ssorole_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "listMspSsoRoles",
+      "listOrgSsoRoles"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "ticket_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "listOrgTickets"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "zone_id",
+    "total": 5,
+    "covered": 5,
+    "sources": [
+      "listSiteRssiZonesStats",
+      "listSiteZones",
+      "listSiteZonesStats"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "app_name",
+    "total": 4,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "image_number",
+    "total": 4,
+    "covered": 4,
+    "sources": [
+      "OAS integer bounds",
+      "getSiteDevice numbered properties"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "invite_id",
+    "total": 4,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "No matching list operation"
+    ]
+  },
+  {
+    "parameter": "mxtunnel_id",
+    "total": 4,
+    "covered": 4,
+    "sources": [
+      "listOrgMxTunnels"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "template_id",
+    "total": 4,
+    "covered": 4,
+    "sources": [
+      "listOrgTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "token",
+    "total": 4,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "aamwprofile_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgAAMWProfiles"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "alarm_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "searchOrgAlarms",
+      "searchSiteAlarms"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "alarmtemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgAlarmTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "aptemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgAptemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "avprofile_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgAntivirusProfiles"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "band",
+    "total": 3,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "beacon_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listSiteBeacons"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "fpc0_mac",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "getOrgInventory"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "gatewaytemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgGatewayTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "id",
+    "total": 3,
+    "covered": 2,
+    "sources": [
+      "searchSiteMarvisConfigActions"
+    ],
+    "reasons": [
+      "No matching list operation"
+    ]
+  },
+  {
+    "parameter": "idpprofile_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgIdpProfiles"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "mapstack_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listSiteMapStacks"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "marvisinvite_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgMarvisClientInvites"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "mxcluster_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgMxEdgeClusters"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "nacrule_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgNacRules"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "nactag_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgNacTags"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "network_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgNetworks"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "networktemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgNetworkTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "orggroup_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listMspOrgGroups"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "rftemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgRfTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "rssizone_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listSiteRssiZones"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sdktemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listSdkTemplates"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "secintelprofile_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgDeviceProfiles",
+      "listOrgGatewayTemplates",
+      "listOrgServicePolicies"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "secpolicy_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgSecPolicies"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "securityzone_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgSecurityZones"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "service_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgServices"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "servicepolicy_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgServicePolicies"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sitegroup_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgSiteGroups"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sitetemplate_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgSites"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "usermac_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "searchOrgUserMacs"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "vbeacon_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listSiteVBeacons"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "vpn_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgVpns"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "zonepolicy_id",
+    "total": 3,
+    "covered": 3,
+    "sources": [
+      "listOrgZonePolicies"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "account_id",
+    "total": 2,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "No matching list operation"
+    ]
+  },
+  {
+    "parameter": "classifier",
+    "total": 2,
+    "covered": 2,
+    "sources": [
+      "listSiteSleMetricClassifiers"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "image_name",
+    "total": 2,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "rogue_bssid",
+    "total": 2,
+    "covered": 2,
+    "sources": [
+      "listSiteRogueAPs"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "sdkclient_id",
+    "total": 2,
+    "covered": 2,
+    "sources": [
+      "getSiteSdkStatsByMap"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "zone_type",
+    "total": 2,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "action",
+    "total": 1,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "attachment_id",
+    "total": 1,
+    "covered": 1,
+    "sources": [
+      "getOrgTicket"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "claim_id",
+    "total": 1,
+    "covered": 1,
+    "sources": [
+      "listOrgAsyncClaims"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "marvisclient_id",
+    "total": 1,
+    "covered": 1,
+    "sources": [
+      "searchOrgMarvisClientsStats"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "naccrl_id",
+    "total": 1,
+    "covered": 1,
+    "sources": [
+      "getOrgNacCrl"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "name",
+    "total": 1,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  },
+  {
+    "parameter": "pcap_id",
+    "total": 1,
+    "covered": 1,
+    "sources": [
+      "listSitePacketCaptures"
+    ],
+    "reasons": []
+  },
+  {
+    "parameter": "secret",
+    "total": 1,
+    "covered": 0,
+    "sources": [],
+    "reasons": [
+      "Direct value, secret, metric or context-specific parameter"
+    ]
+  }
+]

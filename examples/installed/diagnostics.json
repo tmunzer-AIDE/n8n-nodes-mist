@@ -1,0 +1,86 @@
+{
+  "name": "Mist Setup Preview",
+  "active": false,
+  "nodes": [
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Mist Setup Preview",
+      "type": "n8n-nodes-mist.mist",
+      "typeVersion": 1.1,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "executionMode": "preview",
+        "scope": "sites",
+        "resource": "sites:webhookDiagnostics",
+        "operation": "diagnoseSiteWebhookSetup",
+        "lookupOrgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "10000000-0000-4000-8000-000000000011"
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "10000000-0000-4000-8000-000000000012"
+        },
+        "path_webhook_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "10000000-0000-4000-8000-000000000013"
+        }
+      }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Inspect",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Mist Setup Preview",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mist Setup Preview": {
+      "main": [
+        [
+          {
+            "node": "Inspect",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

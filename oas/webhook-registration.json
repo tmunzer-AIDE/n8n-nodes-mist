@@ -1,0 +1,11 @@
+{
+  "organizationSpelling": {
+    "device_events": "device-events",
+    "mxedge_events": "mxedge-events"
+  },
+  "additionalSiteTopics": [
+    "client-latency", "guest-authorizations", "occupancy-alerts", "sdkclient-scan-data",
+    "location", "location-asset", "location-centrak", "location-client", "location-sdk", "location-unclient"
+  ],
+  "exclusiveSiteFamily": ["location", "location-asset", "location-centrak", "location-client", "location-sdk", "location-unclient"]
+}

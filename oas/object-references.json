@@ -1,0 +1,124 @@
+{
+  "destinationEligibility": {
+    "dst_org_id": {
+      "msps": { "source": "listMspOrgs", "mode": "managed" },
+      "orgs": { "source": "getSelf", "mode": "privileges", "scope": "org", "role": "admin" }
+    }
+  },
+  "observedAssignments": {
+    "routertemplate_id": "listOrgSites"
+  },
+  "dictionaryKeys": {
+    "wxtag_id": {
+      "evidence": "Hostname Wxlan Tags",
+      "where": { "type": "match", "match": "hostname" },
+      "keyLabel": "Hostname WxLAN Tag",
+      "valueLabel": "Bandwidth (kbps)"
+    }
+  },
+  "interfaceSources": {
+    "detail": "getSiteDeviceStats",
+    "devices": "listSiteDevicesStats",
+    "edges": "listSiteMxEdgesStats",
+    "peers": "searchSiteOspfStats",
+    "diagnostics": {
+      "logical": ["show_arp", "show_dot1x", "show_evpn_database", "show_mac_table"],
+      "ospf": ["show_ospf_interfaces", "show_ospf_neighbors"]
+    }
+  },
+  "observedQueryAliases": {
+    "last_vlan_id": { "result": "last_vlan", "type": "integer", "wire": "scalar" }
+  },
+  "observedStatistics": {
+    "mfg_company_id": { "orgs": "listOrgAssetsStats", "sites": "listSiteAssetsStats" },
+    "meeting_id": "searchSiteCalls",
+    "device_id": "searchOrgMarvisClientsStats",
+    "port_id": {
+      "orgs": "searchOrgSwOrGwPorts",
+      "sites": "searchSiteSwOrGwPorts"
+    }
+  },
+  "statisticsSources": {
+    "sdkclient_id": "getSiteSdkStatsByMap"
+  },
+  "dependentIdentifiers": {
+    "wxtunnel_remote_id": {
+      "when": "use_ap_as_session_ids",
+      "then": "ap_as_session_id",
+      "otherwise": "remote_id",
+      "excludeParentWhen": "for_mgmt"
+    }
+  },
+  "queryAliases": {
+    "evpntopo_id": { "parameter": "evpn_topology_id", "wire": ["scalar", "csv"], "evidence": ["evpntopo id", "EVPN topology id"] },
+    "last_nacrule_id": { "parameter": "nacrule_id", "wire": "scalar", "evidence": ["NAC Policy Rule ID"] },
+    "dryrun_nacrule_id": { "parameter": "nacrule_id", "wire": "scalar", "evidence": ["NAC Policy Dry Run Rule ID"] },
+    "idp_id": { "parameter": "sso_id", "wire": "scalar", "evidence": ["SSO ID"] }
+  },
+  "exceptions": [
+    {
+      "location": "query",
+      "operations": ["countOrgMarvisClientEvents", "countOrgMarvisClientsStats", "searchOrgMarvisClientEvents", "searchOrgMarvisClientsStats", "listOrgIssuedClientCertificates", "searchOrgScepEvents"],
+      "paths": ["device_id"],
+      "allowObserved": true,
+      "skip": "Client installation and certificate IDs have no verified link to managed site devices"
+    },
+    {
+      "location": "body",
+      "operations": ["upgradeOrgSsrs"],
+      "paths": ["device_ids"],
+      "parameter": "ssr_id",
+      "wire": "array",
+      "singleSelection": true
+    },
+    {
+      "location": "body",
+      "operations": ["createMspOrg"],
+      "paths": ["alarmtemplate_id"],
+      "skip": "An existing organization's alarm templates cannot establish ownership for a new organization"
+    },
+    {
+      "location": "body",
+      "operations": ["manageMspOrgs"],
+      "paths": ["org_ids"],
+      "wire": "array",
+      "when": { "field": "op", "equals": "unassign" }
+    },
+    {
+      "location": "body",
+      "operations": ["createOrgNetwork", "updateOrgNetwork"],
+      "paths": ["zone_id"],
+      "parameter": "securityzone_id",
+      "wire": "scalar"
+    },
+    {
+      "location": "body",
+      "paths": ["networks.zone_id", "deviceprofile_gateway.networks.zone_id", "device_gateway.networks.zone_id", "gateway.networks.zone_id"],
+      "parameter": "securityzone_id",
+      "wire": "scalar"
+    },
+    {
+      "location": "body",
+      "paths": ["mist_nacedge.caching_site_ids", "mxedge.mist_nacedge.caching_site_ids", "installer.extra_site_ids"],
+      "parameter": "site_id",
+      "wire": "array"
+    },
+    {
+      "location": "body",
+      "paths": ["anchor_mxtunnel_ids"],
+      "parameter": "mxtunnel_id",
+      "wire": "array"
+    },
+    {
+      "location": "body",
+      "paths": ["wayfinding.micello.map_id", "map_micello.map_id", "map_jibestream.map_id"],
+      "skip": "External wayfinding provider map ID"
+    },
+    {
+      "location": "query",
+      "operations": ["getOrg128TRegistrationCommands", "getOrgSsrRegistrationCommands"],
+      "paths": ["asset_ids"],
+      "skip": "Router registration assets are not BLE assets"
+    }
+  ]
+}

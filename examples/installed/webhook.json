@@ -1,0 +1,52 @@
+{
+  "name": "Mist Signed Events",
+  "active": false,
+  "nodes": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Mist Signed Events",
+      "type": "n8n-nodes-mist.mistTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "registration": "manual",
+        "topics": [
+          "alarms",
+          "device-events"
+        ],
+        "emitPing": true
+      },
+      "webhookId": "10000000-0000-4000-8000-000000000004"
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Inspect",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Mist Signed Events": {
+      "main": [
+        [
+          {
+            "node": "Inspect",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

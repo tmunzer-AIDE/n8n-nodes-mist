@@ -1,0 +1,410 @@
+[
+  {
+    "operation": "activateSdkInvite",
+    "method": "POST",
+    "path": "/api/v1/mobile/verify/{secret}",
+    "parameter": "secret",
+    "category": "manual",
+    "reason": "Sensitive verification value"
+  },
+  {
+    "operation": "addInstallerDeviceImage",
+    "method": "POST",
+    "path": "/api/v1/installer/orgs/{org_id}/devices/{device_mac}/{image_name}",
+    "parameter": "image_name",
+    "category": "manual",
+    "reason": "Caller-supplied image name"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "method": "POST",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts",
+    "parameter": "app_name",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "controlOrgMxEdgeServices",
+    "method": "POST",
+    "path": "/api/v1/orgs/{org_id}/mxedges/{mxedge_id}/services/{name}/{action}",
+    "parameter": "name",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "controlOrgMxEdgeServices",
+    "method": "POST",
+    "path": "/api/v1/orgs/{org_id}/mxedges/{mxedge_id}/services/{name}/{action}",
+    "parameter": "action",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "countSiteZoneSessions",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/{zone_type}/count",
+    "parameter": "zone_type",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "deleteInstallerDeviceImage",
+    "method": "DELETE",
+    "path": "/api/v1/installer/orgs/{org_id}/devices/{device_mac}/{image_name}",
+    "parameter": "image_name",
+    "category": "manual",
+    "reason": "Caller-supplied image name"
+  },
+  {
+    "operation": "deleteOrgOauthAppAuthorization",
+    "method": "DELETE",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts/{account_id}",
+    "parameter": "app_name",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "deleteOrgOauthAppAuthorization",
+    "method": "DELETE",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts/{account_id}",
+    "parameter": "account_id",
+    "category": "manual",
+    "reason": "Linked accounts excluded from discovery"
+  },
+  {
+    "operation": "getOauth2AuthorizationUrlForLogin",
+    "method": "GET",
+    "path": "/api/v1/login/oauth/{provider}",
+    "parameter": "provider",
+    "category": "evidence",
+    "reason": "Provider example without authoritative enum"
+  },
+  {
+    "operation": "getOauth2UrlForLinking",
+    "method": "GET",
+    "path": "/api/v1/self/oauth/{provider}",
+    "parameter": "provider",
+    "category": "evidence",
+    "reason": "Provider example without authoritative enum"
+  },
+  {
+    "operation": "getOrgOauthAppLinkedStatus",
+    "method": "GET",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts",
+    "parameter": "app_name",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteChannelScores",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/rrm/channel_scores/band/{band}",
+    "parameter": "band",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteCurrentRrmConsiderations",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/rrm/current/devices/{device_id}/band/{band}",
+    "parameter": "band",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleClassifierDetails",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/classifier/{classifier}/summary",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleClassifierSummaryTrend",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/classifier/{classifier}/summary-trend",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleHistogram",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/histogram",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleImpactSummary",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impact-summary",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleSummary",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/summary",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleSummaryTrend",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/summary-trend",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSleThreshold",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "getSiteSsrUpgrade",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/ssr/upgrade/{upgrade_id}",
+    "parameter": "upgrade_id",
+    "category": "evidence",
+    "reason": "No verified site-owned upgrade inventory"
+  },
+  {
+    "operation": "linkOauth2MistAccount",
+    "method": "POST",
+    "path": "/api/v1/self/oauth/{provider}",
+    "parameter": "provider",
+    "category": "evidence",
+    "reason": "Provider example without authoritative enum"
+  },
+  {
+    "operation": "listSiteCurrentRrmNeighbors",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/rrm/neighbors/band/{band}",
+    "parameter": "band",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedApplications",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-applications",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedAps",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-aps",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedChassis",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-chassis",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedGateways",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-gateways",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedInterfaces",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-interfaces",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedSwitches",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-switches",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedWiredClients",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-clients",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleImpactedWirelessClients",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/impacted-users",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSleMetricClassifiers",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/classifiers",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "listSiteSlesMetrics",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metrics",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "loginOauth2",
+    "method": "POST",
+    "path": "/api/v1/login/oauth/{provider}",
+    "parameter": "provider",
+    "category": "evidence",
+    "reason": "Provider example without authoritative enum"
+  },
+  {
+    "operation": "optimizeInstallerRrm",
+    "method": "GET",
+    "path": "/api/v1/installer/sites/{site_name}/optimize",
+    "parameter": "site_name",
+    "category": "evidence",
+    "reason": "Organization missing for name disambiguation"
+  },
+  {
+    "operation": "rejoinSiteIotEndpointZigbee",
+    "method": "POST",
+    "path": "/api/v1/sites/{site_id}/iotendpoints/{id}/zigbee_rejoin",
+    "parameter": "id",
+    "category": "evidence",
+    "reason": "UUID path conflicts with 16-character example identifier"
+  },
+  {
+    "operation": "replaceSiteSleThreshold",
+    "method": "POST",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "searchSiteZoneSessions",
+    "method": "GET",
+    "path": "/api/v1/sites/{site_id}/{zone_type}/visits/search",
+    "parameter": "zone_type",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "uninviteMspAdmin",
+    "method": "DELETE",
+    "path": "/api/v1/msps/{msp_id}/invites/{invite_id}",
+    "parameter": "invite_id",
+    "category": "evidence",
+    "reason": "No pending invitation collection"
+  },
+  {
+    "operation": "uninviteOrgAdmin",
+    "method": "DELETE",
+    "path": "/api/v1/orgs/{org_id}/invites/{invite_id}",
+    "parameter": "invite_id",
+    "category": "evidence",
+    "reason": "No pending invitation collection"
+  },
+  {
+    "operation": "unlinkOauth2Provider",
+    "method": "DELETE",
+    "path": "/api/v1/login/oauth/{provider}",
+    "parameter": "provider",
+    "category": "evidence",
+    "reason": "Provider example without authoritative enum"
+  },
+  {
+    "operation": "updateMspAdminInvite",
+    "method": "PUT",
+    "path": "/api/v1/msps/{msp_id}/invites/{invite_id}",
+    "parameter": "invite_id",
+    "category": "evidence",
+    "reason": "No pending invitation collection"
+  },
+  {
+    "operation": "updateOrgAdminInvite",
+    "method": "PUT",
+    "path": "/api/v1/orgs/{org_id}/invites/{invite_id}",
+    "parameter": "invite_id",
+    "category": "evidence",
+    "reason": "No pending invitation collection"
+  },
+  {
+    "operation": "updateOrgOauthAppAccount",
+    "method": "PUT",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts/{account_id}",
+    "parameter": "app_name",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "updateOrgOauthAppAccount",
+    "method": "PUT",
+    "path": "/api/v1/orgs/{org_id}/setting/{app_name}/link_accounts/{account_id}",
+    "parameter": "account_id",
+    "category": "manual",
+    "reason": "Linked accounts excluded from discovery"
+  },
+  {
+    "operation": "updateSiteSleThreshold",
+    "method": "PUT",
+    "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+    "parameter": "scope",
+    "category": "enum",
+    "reason": "Already rendered as OAS options"
+  },
+  {
+    "operation": "verifyAdminInvite",
+    "method": "POST",
+    "path": "/api/v1/invite/verify/{token}",
+    "parameter": "token",
+    "category": "manual",
+    "reason": "Sensitive verification token"
+  },
+  {
+    "operation": "verifyRecoverPassword",
+    "method": "POST",
+    "path": "/api/v1/recover/verify/{token}",
+    "parameter": "token",
+    "category": "manual",
+    "reason": "Sensitive verification token"
+  },
+  {
+    "operation": "verifyRegistration",
+    "method": "POST",
+    "path": "/api/v1/register/verify/{token}",
+    "parameter": "token",
+    "category": "manual",
+    "reason": "Sensitive verification token"
+  },
+  {
+    "operation": "verifySelfEmail",
+    "method": "GET",
+    "path": "/api/v1/self/update/verify/{token}",
+    "parameter": "token",
+    "category": "manual",
+    "reason": "Sensitive verification token"
+  }
+]

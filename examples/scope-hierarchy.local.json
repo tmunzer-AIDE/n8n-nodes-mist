@@ -1,0 +1,52 @@
+{
+  "name": "Mist scope hierarchy (request preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "8f164953-0b04-4c24-ab1c-1dbcb1192d10",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "operation": "listSiteDevices",
+        "path_site_id": "50000000-0000-4000-8000-000000000022",
+        "resource": "sites:devices",
+        "queryParameters": {
+          "limit": 10
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        224,
+        0
+      ],
+      "id": "7dc3c01c-03dd-46eb-9c7d-bbb93e6df2c2",
+      "name": "Site: List Site Devices"
+    }
+  ],
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Site: List Site Devices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

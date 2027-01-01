@@ -1,0 +1,199 @@
+{
+  "creationReferences": [
+    {"method":"POST","schema":"zone","field":"map_id","polygon":{"field":"vertices","axes":["x","y"]}}
+  ],
+  "counterFamilies": {
+    "stats_site": {
+      "family": "router",
+      "reason": "Global 02 returned both router counters as integers on site statistics. Treat each as optional and independent of gateway counts."
+    }
+  },
+  "metadataPolicies": {
+    "stats_device_other": {
+      "configuration": "device_other", "fields": {"model":"string","state":"string"},
+      "reason": "Inspect vendor model and state as opaque strings only. State does not establish statistics status."
+    },
+    "stats_mxedge": {
+      "configuration": "mxedge", "fields": {"ntp_servers":"stringArray"},
+      "reason": "Check infrastructure server list item types without interpreting or exposing addresses."
+    }
+  },
+  "responseAdvisories": {
+    "stats_wxrule": {
+      "conditional": { "client_mac": "array", "usage": "object" },
+      "scopedNullableUuid": {
+        "configuration": "wxlan_rule", "field": "template_id", "owner": "site_id", "flag": "for_site",
+        "reason": "The UUID is documented for organization rules. Global 02 returned explicit null on verified site rules."
+      },
+      "sparseRow": {
+        "equals": { "order": -1, "action": "allow" },
+        "emptyArrays": ["src_wxtags", "dst_wxtags"],
+        "absent": ["client_mac", "usage"],
+        "optionalUuidArrays": 2,
+        "statisticsOnly": { "name": "string" },
+        "reason": "Global 02 returned a single default allow rule with empty tag selectors and no counters. The display name has no configuration equivalent."
+      },
+      "reason": "Global 02 omitted both fields on a default rule. Missing values do not establish zero activity."
+    }
+  },
+  "countSearchPaths": [
+    { "count": "wan_client/events", "search": "wan_clients/events", "scopes": ["orgs", "sites"],
+      "reason": "Global 02 returned HTML 404 for the singular count paths. Both plural paths returned a Count envelope with the requested grouping, limit and time range." }
+  ],
+  "commandResults": {
+    "clear_dot1x": { "inferChannel": true, "reason": "Assume the shared device channel for a session-only device command." },
+    "clear_arp": { "inferChannel": true, "reason": "Assume the shared device channel for a session-only device command." },
+    "clear_bgp": { "inferChannel": true, "reason": "Assume the shared device channel for a session-only device command." },
+    "show_dhcp_leases": { "inferChannel": true, "reason": "Assume the shared device channel for a session-only device command." },
+    "show_evpn_database": { "inferChannel": true, "reason": "Assume the shared device channel for a session-only device command." },
+    "bounce_port": { "optionalSession": true, "terminal": "Port bounce complete.", "reason": "HTTP OK lacks a session schema. Collect only if the server supplies a session." },
+    "release_dhcp": { "macEnvelope": true, "terminal": "Successfully released DHCP lease.", "reason": "Nested MAC envelope and exact lease release message." },
+    "check_radius_server": { "macEnvelope": true, "terminal": "Test complete. Exiting", "reason": "Nested MAC envelope and end of test, including failed tests." },
+    "show_mac_table": { "macEnvelope": true, "reason": "Nested MAC envelope inside the exact UUID channel." }
+  },
+  "semanticPolicies": {
+    "scope": { "branches": { "parent": "equal", "devices": "uuid", "clients": "mac" }, "reason": "SLE scope uses the selected site itself, a device UUID or a compact client MAC." },
+    "subject": { "types": { "asset": "mac", "client": "mac", "sdkclient": "uuid" }, "reason": "Zone session users have a type-specific identity only when the caller provides user_type." },
+    "namedUuid": { "reason": "UUID list descriptions require a verified CSV locator or a matching multi-UUID example." },
+    "target": { "reason": "Troubleshooting requires a device or client MAC or a site ID. Both targets may be supplied." },
+    "window": { "toleranceSeconds": 60, "reason": "Warn about explicit bounds outside the documented rolling window, allowing for clock skew." },
+    "membership": { "reason": "A multi-valued filter driver may contain the required type alongside other types." },
+    "metric": { "reason": "Warn when no explicit metric type establishes applicability. The server may apply a default." }
+  },
+  "queryCsvPolicies": {
+    "integer": "Allow lists when an integer filter explicitly documents CSV and demonstrates decimal integer tokens.",
+    "boolean": "Allow lists when a boolean filter explicitly documents CSV and demonstrates lowercase boolean tokens.",
+    "enumWildcard": "Allow a matching documented enum list or the explicit standalone wildcard for all fields."
+  },
+  "parameterExclusions": {
+    "searchOrgPskPortalLogs": {
+      "query.name_id": { "format": "uuid", "reason": "SSO NameID has a non-UUID example in the matching log results." }
+    }
+  },
+  "combinedObjectProperties": {
+    "site_setting_switch": ["network_template", "switch_auto_upgrade_container"]
+  },
+  "conditionalRequirements": {
+    "acl_tag": {
+      "radius_group": {
+        "field": "type", "values": ["radius_group", "aruba_user_role"], "targetType": "string",
+        "qualified": "static_gbp", "reason": "Static GBP can use other match sources."
+      }
+    },
+    "junos_port_config": {
+      "port_network": {
+        "field": "usage", "values": ["vlan_tunnel"], "targetType": "string",
+        "documentedLiteral": true, "reason": "The free-form usage explicitly reserves this name for Q-in-Q."
+      }
+    },
+    "virtual_chassis_member_update": {
+      "vc_role": {
+        "field": "op", "values": ["add"], "targetType": "string",
+        "parentExcept": ["preprovision"], "reason": "All documented add rows supply the role. A preprovision example omits it."
+      }
+    },
+    "wlan_portal": {
+      "facebook_client_secret": {
+        "field": "facebook_enabled", "values": [true], "targetType": "string",
+        "provided": "facebook_client_id", "reason": "The default app needs no custom credentials."
+      }
+    },
+    "wlan": {
+      "auth_servers": {
+        "field": "auth.type", "values": ["eap"], "targetType": "array",
+        "ignoredWhenEnabled": "mist_nac.enabled", "reason": "Mist NAC explicitly ignores the WLAN authentication servers."
+      }
+    }
+  },
+  "conditionalExclusions": {
+    "virtual_chassis_member_update": {
+      "vc_ports": { "kind": "parent", "field": "op", "equals": "add", "alternatives": ["preprovision"], "reason": "Port assignment has documented exceptions and is omitted in preprovision examples." }
+    },
+    "wlan_portal": {
+      "facebook_client_id": { "field": "facebook_enabled", "equals": true, "reason": "The default Facebook application allows omission." }
+    },
+    "wxlan_tag": {
+      "op": { "field": "type", "equals": "match", "reason": "The schema defaults to in and documented match examples omit op." }
+    }
+  },
+  "payloadFormats": {
+    "arrayItems": {
+      "wlan_mxtunnel_ids": "uuid",
+      "gateway_mgmt_probe_hosts": "ipv4",
+      "gateway_mgmt_probe_hostsv6": "ipv6"
+    },
+    "mistVariables": {
+      "gateway_port_config_ip_config": { "ip": "ipv4", "ip6": "ipv6" }
+    }
+  },
+  "readOnlyDiscriminators": {
+    "deviceprofile": { "property": "type", "tags": ["switch"] },
+    "mist_device": { "property": "type", "tags": ["ap", "gateway", "switch"] }
+  },
+  "payloadExceptions": {
+    "updateOrgMultipleUserMacs": { "requiredItemId": "user_mac" }
+  },
+  "previewRedactions": { "webhook": ["url"] },
+  "errorPolicies": { "response_inventory": "inventoryCounts" },
+  "alignedSeries": {
+    "response_device_metrics": { "termination": "emptyPage" },
+    "marvis_client_insights": { "termination": "emptyPage" }
+  },
+  "operations": {
+    "searchOrgUserMacs": { "searchEnvelope": { "schema":"user_macs", "identity":"id" } },
+    "listSiteBeaconsStats": { "termination": "emptyArrayPage" },
+    "getSiteWirelessClientsStatsByMap": { "termination": "emptyArrayPage" },
+    "listOrgApsMacs": {
+      "termination": "emptyArrayPage",
+      "emptyArrayMinimum": {
+        "schema": "ap_radio_macs", "minimum": 1,
+        "reason": "Global 02 returned explicit empty HTTP 200 arrays for the radio MAC GET despite the import schema minimum."
+      }
+    },
+    "getOrgSle": { "metricWindow": { "schema": "insight_metrics", "axis": "rt" } },
+    "listSiteAnomalyEvents": { "metricWindow": { "schema": "response_anomaly_search" } },
+    "listSiteUiSettingDerived": { "derivedArray": "ui_settings" },
+    "getSiteDefaultPlfForModels": { "numericDictionary": "response_ml" },
+    "testOrgCradlepointConnection": { "integrationTest": "test_cradlepoint" },
+    "getSiteDiscoveredAssetByMap": { "emptyResponse": { "schema": "stats_assets", "kind": "zeroBytes" } },
+    "listSiteNetworkTemplatesDerived": { "derivedArray": "network_template" },
+    "getOrgSitesSle": { "emptyResponse": { "schema": "response_org_site_sle", "kind": "identityRows", "omit": "interval" } },
+    "getSiteCallsSummary": { "emptyResponse": { "schema": "response_stats_calls_summary", "kind": "emptyArray" } },
+    "listSiteDiscoveredAssets": { "emptyResponse": { "schema": "assets", "kind": "zeroBytes" } },
+    "listOrgIssuedClientCertificates": { "savedQuery": true, "lookupFirstPage": true },
+    "exchangeOauthToken": { "previewOnly": true },
+    "GetSiteDeviceHaClusterNode": {
+      "confirm": true
+    },
+    "optimizeInstallerRrm": {
+      "confirm": true
+    },
+    "verifySelfEmail": {
+      "confirm": true
+    },
+    "generateSecretFor2faVerification": {
+      "confirm": true
+    },
+    "downloadMspSamlMetadata": {
+      "response": "binary"
+    },
+    "downloadOrgNacPortalSamlMetadata": {
+      "response": "binary"
+    },
+    "downloadOrgSamlMetadata": {
+      "response": "binary"
+    },
+    "downloadSiteRfdiagRecording": {
+      "response": "binary"
+    },
+    "exportSiteDevices": {
+      "response": "binary"
+    },
+    "getOrgCrlFile": {
+      "response": "binary"
+    },
+    "getSdkInviteQrCode": {
+      "response": "binary"
+    }
+  }
+}

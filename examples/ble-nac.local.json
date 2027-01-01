@@ -1,0 +1,330 @@
+{
+  "name": "Mist — BLE manufacturers and NAC VLANs (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:asset-filters",
+        "operation": "createOrgAssetFilter",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "bodyMode": "fields",
+        "bodyField_createOrgAssetFilter_name": "Visitor Tags",
+        "bodyFields_createOrgAssetFilter": {
+          "mfg_company_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "935",
+            "cachedResultName": "935"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-createOrgAssetFilter",
+      "name": "Create BLE Filter — Organization"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:asset-filters",
+        "operation": "updateOrgAssetFilter",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "path_assetfilter_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000005",
+          "cachedResultName": "50000000-0000-4000-8000-000000000005"
+        },
+        "bodyMode": "fields",
+        "bodyField_updateOrgAssetFilter_name": "Visitor Tags",
+        "bodyFields_updateOrgAssetFilter": {
+          "mfg_company_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "935",
+            "cachedResultName": "935"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ],
+      "id": "preview-updateOrgAssetFilter",
+      "name": "Update BLE Filter — Organization"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:asset-filters",
+        "operation": "createSiteAssetFilter",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "bodyMode": "fields",
+        "bodyField_createSiteAssetFilter_name": "Visitor Tags",
+        "bodyFields_createSiteAssetFilter": {
+          "mfg_company_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "935",
+            "cachedResultName": "935"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        780,
+        0
+      ],
+      "id": "preview-createSiteAssetFilter",
+      "name": "Create BLE Filter — Site"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:asset-filters",
+        "operation": "updateSiteAssetFilter",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_assetfilter_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000006",
+          "cachedResultName": "50000000-0000-4000-8000-000000000006"
+        },
+        "bodyMode": "fields",
+        "bodyField_updateSiteAssetFilter_name": "Visitor Tags",
+        "bodyFields_updateSiteAssetFilter": {
+          "mfg_company_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "935",
+            "cachedResultName": "935"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "preview-updateSiteAssetFilter",
+      "name": "Update BLE Filter — Site"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:clients-nac",
+        "operation": "countOrgNacClients",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "50000000-0000-4000-8000-000000000004"
+        },
+        "queryParameters": {
+          "last_vlan_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "10",
+            "cachedResultName": "10"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1300,
+        0
+      ],
+      "id": "preview-countOrgNacClients",
+      "name": "Count NAC Clients — Organization"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:clients-nac",
+        "operation": "countSiteNacClients",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "queryParameters": {
+          "last_vlan_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "10",
+            "cachedResultName": "10"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1560,
+        0
+      ],
+      "id": "preview-countSiteNacClients",
+      "name": "Count NAC Clients — Site"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Create BLE Filter — Organization",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create BLE Filter — Organization": {
+      "main": [
+        [
+          {
+            "node": "Update BLE Filter — Organization",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update BLE Filter — Organization": {
+      "main": [
+        [
+          {
+            "node": "Create BLE Filter — Site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create BLE Filter — Site": {
+      "main": [
+        [
+          {
+            "node": "Update BLE Filter — Site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update BLE Filter — Site": {
+      "main": [
+        [
+          {
+            "node": "Count NAC Clients — Organization",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count NAC Clients — Organization": {
+      "main": [
+        [
+          {
+            "node": "Count NAC Clients — Site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,6765 @@
+[
+  {
+    "operation": "activateSdkInvite",
+    "path": [
+      "path",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "addOrgInventory",
+    "path": [
+      "body",
+      "*"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "path": [
+      "body",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "path": [
+      "body",
+      "api_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "path": [
+      "body",
+      "client_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "path": [
+      "body",
+      "key_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "addOrgOauthAppAccounts",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "claimInstallerDevices",
+    "path": [
+      "body",
+      "*"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "claimMspLicense",
+    "path": [
+      "body",
+      "code"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "claimOrgLicense",
+    "path": [
+      "body",
+      "code"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "claimOrgMxEdge",
+    "path": [
+      "body",
+      "*"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "createApiToken",
+    "path": [
+      "body",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createInstallerMap",
+    "path": [
+      "body",
+      "wayfinding",
+      "micello",
+      "account_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "ldap_bind_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "ldap_client_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "oauth_cc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "oauth_ropc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_cert"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_key"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createMspSso",
+    "path": [
+      "body",
+      "scim_secret_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgApiToken",
+    "path": [
+      "body",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgAsyncClaim",
+    "path": [
+      "body",
+      "code"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "mqtt_config",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgDeviceProfile",
+    "path": [
+      "body",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "app_probing",
+      "custom_apps",
+      "*",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgGatewayTemplate",
+    "path": [
+      "body",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMarvisClientInvite",
+    "path": [
+      "body",
+      "enrollment_url"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "path": [
+      "body",
+      "magic"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_das",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_nac",
+      "client_ips",
+      "*",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_nac",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNacPortal",
+    "path": [
+      "body",
+      "portal_authorize_jwt_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgPsk",
+    "path": [
+      "body",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgPsk",
+    "path": [
+      "body",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "ldap_bind_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "ldap_client_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "oauth_cc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "oauth_ropc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_cert"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_key"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgSso",
+    "path": [
+      "body",
+      "scim_secret_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "headers"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "oauth2_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "oauth2_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "splunk_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWebhook",
+    "path": [
+      "body",
+      "url"
+    ],
+    "reason": "reviewed exception"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createOrgWxTunnel",
+    "path": [
+      "body",
+      "ipsec",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createOrgWxTunnel",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteMap",
+    "path": [
+      "body",
+      "wayfinding",
+      "micello",
+      "account_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSitePsk",
+    "path": [
+      "body",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSitePsk",
+    "path": [
+      "body",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "headers"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "oauth2_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "oauth2_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "splunk_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWebhook",
+    "path": [
+      "body",
+      "url"
+    ],
+    "reason": "reviewed exception"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "createSiteWxTunnel",
+    "path": [
+      "body",
+      "ipsec",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "createSiteWxTunnel",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "exchangeOauthToken",
+    "path": [
+      "body",
+      "client_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "exchangeOauthToken",
+    "path": [
+      "body",
+      "refresh_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "exchangeOauthToken",
+    "path": [
+      "body"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "client_id"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "code_challenge_method"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "code_challenge"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "redirect_uri"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "response_type"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOauthAuthorization",
+    "path": [
+      "query",
+      "state"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "getOrgOauthAppLinkedStatus",
+    "path": [
+      "query",
+      "forward"
+    ],
+    "reason": "authorization redirect"
+  },
+  {
+    "operation": "grantOauthAuthorization",
+    "path": [
+      "body"
+    ],
+    "reason": "authorization flow"
+  },
+  {
+    "operation": "importOrgPsks",
+    "path": [
+      "body",
+      "*",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importOrgPsks",
+    "path": [
+      "body",
+      "*",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "client_bridge",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "mqtt_config",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "vostio",
+      "networks",
+      "*",
+      "client_cert"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteDevices",
+    "path": [
+      "body",
+      "*",
+      "vostio",
+      "networks",
+      "*",
+      "client_key"
+    ],
+    "reason": "writeOnly"
+  },
+  {
+    "operation": "importSitePsks",
+    "path": [
+      "body",
+      "*",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSitePsks",
+    "path": [
+      "body",
+      "*",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "path": [
+      "body",
+      "account_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "path": [
+      "body",
+      "client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "importSiteWayfindings",
+    "path": [
+      "body",
+      "view_access_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "linkOauth2MistAccount",
+    "path": [
+      "body",
+      "code"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "linkOrgToJuniperJuniperAccount",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "login",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "login",
+    "path": [
+      "body",
+      "two_factor"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "loginOauth2",
+    "path": [
+      "body",
+      "code"
+    ],
+    "reason": "credential description"
+  },
+  {
+    "operation": "recoverPassword",
+    "path": [
+      "body",
+      "recaptcha"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "registerNewAdmin",
+    "path": [
+      "body",
+      "invite_code"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "registerNewAdmin",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "registerNewAdmin",
+    "path": [
+      "body",
+      "recaptcha"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "registerNewAdmin",
+    "path": [
+      "body",
+      "referer_invite_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "searchOrgInventory",
+    "path": [
+      "query",
+      "magic"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "setupOrgAtpIntegration",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "setupOrgCradlepointConnectionToMist",
+    "path": [
+      "body",
+      "cp_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "setupOrgCradlepointConnectionToMist",
+    "path": [
+      "body",
+      "ecm_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "setupOrgJseIntegration",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "setupOrgZscalerIntegration",
+    "path": [
+      "body",
+      "partner_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "setupOrgZscalerIntegration",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "startSiteSwitchRadiusSyntheticTest",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "testSiteWlanSmsGlobal",
+    "path": [
+      "body",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "testSiteWlanSmsGlobal",
+    "path": [
+      "body",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "testSiteWlanTelstraSetup",
+    "path": [
+      "body",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "testSiteWlanTwilioSetup",
+    "path": [
+      "body",
+      "twilio_auth_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "triggerSiteDeviceSyntheticTest",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "twoFactor",
+    "path": [
+      "body",
+      "two_factor"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateApiToken",
+    "path": [
+      "body",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateInstallerMap",
+    "path": [
+      "body",
+      "wayfinding",
+      "micello",
+      "account_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "ldap_bind_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "ldap_client_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "oauth_cc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "oauth_ropc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_cert"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_key"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateMspSso",
+    "path": [
+      "body",
+      "scim_secret_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgApiToken",
+    "path": [
+      "body",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgAptemplate",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgCradlepointConnectionToMist",
+    "path": [
+      "body",
+      "cp_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgCradlepointConnectionToMist",
+    "path": [
+      "body",
+      "ecm_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "mqtt_config",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgDeviceProfile",
+    "path": [
+      "body",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "app_probing",
+      "custom_apps",
+      "*",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgGatewayTemplate",
+    "path": [
+      "body",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMarvisClientInvite",
+    "path": [
+      "body",
+      "enrollment_url"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMultiplePsks",
+    "path": [
+      "body",
+      "*",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMultiplePsks",
+    "path": [
+      "body",
+      "*",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "path": [
+      "body",
+      "magic"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_das",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_nac",
+      "client_ips",
+      "*",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mist_nac",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgMxEdgeCluster",
+    "path": [
+      "body",
+      "radsec",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNacPortal",
+    "path": [
+      "body",
+      "portal_authorize_jwt_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgNetworkTemplate",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgOauthAppAccount",
+    "path": [
+      "body",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgPsk",
+    "path": [
+      "body",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgPsk",
+    "path": [
+      "body",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSecPolicy",
+    "path": [
+      "body",
+      "wlans",
+      "*",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "cacerts_configs",
+      "*",
+      "cert"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "celona",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "cloudshark",
+      "apitoken"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "device_cert",
+      "cert"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "device_cert",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "jcloud_ra",
+      "org_apitoken"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "jcloud",
+      "org_apitoken"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "mist_nac",
+      "server_cert",
+      "cert"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "mist_nac",
+      "server_cert",
+      "key"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "mist_nac",
+      "server_cert",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "security",
+      "fips_zeroize_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "ssr",
+      "conductor_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "ldap_bind_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "ldap_client_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "mxedge_proxy",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "oauth_cc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "oauth_ropc_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_cert"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "openroaming_wba_client_key"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgSso",
+    "path": [
+      "body",
+      "scim_secret_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "headers"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "oauth2_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "oauth2_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "splunk_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWebhook",
+    "path": [
+      "body",
+      "url"
+    ],
+    "reason": "reviewed exception"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWlan",
+    "path": [
+      "body",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateOrgWxTunnel",
+    "path": [
+      "body",
+      "ipsec",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateOrgWxTunnel",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "client_bridge",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "app_probing",
+      "custom_apps",
+      "*",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "mqtt_config",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "vostio",
+      "networks",
+      "*",
+      "client_cert"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteDevice",
+    "path": [
+      "body",
+      "vostio",
+      "networks",
+      "*",
+      "client_key"
+    ],
+    "reason": "writeOnly"
+  },
+  {
+    "operation": "updateSiteMap",
+    "path": [
+      "body",
+      "wayfinding",
+      "micello",
+      "account_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteMultiplePsks",
+    "path": [
+      "body",
+      "*",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteMultiplePsks",
+    "path": [
+      "body",
+      "*",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "path": [
+      "body",
+      "magic"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteMxEdge",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSitePsk",
+    "path": [
+      "body",
+      "old_passphrase"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSitePsk",
+    "path": [
+      "body",
+      "passphrase"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ap_port_config",
+      "model_specific",
+      "*",
+      "*",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "app_probing",
+      "custom_apps",
+      "*",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "gateway_matching",
+      "rules",
+      "*",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "gateway_mgmt",
+      "app_probing",
+      "custom_apps",
+      "*",
+      "key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "gateway_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "port_config",
+      "*",
+      "ip_config",
+      "poser_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "port_config",
+      "*",
+      "lte_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "gateway",
+      "tunnel_configs",
+      "*",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "iotproxy",
+      "visionline",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "juniper_srx",
+      "gateways",
+      "*",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "juniper_srx",
+      "gateways",
+      "*",
+      "api_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "mist_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "mist_das",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "mist_nac",
+      "client_ips",
+      "*",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "mist_nac",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "radsec",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxedge",
+      "radsec",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "mxtunnel",
+      "radsec",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "paloalto_networks",
+      "gateways",
+      "*",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "ssr",
+      "conductor_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "bgp_config",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "ospf_areas",
+      "*",
+      "networks",
+      "*",
+      "auth_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "radius_config",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "authorization"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "snmp_config",
+      "v2c_config",
+      "*",
+      "community_name"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "authentication_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "snmp_config",
+      "v3_config",
+      "usm",
+      "*",
+      "users",
+      "*",
+      "encryption_password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_matching",
+      "rules",
+      "*",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_mgmt",
+      "local_accounts",
+      "*",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_mgmt",
+      "radius",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_mgmt",
+      "root_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_mgmt",
+      "tacacs",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "switch",
+      "switch_mgmt",
+      "tacacs",
+      "tacplus_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "vrrp_groups",
+      "*",
+      "auth_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "vrrp_groups",
+      "*",
+      "auth_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteSettings",
+    "path": [
+      "body",
+      "wifi",
+      "mesh_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "headers"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "oauth2_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "oauth2_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "splunk_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWebhook",
+    "path": [
+      "body",
+      "url"
+    ],
+    "reason": "reviewed exception"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "acct_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "airwatch",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_kek"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "keywrap_mack"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "auth_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "auth",
+      "keys"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "auth",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "coa_servers",
+      "*",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "dynamic_psk",
+      "default_psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal_api_secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "amazon_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "azure_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "broadnet_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "clickatell_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "facebook_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "google_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "gupshup_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "microsoft_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "password"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "puzzel_password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_key"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "smsglobal_api_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "telstra_client_secret"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWlan",
+    "path": [
+      "body",
+      "portal",
+      "twilio_auth_token"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "updateSiteWxTunnel",
+    "path": [
+      "body",
+      "ipsec",
+      "psk"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "updateSiteWxTunnel",
+    "path": [
+      "body",
+      "secret"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "validateOrgIdpCredential",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  },
+  {
+    "operation": "verifyAdminInvite",
+    "path": [
+      "path",
+      "token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "verifyOrgCustomBucket",
+    "path": [
+      "body",
+      "verify_token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "verifyRecoverPassword",
+    "path": [
+      "path",
+      "token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "verifyRegistration",
+    "path": [
+      "path",
+      "token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "verifySelfEmail",
+    "path": [
+      "path",
+      "token"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "verifyTwoFactor",
+    "path": [
+      "body",
+      "two_factor"
+    ],
+    "reason": "sensitive name"
+  },
+  {
+    "operation": "zeroizeSiteFipsAllAps",
+    "path": [
+      "body",
+      "password"
+    ],
+    "reason": "password format"
+  }
+]

@@ -1,0 +1,271 @@
+{
+  "name": "Mist — Request-aware Preview",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:stats",
+        "operation": "getSiteStats",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        0
+      ],
+      "id": "preview-getSiteStats",
+      "name": "Site Statistics"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:sles",
+        "operation": "getSiteSleImpactSummary",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "path_scope": "site",
+        "path_scope_id": "50000000-0000-4000-8000-000000000017",
+        "path_metric": "ap-health",
+        "queryParameters": {
+          "classifier": "coverage",
+          "start": "1700000000",
+          "end": "1700003600"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        160
+      ],
+      "id": "preview-getSiteSleImpactSummary",
+      "name": "SLE Impact"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:licenses",
+        "operation": "listOrgAsyncClaims",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        },
+        "queryParameters": {
+          "detail": true
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        320
+      ],
+      "id": "preview-listOrgAsyncClaims",
+      "name": "Claim Details"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:setting",
+        "operation": "createSiteWirelessClientsAllowlist",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "body": "{\"macs\":[\"020000001123\",\"020000001124\"]}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        480
+      ],
+      "id": "preview-createSiteWirelessClientsAllowlist",
+      "name": "Allowed MACs"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:reports",
+        "operation": "enableOrgE911Report",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        640
+      ],
+      "id": "preview-enableOrgE911Report",
+      "name": "Enable E911"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:reports",
+        "operation": "disableOrgE911Report",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        800
+      ],
+      "id": "preview-disableOrgE911Report",
+      "name": "Disable E911"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:reports",
+        "operation": "getOrgE911Report",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        960
+      ],
+      "id": "preview-getOrgE911Report",
+      "name": "Read E911"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Site Statistics",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "SLE Impact",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Claim Details",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Allowed MACs",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Enable E911",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Disable E911",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Read E911",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

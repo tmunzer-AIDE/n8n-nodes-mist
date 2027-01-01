@@ -1,0 +1,533 @@
+{
+  "version": "2611.1.5",
+  "commit": "91576b77be6477284869d11831873b799069cd84",
+  "webhooks": [
+    {
+      "topic": "client-info",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "client-info",
+      "field": "topic",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "client-latency",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "client-latency",
+      "field": "topic",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "discovered-raw-rssi",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "guest-authorizations",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "guest-authorizations",
+      "field": "topic",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "nac-accounting",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "nac-accounting",
+      "field": "topic",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "nac-events",
+      "field": "events",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "nac-events",
+      "field": "topic",
+      "kind": "Envelope requirement absent"
+    },
+    {
+      "topic": "rssizone",
+      "field": "site_id",
+      "kind": "Example conflicts with declared scope format"
+    }
+  ],
+  "websocketSampleSyntax": [
+    "site-clients-stats"
+  ],
+  "operations": 1093,
+  "uniqueLocalRefs": 4000,
+  "unresolvedRefs": [],
+  "discriminatorEnumConflicts": [],
+  "readOnlyDiscriminators": {
+    "deviceprofile": {
+      "property": "type",
+      "tags": [
+        "switch"
+      ]
+    },
+    "mist_device": {
+      "property": "type",
+      "tags": [
+        "ap",
+        "gateway",
+        "switch"
+      ]
+    }
+  },
+  "pagingWithoutAllHeaders": [
+    "getOrgInventory",
+    "getSiteAssetsOfInterest",
+    "getSiteSiteRfdiagRecording",
+    "getSiteWirelessClientsStatsByMap",
+    "listInstallerListOfRecentlyClaimedDevices",
+    "listMspOrgStats",
+    "listOrgAlarmTemplates",
+    "listOrgAntivirusProfiles",
+    "listOrgApsMacs",
+    "listOrgAptemplates",
+    "listOrgAssetFilters",
+    "listOrgAssets",
+    "listOrgAssetsStats",
+    "listOrgDeviceProfiles",
+    "listOrgDevicesStats",
+    "listOrgEvpnTopologies",
+    "listOrgGatewayTemplates",
+    "listOrgIdpProfiles",
+    "listOrgJsiDevices",
+    "listOrgJsiPastPurchases",
+    "listOrgMxEdgeClusters",
+    "listOrgMxEdges",
+    "listOrgMxEdgesStats",
+    "listOrgMxTunnels",
+    "listOrgNacPortals",
+    "listOrgNacRules",
+    "listOrgNacTags",
+    "listOrgNetworks",
+    "listOrgNetworkTemplates",
+    "listOrgOtherDevices",
+    "listOrgPmaDashboards",
+    "listOrgPskPortals",
+    "listOrgPsks",
+    "listOrgRfTemplates",
+    "listOrgSecIntelProfiles",
+    "listOrgSecPolicies",
+    "listOrgSecurityZones",
+    "listOrgServicePolicies",
+    "listOrgServices",
+    "listOrgSiteGroups",
+    "listOrgSites",
+    "listOrgSiteStats",
+    "listOrgSiteTemplates",
+    "listOrgSsoRoles",
+    "listOrgSsos",
+    "listOrgTemplates",
+    "listOrgVpns",
+    "listOrgWebhooks",
+    "listOrgWlans",
+    "listOrgWxRules",
+    "listOrgWxTags",
+    "listOrgWxTunnels",
+    "listOrgZonePolicies",
+    "listSiteAAMWProfilesDerived",
+    "listSiteAntivirusProfilesDerived",
+    "listSiteAssetFilters",
+    "listSiteAssets",
+    "listSiteAssetsStats",
+    "listSiteBeacons",
+    "listSiteBeaconsStats",
+    "listSiteDevices",
+    "listSiteDevicesStats",
+    "listSiteDiscoveredAssets",
+    "listSiteEvpnTopologies",
+    "listSiteIdpProfilesDerived",
+    "listSiteMaps",
+    "listSiteMapStacks",
+    "listSiteMxEdges",
+    "listSiteMxEdgesStats",
+    "listSiteOtherDevices",
+    "listSitePsks",
+    "listSiteRssiZones",
+    "listSiteVBeacons",
+    "listSiteWebhooks",
+    "listSiteWlans",
+    "listSiteWxRules",
+    "listSiteWxTags",
+    "listSiteWxTunnels",
+    "listSiteZones",
+    "searchOrgUserMacs"
+  ],
+  "issues": [
+    {
+      "group": "Observed",
+      "id": "countOrgWanClientEvents",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/wan_client/events/count",
+      "observation": "Singular count path returned HTML 404. Plural count path worked. Empty results echoed distinct=type for distinct=mac.",
+      "proposal": "Confirm /api/v1/orgs/{org_id}/wan_clients/events/count and document supported groupings.",
+      "result": "Passed",
+      "notes": "0.8.2 plural path verified. Global 02 returned distinct=type for distinct=mac on empty results."
+    },
+    {
+      "group": "Observed",
+      "id": "countSiteWanClientEvents",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/wan_client/events/count",
+      "observation": "Singular count path returned HTML 404. Plural count path worked. Empty results echoed distinct=type for distinct=mac.",
+      "proposal": "Confirm /api/v1/sites/{site_id}/wan_clients/events/count and document supported groupings.",
+      "result": "Passed",
+      "notes": "0.8.2 plural path verified. Global 02 returned distinct=type for distinct=mac on empty results."
+    },
+    {
+      "group": "Observed",
+      "id": "createSiteZone",
+      "method": "POST",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "observation": "zone.map_id is read-only. A polygon without a map returned 400. Explicit map creation worked and the mapping survived a rename.",
+      "proposal": "Document the POST input separately. Keep PUT map reassignment unverified.",
+      "result": "Passed",
+      "notes": "LIVE-29. Three HTTP 200 responses with explicit map_id and four vertices on an owned blank map. The unmapped LIVE-28 pilot returned HTTP 400."
+    },
+    {
+      "group": "Observed",
+      "id": "searchOrgUserMacs",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/usermacs/search",
+      "observation": "Filtered reads returned a results envelope with a cursor instead of the documented bare array.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "LIVE-24. Filtered cursor response on both versions. Verified ordered sizes 1 and 2, empty terminal page and incomplete Limit prefix."
+    },
+    {
+      "group": "Observed",
+      "id": "getOrgSle",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/insights/{metric}",
+      "observation": "A time window was returned without the documented sample or result collection.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed with inputs",
+      "notes": "LIVE-13. Summary with 24 aligned hourly samples and metadata-only ap-count. Both incomplete. Verified Items and Full Response in v1 and v1.1."
+    },
+    {
+      "group": "Observed",
+      "id": "listSiteAnomalyEvents",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/anomaly/{metric}",
+      "observation": "A time window was returned without the documented sample or result collection.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed with inputs",
+      "notes": "LIVE-13. ap-availability window only. Other metrics returned 400 or 404. Both output modes and versions verified."
+    },
+    {
+      "group": "Observed",
+      "id": "listSiteUiSettingDerived",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/uisettings/derived",
+      "observation": "The documented object was returned as an array.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "LIVE-12. 0.8.8 empty array, Items and Full Response, versions 1 and 1.1."
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteDefaultPlfForModels",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/location/ml/defaults",
+      "observation": "The response was a model-keyed numeric dictionary.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "LIVE-12. 0.8.8 model dictionary as a single item, Items and Full Response, versions 1 and 1.1."
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteDiscoveredAssetByMap",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/discovered_assets",
+      "observation": "HTTP 200 had a zero-byte body. This cannot establish completeness.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "LIVE-11. 0.8.6 zero bytes, incomplete, both node versions."
+    },
+    {
+      "group": "Observed",
+      "id": "listSiteNetworkTemplatesDerived",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/networktemplates/derived",
+      "observation": "The documented object was returned as an array.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "LIVE-11. Derived IDs matched the organization inventory across all six sites."
+    },
+    {
+      "group": "Observed",
+      "id": "getOrgSitesSle",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/insights/sites-sle",
+      "observation": "Identity-only site rows omitted metrics and interval.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "0.8.1 validated identity-only rows across three pages without fabricating interval or metrics"
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteCallsSummary",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/calls/summary",
+      "observation": "No data returned an empty array in place of the documented object.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "0.8.1 validated empty array as zero items"
+    },
+    {
+      "group": "Observed",
+      "id": "listSiteDiscoveredAssets",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_assets",
+      "observation": "HTTP 200 had a zero-byte body. This cannot establish completeness.",
+      "proposal": "Describe the alternate success schema and explicit no-data behavior.",
+      "result": "Passed",
+      "notes": "0.8.1 validated zero bytes in Limit mode as incomplete. Return All requires evidence. LIVE-22. Zero bytes on all six sites. Limit incomplete and Return All rejected."
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteWirelessClientsStatsByMap",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/clients",
+      "observation": "Empty first array lacked paging headers.",
+      "proposal": "Specify the empty-page contract, totals and continuation headers.",
+      "result": "Passed",
+      "notes": "LIVE-11. Map scope, empty JSON array. LIVE-22. Reviewed empty first array. Limit and Return All complete in both versions."
+    },
+    {
+      "group": "Observed",
+      "id": "listOrgApsMacs",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/devices/radio_macs",
+      "observation": "Empty first array lacked paging headers. The schema requires at least one item.",
+      "proposal": "Specify the empty-page contract, totals and continuation headers.",
+      "result": "Passed",
+      "notes": "LIVE-22. Reviewed empty first array. Limit and Return All complete in both versions."
+    },
+    {
+      "group": "Observed",
+      "id": "listSiteBeaconsStats",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/beacons",
+      "observation": "Empty first array lacked paging headers.",
+      "proposal": "Specify the empty-page contract, totals and continuation headers.",
+      "result": "Passed",
+      "notes": "LIVE-21. Six sites, both saved versions and both output modes. Limit and Return All accepted explicit empty first arrays without headers. Populated coverage synthetic only."
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteWxRulesUsage",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/wxrules",
+      "observation": "Default rule omitted name, client_mac, usage, dst_allow_wxtags and dst_deny_wxtags. Configuration metadata included id, created_time, modified_time, org_id, site_id, for_site, enabled and nullable template_id.",
+      "proposal": "Specify default-rule variants and nullability. Missing counters do not imply zero.",
+      "result": "Passed",
+      "notes": "LIVE-18. Six sites on both saved versions. Seven metadata fields and ID matched list, detail and derived configuration. Five conditional omissions. Items unchanged. Populated coverage synthetic only. LIVE-19. Optional tag and application arrays absent on six sites with both versions."
+    },
+    {
+      "group": "Observed",
+      "id": "getSiteStats",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats",
+      "observation": "stats_site included undocumented num_router and num_router_connected integers.",
+      "proposal": "Add independent optional router counters.",
+      "result": "Passed",
+      "notes": "LIVE-19. Six site records on both versions. Nullable routertemplate_id recognized. LIVE-20. Both router counters recognized at zero on all six sites, both saved versions and both output modes. Nonzero coverage synthetic only."
+    },
+    {
+      "group": "Observed",
+      "id": "listOrgSiteStats",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/stats/sites",
+      "observation": "stats_site included undocumented num_router and num_router_connected integers.",
+      "proposal": "Add independent optional router counters.",
+      "result": "Passed",
+      "notes": "LIVE-19. Six site records on both versions. Nullable routertemplate_id recognized. LIVE-20. Both router counters recognized at zero on all six sites, both saved versions and both output modes. Nonzero coverage synthetic only. LIVE-22. Verified ordered pagination and truncated prefix with page size 2."
+    },
+    {
+      "group": "Observed",
+      "id": "createOrgAsset",
+      "method": "POST",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "observation": "The BLE asset family returned server-generated tag_id values outside the declared UUID format during isolated pilots.",
+      "proposal": "Clarify the tag identifier format. Keep the primary asset UUID separate.",
+      "result": "Passed",
+      "notes": "LIVE-28. Verified disposable creation, detail and individual cleanup for synthetic BLE assets."
+    },
+    {
+      "group": "Observed",
+      "id": "createSiteAsset",
+      "method": "POST",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "observation": "The BLE asset family returned server-generated tag_id values outside the declared UUID format during isolated pilots.",
+      "proposal": "Clarify the tag identifier format. Keep the primary asset UUID separate.",
+      "result": "Passed",
+      "notes": "LIVE-28. Verified disposable creation, detail and individual cleanup for synthetic BLE assets."
+    },
+    {
+      "group": "Unresolved",
+      "id": "countOrgVtepStats",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/stats/vtep_peers/count",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "countSiteVtepStats",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/vtep_peers/count",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "countSiteWanUsage",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/wan_usages/count",
+      "observation": "HTTP 400 with default and filtered parameters.",
+      "proposal": "Document valid filter combinations and no-data errors.",
+      "result": "HTTP 400",
+      "notes": "0.8.4 verified ambiguous400 with default and filtered requests. Cause remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "countSiteZoneSessions",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/{zone_type}/count",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-13. HTML 404 for zones and rssizones with site scope and distinct=scope. Diagnostics verified."
+    },
+    {
+      "group": "Unresolved",
+      "id": "getOrgApplicationList",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/wxtags/apps",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+    },
+    {
+      "group": "Unresolved",
+      "id": "getOrgCurrentMatchingClientsOfAWxTag",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/wxtags/{wxtag_id}/clients",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-15 and LIVE-16. HTML 404 on verified route on both saved versions between successful detail reads. No fallback or automatic replay."
+    },
+    {
+      "group": "Unresolved",
+      "id": "getSiteInsightMetrics",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/insights",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-11. HTML 404 with one and two metrics on different sites."
+    },
+    {
+      "group": "Unresolved",
+      "id": "listSiteApps",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/apps",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "listSiteSecurityZonesDerived",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/securityzones/derived",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+    },
+    {
+      "group": "Unresolved",
+      "id": "listSiteZonePoliciesDerived",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/zonepolicies/derived",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "LIVE-12. HTML 404 on documented route. Verified html404 diagnostics on 0.8.8. No alternate scope or path used."
+    },
+    {
+      "group": "Unresolved",
+      "id": "searchOrgVtepStats",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/stats/vtep_peers/search",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "searchSiteFlows",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/flows/search",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Unresolved",
+      "id": "searchSiteVtepStats",
+      "method": "GET",
+      "path": "/api/v1/sites/{site_id}/stats/vtep_peers/search",
+      "observation": "HTTP 404 on the documented endpoint.",
+      "proposal": "Verify route availability, cloud, access and prerequisites.",
+      "result": "HTTP 404",
+      "notes": "0.8.3 verified html404 guidance and one request. Route availability remains unresolved."
+    },
+    {
+      "group": "Schema review",
+      "id": "searchOrgPskPortalLogs",
+      "method": "GET",
+      "path": "/api/v1/orgs/{org_id}/pskportals/logs/search",
+      "observation": "query.name_id declares uuid. SSO NameID has a non-UUID example in the matching log results.",
+      "proposal": "Reconcile the query schema with the example.",
+      "result": "Not run",
+      "notes": "Outside selected read scenarios"
+    },
+    {
+      "group": "Schema review",
+      "id": "updateOrgMultipleUserMacs",
+      "method": "PUT",
+      "path": "/api/v1/orgs/{org_id}/usermacs",
+      "observation": "The shared user_mac schema marks the item identity read-only.",
+      "proposal": "Describe the update-specific identifier requirement.",
+      "result": "Not run",
+      "notes": "Requires a reviewed change scenario and disposable targets"
+    }
+  ]
+}

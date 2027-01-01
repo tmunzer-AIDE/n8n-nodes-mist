@@ -1,0 +1,1722 @@
+{
+  "version": "2611.1.5",
+  "operations": [
+    {
+      "id": "getOrgInventory",
+      "path": "/api/v1/orgs/{org_id}/inventory",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "inventory_list",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteAssetsOfInterest",
+      "path": "/api/v1/sites/{site_id}/stats/filtered_assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "assets_of_interest",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteSiteRfdiagRecording",
+      "path": "/api/v1/sites/{site_id}/rfdiags",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "rf_diag_info_list",
+      "itemType": "array",
+      "objectArray": false,
+      "declared": [],
+      "blockers": [
+        "ambiguous or non-object rows"
+      ],
+      "compatible": false,
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteWirelessClientsStatsByMap",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/clients",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_wireless_clients",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "emptyArrayPage"
+    },
+    {
+      "id": "listInstallerListOfRecentlyClaimedDevices",
+      "path": "/api/v1/installer/orgs/{org_id}/devices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "installer_devices",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listMspOrgStats",
+      "path": "/api/v1/msps/{msp_id}/stats/orgs",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_orgs",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAlarmTemplates",
+      "path": "/api/v1/orgs/{org_id}/alarmtemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "alarm_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAntivirusProfiles",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "avprofiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgApsMacs",
+      "path": "/api/v1/orgs/{org_id}/devices/radio_macs",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "ap_radio_macs",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [
+        "empty array not established"
+      ],
+      "compatible": false,
+      "termination": "emptyArrayPage"
+    },
+    {
+      "id": "listOrgAptemplates",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "ap_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssetFilters",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "asset_filters",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssets",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "assets",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssetsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_assets",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgDeviceProfiles",
+      "path": "/api/v1/orgs/{org_id}/deviceprofiles",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "deviceprofiles",
+      "itemType": "object",
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgDevicesStats",
+      "path": "/api/v1/orgs/{org_id}/stats/devices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_devices",
+      "itemType": "object",
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgEvpnTopologies",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "evpn_topologies_response",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgGatewayTemplates",
+      "path": "/api/v1/orgs/{org_id}/gatewaytemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "gateway_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgIdpProfiles",
+      "path": "/api/v1/orgs/{org_id}/idpprofiles",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "idp_profiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgJsiDevices",
+      "path": "/api/v1/orgs/{org_id}/jsi/devices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "jse_devices",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgJsiPastPurchases",
+      "path": "/api/v1/orgs/{org_id}/jsi/inventory",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "js_inventory",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdgeClusters",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "mxclusters",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdges",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "mxedges",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdgesStats",
+      "path": "/api/v1/orgs/{org_id}/stats/mxedges",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_mxedges",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxTunnels",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "mxtunnels",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacPortals",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "nac_portals",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacRules",
+      "path": "/api/v1/orgs/{org_id}/nacrules",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "nac_rules",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacTags",
+      "path": "/api/v1/orgs/{org_id}/nactags",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "nac_tags",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNetworks",
+      "path": "/api/v1/orgs/{org_id}/networks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "networks",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNetworkTemplates",
+      "path": "/api/v1/orgs/{org_id}/networktemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "network_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgOtherDevices",
+      "path": "/api/v1/orgs/{org_id}/otherdevices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "device_others",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPmaDashboards",
+      "path": "/api/v1/orgs/{org_id}/pma/dashboards",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "response_pma_dashboards",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPskPortals",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "psk_portal_list",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPsks",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "psk_list",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgRfTemplates",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "rf_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecIntelProfiles",
+      "path": "/api/v1/orgs/{org_id}/secintelprofiles",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "secintel_profiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecPolicies",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "secpolicy_list",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecurityZones",
+      "path": "/api/v1/orgs/{org_id}/securityzones",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "securityzones",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgServicePolicies",
+      "path": "/api/v1/orgs/{org_id}/servicepolicies",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "org_service_policies",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgServices",
+      "path": "/api/v1/orgs/{org_id}/services",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "services",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteGroups",
+      "path": "/api/v1/orgs/{org_id}/sitegroups",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "sitegroups",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSites",
+      "path": "/api/v1/orgs/{org_id}/sites",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "sites",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteStats",
+      "path": "/api/v1/orgs/{org_id}/stats/sites",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_sites",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteTemplates",
+      "path": "/api/v1/orgs/{org_id}/sitetemplates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "site_templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSsoRoles",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "sso_roles_org",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSsos",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "ssos",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgTemplates",
+      "path": "/api/v1/orgs/{org_id}/templates",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "templates",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgVpns",
+      "path": "/api/v1/orgs/{org_id}/vpns",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "vpns",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWebhooks",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "webhooks",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWlans",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wlans",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxRules",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_rules",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxTags",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_tags",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxTunnels",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_tunnels",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgZonePolicies",
+      "path": "/api/v1/orgs/{org_id}/zonepolicies",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "zonepolicies",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAAMWProfilesDerived",
+      "path": "/api/v1/sites/{site_id}/aamwprofiles/derived",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "avprofiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAntivirusProfilesDerived",
+      "path": "/api/v1/sites/{site_id}/avprofiles/derived",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "avprofiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssetFilters",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "asset_filters",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssets",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "assets",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssetsStats",
+      "path": "/api/v1/sites/{site_id}/stats/assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_assets",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteBeacons",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "beacons",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteBeaconsStats",
+      "path": "/api/v1/sites/{site_id}/stats/beacons",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_beacons",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "emptyArrayPage"
+    },
+    {
+      "id": "listSiteDevices",
+      "path": "/api/v1/sites/{site_id}/devices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "config_devices",
+      "itemType": "object",
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteDevicesStats",
+      "path": "/api/v1/sites/{site_id}/stats/devices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_devices",
+      "itemType": "object",
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteDiscoveredAssets",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_assets",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "assets",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteEvpnTopologies",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "evpn_topologies_response",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteIdpProfilesDerived",
+      "path": "/api/v1/sites/{site_id}/idpprofiles/derived",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "avprofiles",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMaps",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "maps",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMapStacks",
+      "path": "/api/v1/sites/{site_id}/mapstacks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "mapstacks",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMxEdges",
+      "path": "/api/v1/sites/{site_id}/mxedges",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "mxedges",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMxEdgesStats",
+      "path": "/api/v1/sites/{site_id}/stats/mxedges",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "stats_mxedges",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteOtherDevices",
+      "path": "/api/v1/sites/{site_id}/otherdevices",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "device_others",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSitePsks",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "psk_list",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteRssiZones",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "rssi_zones",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteVBeacons",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "vbeacons",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWebhooks",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "webhooks",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWlans",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wlans",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxRules",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_rules",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxTags",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_tags",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxTunnels",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "wxlan_tunnels",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteZones",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "zones",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "termination": "headers"
+    },
+    {
+      "id": "searchOrgUserMacs",
+      "path": "/api/v1/orgs/{org_id}/usermacs/search",
+      "page": {
+        "optionalInteger": true,
+        "minimum": 1,
+        "default": 1
+      },
+      "limit": {
+        "optionalInteger": true,
+        "minimum": 0,
+        "default": 100
+      },
+      "schema": "user_macs",
+      "itemType": "object",
+      "objectArray": true,
+      "declared": [],
+      "blockers": [],
+      "compatible": true,
+      "alternate": "cursor results",
+      "termination": "headers"
+    }
+  ]
+}

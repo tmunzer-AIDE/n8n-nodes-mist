@@ -1,0 +1,19 @@
+{
+  "name": "Mist API read — isolated synthetic smoke test",
+  "nodes": [
+    { "parameters": {}, "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0], "id": "api-smoke-trigger", "name": "When clicking Execute workflow" },
+    {
+      "parameters": {
+        "executionMode": "request", "scope": "sites", "resource": "sites:devices", "operation": "listSiteDevices",
+        "lookupOrgId": { "__rl": true, "mode": "id", "value": "" },
+        "path_site_id": { "__rl": true, "mode": "list", "value": "50000000-0000-4000-8000-000000000001", "cachedResultName": "Paris Office" },
+        "returnAll": true, "outputMode": "items"
+      },
+      "credentials": { "mistTokenApi": { "id": "mist-api-smoke-synthetic", "name": "Mist — Isolated Synthetic API" } },
+      "type": "CUSTOM.mist", "typeVersion": 1, "position": [240, 0], "id": "api-smoke-devices", "name": "List Site Devices"
+    }
+  ],
+  "connections": { "When clicking Execute workflow": { "main": [[{ "node": "List Site Devices", "type": "main", "index": 0 }]] } },
+  "settings": { "executionOrder": "v1" },
+  "active": false
+}

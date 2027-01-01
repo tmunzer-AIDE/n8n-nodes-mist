@@ -1,0 +1,22 @@
+services:
+  installed:
+    image: ${MIST_TEST_IMAGE:-docker.n8n.io/n8nio/n8n:3.7.5@sha256:ffdb8e7579dc895a636f2454beddc52d2fdb96877b5469f89bc5d0d95b955f67}
+    network_mode: none
+    extra_hosts:
+      - "api.eu.mist.com:127.0.0.1"
+      - "api-ws.eu.mist.com:127.0.0.1"
+    environment:
+      MIST_PACKAGE: ${MIST_TEST_PACKAGE:-n8n-nodes-mist-prototype}
+      NODE_PATH: /usr/local/lib/node_modules/n8n/node_modules
+      N8N_UNVERIFIED_PACKAGES_ENABLED: "true"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_TEMPLATES_ENABLED: "false"
+      N8N_PERSONALIZATION_ENABLED: "false"
+      NODE_EXTRA_CA_CERTS: /certs/cert.pem
+      N8N_WEBHOOK_URL: https://workflows.example.org/
+      N8N_LISTEN_ADDRESS: 127.0.0.1
+    entrypoint: ["/bin/sh","-ec","if test -f /mist/legacy.tgz; then mkdir -p /home/node/.n8n/nodes; cd /home/node/.n8n/nodes; npm install --offline --no-fund --no-audit --ignore-scripts --legacy-peer-deps --no-package-lock /mist/legacy.tgz; else sh /mist/install.sh; fi; exec node -"]
+    volumes:
+      - ../../deploy/install-mist.sh:/mist/install.sh:ro
+      - ../../artifacts/${MIST_TEST_ARCHIVE:-n8n-nodes-mist-prototype-0.8.18.tgz}:/mist/package.tgz:ro

@@ -1,0 +1,97 @@
+{
+  "name": "Mist — Generated root and nested selectors",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "scope": "sites",
+        "resource": "sites:wlans",
+        "operation": "updateSiteWlan",
+        "lookupOrgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": ""
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "path_wlan_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000007",
+          "cachedResultName": "Corporate Wi-Fi"
+        },
+        "bodyMode": "fields",
+        "bodyField_updateSiteWlan_ssid": "Example Wi-Fi",
+        "bodyFields_updateSiteWlan": {
+          "radsec": {
+            "mxcluster_ids_selection": {
+              "selection": {
+                "ids": [
+                  {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000000108",
+                    "cachedResultName": "Paris Edge"
+                  }
+                ]
+              }
+            }
+          },
+          "template_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000109",
+            "cachedResultName": "Paris Edge"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "body-fields-wlan",
+      "name": "Preview WLAN Fields"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview WLAN Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

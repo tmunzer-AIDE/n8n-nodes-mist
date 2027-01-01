@@ -1,0 +1,748 @@
+{
+  "name": "Mist — Observed query selectors (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:devices",
+        "operation": "countOrgDevices",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "lldp_port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-countOrgDevices",
+      "name": "Count org devices"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices",
+        "operation": "countSiteDevices",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "lldp_port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "id": "preview-countSiteDevices",
+      "name": "Count site devices"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:marvis-configs",
+        "operation": "countSiteMarvisConfigActions",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          },
+          "vlan_ids_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "10",
+            "cachedResultName": "10"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        720,
+        0
+      ],
+      "id": "preview-countSiteMarvisConfigActions",
+      "name": "Count site marvis config actions"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:services",
+        "operation": "countSiteServicePathEvents",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        960,
+        0
+      ],
+      "id": "preview-countSiteServicePathEvents",
+      "name": "Count site service path events"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:wan-usages",
+        "operation": "countSiteWanUsage",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "peer_port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "xe-0/0/1",
+            "cachedResultName": "xe-0/0/1"
+          },
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1200,
+        0
+      ],
+      "id": "preview-countSiteWanUsage",
+      "name": "Count site wan usage"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:clients-wired",
+        "operation": "countSiteWiredClients",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1200,
+        240
+      ],
+      "id": "preview-countSiteWiredClients",
+      "name": "Count site wired clients"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:devices",
+        "operation": "searchOrgDevices",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "lldp_port_id_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/1",
+                  "cachedResultName": "ge-0/0/1"
+                },
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/2",
+                  "cachedResultName": "ge-0/0/2"
+                }
+              ]
+            }
+          }
+        },
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        960,
+        240
+      ],
+      "id": "preview-searchOrgDevices",
+      "name": "Search org devices"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:clients-wired",
+        "operation": "searchOrgWiredClients",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/1",
+                  "cachedResultName": "ge-0/0/1"
+                },
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/2",
+                  "cachedResultName": "ge-0/0/2"
+                }
+              ]
+            }
+          }
+        },
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        720,
+        240
+      ],
+      "id": "preview-searchOrgWiredClients",
+      "name": "Search org wired clients"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices",
+        "operation": "searchSiteDevices",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "lldp_port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        480,
+        240
+      ],
+      "id": "preview-searchSiteDevices",
+      "name": "Search site devices"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:marvis-configs",
+        "operation": "searchSiteMarvisConfigActions",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          },
+          "vlan_ids_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "10",
+            "cachedResultName": "10"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        240
+      ],
+      "id": "preview-searchSiteMarvisConfigActions",
+      "name": "Search site marvis config actions"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:services",
+        "operation": "searchSiteServicePathEvents",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        480
+      ],
+      "id": "preview-searchSiteServicePathEvents",
+      "name": "Search site service path events"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:synthetic-tests",
+        "operation": "searchSiteSyntheticTest",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          },
+          "vlan_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "10",
+            "cachedResultName": "10"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        480,
+        480
+      ],
+      "id": "preview-searchSiteSyntheticTest",
+      "name": "Search site synthetic test"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:wan-usages",
+        "operation": "searchSiteWanUsage",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "peer_port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "xe-0/0/1",
+            "cachedResultName": "xe-0/0/1"
+          },
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        720,
+        480
+      ],
+      "id": "preview-searchSiteWanUsage",
+      "name": "Search site wan usage"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:clients-wired",
+        "operation": "searchSiteWiredClients",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        },
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        960,
+        480
+      ],
+      "id": "preview-searchSiteWiredClients",
+      "name": "Search site wired clients"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Count org devices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count org devices": {
+      "main": [
+        [
+          {
+            "node": "Count site devices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count site devices": {
+      "main": [
+        [
+          {
+            "node": "Count site marvis config actions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count site marvis config actions": {
+      "main": [
+        [
+          {
+            "node": "Count site service path events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count site service path events": {
+      "main": [
+        [
+          {
+            "node": "Count site wan usage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count site wan usage": {
+      "main": [
+        [
+          {
+            "node": "Count site wired clients",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count site wired clients": {
+      "main": [
+        [
+          {
+            "node": "Search org devices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search org devices": {
+      "main": [
+        [
+          {
+            "node": "Search org wired clients",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search org wired clients": {
+      "main": [
+        [
+          {
+            "node": "Search site devices",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search site devices": {
+      "main": [
+        [
+          {
+            "node": "Search site marvis config actions",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search site marvis config actions": {
+      "main": [
+        [
+          {
+            "node": "Search site service path events",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search site service path events": {
+      "main": [
+        [
+          {
+            "node": "Search site synthetic test",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search site synthetic test": {
+      "main": [
+        [
+          {
+            "node": "Search site wan usage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search site wan usage": {
+      "main": [
+        [
+          {
+            "node": "Search site wired clients",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

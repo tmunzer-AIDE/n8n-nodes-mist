@@ -1,0 +1,73 @@
+{
+  "name": "Mist — SSR upgrade selector (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:utilities-upgrade",
+        "operation": "upgradeOrgSsrs",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyMode": "fields",
+        "bodyField_upgradeOrgSsrs_device_ids_useList": true,
+        "bodyField_upgradeOrgSsrs_device_ids_selection": {
+          "__rl": true,
+          "mode": "list",
+          "value": "00000000-0000-4000-8000-000000000120",
+          "cachedResultName": "Branch SSR"
+        },
+        "bodyFields_upgradeOrgSsrs": {
+          "channel": "stable"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-ssr-upgrade",
+      "name": "Preview SSR Upgrade"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview SSR Upgrade",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

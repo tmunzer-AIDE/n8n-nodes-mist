@@ -1,0 +1,1816 @@
+[
+  {
+    "id": "location-ble-assets",
+    "name": "Location - BLE Assets",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-ble-assets",
+    "sha256": "5ece0104c98fa9f037b333133ba6a0600f2706a5d930661aabb90ef4aca5e45c",
+    "channel": "/sites/{site_id}/stats/maps/{map_id}/assets",
+    "fields": [
+      "mac",
+      "x",
+      "y",
+      "last_seen"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "last_seen": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "location-ble-discovered-assets",
+    "name": "Location - BLE Discovered Assets",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-ble-discovered-assets",
+    "sha256": "979613f177e161d07d595bddbec0ec6fc9c2f384241d802ccd536a0a9c82f854",
+    "channel": "/sites/{site_id}/stats/maps/{map_id}/discovered_assets",
+    "fields": [
+      "mac",
+      "map_id",
+      "x",
+      "y",
+      "manufacture",
+      "last_seen"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "manufacture": [
+            "string"
+          ],
+          "last_seen": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "location-sdk-client",
+    "name": "Location - SDK Client",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-sdk-client",
+    "sha256": "d0f0b798a272edea914b7f837e37d46c9cc90f42f250885138f01a9aab25d39c",
+    "channel": "/sites/{site_id}/stats/maps/{map_id}/sdkclients",
+    "fields": [
+      "id",
+      "uuid",
+      "name",
+      "map_id",
+      "last_seen",
+      "x",
+      "y"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "id": [
+            "string"
+          ],
+          "uuid": [
+            "string"
+          ],
+          "name": [
+            "string"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "last_seen": [
+            "number"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "location-wi-fi-client-connected",
+    "name": "Location - Wi-Fi Client Connected",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-wi-fi-client-connected",
+    "sha256": "9fa1eb55c3f575e118f9cde38cf420deec6f611694fbf671548ef5d341aa929b",
+    "channel": "/sites/{site_id}/stats/maps/{map_id}/clients",
+    "fields": [
+      "mac",
+      "map_id",
+      "x",
+      "y",
+      "num_locating_aps"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "num_locating_aps": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "location-wi-fi-client-unconnected",
+    "name": "Location - Wi-Fi Client Unconnected",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/location-wi-fi-client-unconnected",
+    "sha256": "75028b5ecb56643330d8daecfbd410fbc00fbbb3c67b57b02e2a2b521b348f99",
+    "channel": "/sites/{site_id}/stats/maps/{map_id}/unconnected_clients",
+    "fields": [
+      "mac",
+      "ap_mac",
+      "map_id",
+      "x",
+      "y",
+      "rssi",
+      "manufacture",
+      "last_seen",
+      "num_locating_aps",
+      "x_m",
+      "y_m",
+      "_ttl"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "ap_mac": [
+            "string"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "rssi": [
+            "number"
+          ],
+          "manufacture": [
+            "string"
+          ],
+          "last_seen": [
+            "number"
+          ],
+          "num_locating_aps": [
+            "number"
+          ]
+        }
+      },
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "ap_mac": [
+            "string"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "x_m": [
+            "number"
+          ],
+          "y_m": [
+            "number"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "num_locating_aps": [
+            "number"
+          ],
+          "last_seen": [
+            "number"
+          ],
+          "_ttl": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "org-insight",
+    "name": "Org Insight",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-insight",
+    "sha256": "26722a2e337554f014ca55bd9177e52d2337a9698229d9ddd0c9bbfcf86d7d63",
+    "channel": "/orgs/{org_id}/insights/summary",
+    "fields": [
+      "sle_summary_wireless",
+      "sle_summary_wired",
+      "sle_summary_wan",
+      "timestamp",
+      "num_sites",
+      "num_degraded_sites",
+      "num_aps",
+      "num_disconnected_aps",
+      "num_switches",
+      "num_disconnected_switches",
+      "num_gateways",
+      "num_disconnected_gateways",
+      "num_mxedges",
+      "num_disconnected_mxedges",
+      "num_active_wan_tunnels",
+      "num_inactive_wan_tunnels",
+      "num_mxtunnels",
+      "num_inactive_mxtunnels",
+      "num_vpn_peers",
+      "num_inactive_vpn_peers",
+      "num_clients",
+      "num_wired_clients",
+      "num_wan_clients",
+      "num_nac_clients",
+      "num_client_auth",
+      "num_wired_client_auth",
+      "num_nac_client_auth",
+      "num_marvis_alerts",
+      "num_infra_alerts",
+      "num_security_alerts",
+      "num_device_events",
+      "num_client_events"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "sle_summary_wireless": [
+            "number"
+          ],
+          "sle_summary_wired": [
+            "number"
+          ],
+          "sle_summary_wan": [
+            "number"
+          ],
+          "timestamp": [
+            "number"
+          ],
+          "num_sites": [
+            "number"
+          ],
+          "num_degraded_sites": [
+            "number"
+          ],
+          "num_aps": [
+            "number"
+          ],
+          "num_disconnected_aps": [
+            "number"
+          ],
+          "num_switches": [
+            "number"
+          ],
+          "num_disconnected_switches": [
+            "number"
+          ],
+          "num_gateways": [
+            "number"
+          ],
+          "num_disconnected_gateways": [
+            "number"
+          ],
+          "num_mxedges": [
+            "number"
+          ],
+          "num_disconnected_mxedges": [
+            "number"
+          ],
+          "num_active_wan_tunnels": [
+            "number"
+          ],
+          "num_inactive_wan_tunnels": [
+            "number"
+          ],
+          "num_mxtunnels": [
+            "number"
+          ],
+          "num_inactive_mxtunnels": [
+            "number"
+          ],
+          "num_vpn_peers": [
+            "number"
+          ],
+          "num_inactive_vpn_peers": [
+            "number"
+          ],
+          "num_clients": [
+            "number"
+          ],
+          "num_wired_clients": [
+            "number"
+          ],
+          "num_wan_clients": [
+            "number"
+          ],
+          "num_nac_clients": [
+            "number"
+          ],
+          "num_client_auth": [
+            "number"
+          ],
+          "num_wired_client_auth": [
+            "number"
+          ],
+          "num_nac_client_auth": [
+            "number"
+          ],
+          "num_marvis_alerts": [
+            "number"
+          ],
+          "num_infra_alerts": [
+            "number"
+          ],
+          "num_security_alerts": [
+            "number"
+          ],
+          "num_device_events": [
+            "number"
+          ],
+          "num_client_events": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "org-mxedge-stats",
+    "name": "Org MxEdge Stats",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-mxedge-stats",
+    "sha256": "bb511b753d3270dfc06023e0aab99413f0c94244f120f37f5921a703af816508",
+    "channel": "/orgs/{org_id}/stats/mxedges",
+    "fields": [
+      "device_id",
+      "event_type",
+      "detail"
+    ],
+    "detailFields": [
+      "lag_stat",
+      "last_seen",
+      "mxcluster_id",
+      "num_tunnels",
+      "tunterm_stat",
+      "uptime",
+      "version",
+      "drop_stat",
+      "inactive_vlans",
+      "inactive_vlan_strs",
+      "svi_stat",
+      "ext_ip",
+      "port_stat",
+      "_time"
+    ],
+    "sampleEvent": "tunterm-stats",
+    "variants": [
+      {
+        "shape": {
+          "device_id": [
+            "string"
+          ],
+          "event_type": [
+            "string"
+          ],
+          "detail": [
+            "object"
+          ],
+          "detail.lag_stat": [
+            "object"
+          ],
+          "detail.last_seen": [
+            "number"
+          ],
+          "detail.mxcluster_id": [
+            "string"
+          ],
+          "detail.num_tunnels": [
+            "number"
+          ],
+          "detail.tunterm_stat": [
+            "object"
+          ],
+          "detail.tunterm_stat.monitoring_failed": [
+            "boolean"
+          ],
+          "detail.tunterm_stat.failing_resources": [
+            "array"
+          ],
+          "detail.tunterm_stat.l2tp_listener_critical_resource_failed": [
+            "boolean"
+          ],
+          "detail.uptime": [
+            "number"
+          ],
+          "detail.version": [
+            "string"
+          ],
+          "detail.drop_stat": [
+            "object"
+          ],
+          "detail.inactive_vlans": [
+            "object"
+          ],
+          "detail.inactive_vlan_strs": [
+            "object"
+          ],
+          "detail.svi_stat": [
+            "object"
+          ],
+          "detail.ext_ip": [
+            "string"
+          ],
+          "detail.port_stat": [
+            "object"
+          ],
+          "detail.port_stat.port0": [
+            "object"
+          ],
+          "detail.port_stat.port0.up": [
+            "boolean"
+          ],
+          "detail.port_stat.port0.speed": [
+            "number"
+          ],
+          "detail.port_stat.port0.full_duplex": [
+            "boolean"
+          ],
+          "detail.port_stat.port0.tx_bytes": [
+            "number"
+          ],
+          "detail.port_stat.port0.tx_pkts": [
+            "number"
+          ],
+          "detail.port_stat.port0.tx_errors": [
+            "number"
+          ],
+          "detail.port_stat.port0.rx_bytes": [
+            "number"
+          ],
+          "detail.port_stat.port0.rx_pkts": [
+            "number"
+          ],
+          "detail.port_stat.port0.rx_errors": [
+            "number"
+          ],
+          "detail.port_stat.port0.mac": [
+            "string"
+          ],
+          "detail.port_stat.port0.state": [
+            "string"
+          ],
+          "detail.port_stat.port0.rx_crc_errors": [
+            "number"
+          ],
+          "detail.port_stat.port0.sfp": [
+            "object"
+          ],
+          "detail.port_stat.port0.sfp.codes": [
+            "string"
+          ],
+          "detail.port_stat.port0.sfp.part_no": [
+            "string"
+          ],
+          "detail.port_stat.port0.sfp.sfftype": [
+            "number"
+          ],
+          "detail.port_stat.port0.sfp.vendor": [
+            "string"
+          ],
+          "detail.port_stat.port0.sfp.mbps": [
+            "number"
+          ],
+          "detail.port_stat.port0.sfp.serial_no": [
+            "string"
+          ],
+          "detail.port_stat.port0.lacp": [
+            "object"
+          ],
+          "detail.port_stat.port0.lacp.rx_state": [
+            "string"
+          ],
+          "detail.port_stat.port0.lacp.rx_lacpdu": [
+            "number"
+          ],
+          "detail.port_stat.port0.lacp.mux_state": [
+            "string"
+          ],
+          "detail.port_stat.port0.lacp.tx_lacpdu": [
+            "number"
+          ],
+          "detail.port_stat.port1": [
+            "object"
+          ],
+          "detail.port_stat.port1.up": [
+            "boolean"
+          ],
+          "detail.port_stat.port1.speed": [
+            "number"
+          ],
+          "detail.port_stat.port1.full_duplex": [
+            "boolean"
+          ],
+          "detail.port_stat.port1.tx_bytes": [
+            "number"
+          ],
+          "detail.port_stat.port1.tx_pkts": [
+            "number"
+          ],
+          "detail.port_stat.port1.tx_errors": [
+            "number"
+          ],
+          "detail.port_stat.port1.rx_bytes": [
+            "number"
+          ],
+          "detail.port_stat.port1.rx_pkts": [
+            "number"
+          ],
+          "detail.port_stat.port1.rx_errors": [
+            "number"
+          ],
+          "detail.port_stat.port1.mac": [
+            "string"
+          ],
+          "detail.port_stat.port1.state": [
+            "string"
+          ],
+          "detail.port_stat.port1.rx_crc_errors": [
+            "number"
+          ],
+          "detail.port_stat.port1.sfp": [
+            "object"
+          ],
+          "detail.port_stat.port1.sfp.codes": [
+            "string"
+          ],
+          "detail.port_stat.port1.sfp.part_no": [
+            "string"
+          ],
+          "detail.port_stat.port1.sfp.sfftype": [
+            "number"
+          ],
+          "detail.port_stat.port1.sfp.vendor": [
+            "string"
+          ],
+          "detail.port_stat.port1.sfp.mbps": [
+            "number"
+          ],
+          "detail.port_stat.port1.sfp.serial_no": [
+            "string"
+          ],
+          "detail.port_stat.port1.lacp": [
+            "object"
+          ],
+          "detail.port_stat.port1.lacp.rx_state": [
+            "string"
+          ],
+          "detail.port_stat.port1.lacp.rx_lacpdu": [
+            "number"
+          ],
+          "detail.port_stat.port1.lacp.mux_state": [
+            "string"
+          ],
+          "detail.port_stat.port1.lacp.tx_lacpdu": [
+            "number"
+          ],
+          "detail._time": [
+            "number"
+          ]
+        },
+        "event": "tunterm-stats"
+      }
+    ]
+  },
+  {
+    "id": "org-mxedge-upgrades",
+    "name": "Org MxEdge Upgrades",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-mxedge-upgrades",
+    "sha256": "dd27f73611ab71aef0514d1d778c8428fadcaafea4513c9290e8382a5cc332fb",
+    "channel": "/orgs/{org_id}/mxedges",
+    "fields": [
+      "device_id",
+      "event_type",
+      "detail"
+    ],
+    "detailFields": [
+      "timestamp",
+      "status",
+      "progress"
+    ],
+    "sampleEvent": "fwupdate",
+    "variants": [
+      {
+        "shape": {
+          "device_id": [
+            "string"
+          ],
+          "event_type": [
+            "string"
+          ],
+          "detail": [
+            "object"
+          ],
+          "detail.timestamp": [
+            "number"
+          ],
+          "detail.status": [
+            "string"
+          ],
+          "detail.progress": [
+            "number"
+          ]
+        },
+        "event": "fwupdate"
+      }
+    ]
+  },
+  {
+    "id": "org-other-devices-sync",
+    "name": "Org Other Devices Sync",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-other-devices-sync",
+    "sha256": "278ee9e75722a2b92b717fc6c4716bc3ea1f853bdf8e308f030583009f0f8a75",
+    "channel": "/orgs/{org_id}/otherdevices/sync",
+    "fields": [
+      "vendor",
+      "status",
+      "text"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "vendor": [
+            "string"
+          ],
+          "status": [
+            "string"
+          ],
+          "text": [
+            "string"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "org-pcap",
+    "name": "Org PCAP",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/org-pcap",
+    "sha256": "ee70027bb0676e189919f88b7063fe4c5b702f31697a51e19d5ad79333976e7c",
+    "channel": "/orgs/{org_id}/pcaps",
+    "fields": [],
+    "variants": []
+  },
+  {
+    "id": "site-clients-stats",
+    "name": "Site Clients Stats",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-clients-stats",
+    "sha256": "d34fc5a1416229f10902f16d17a547f3b7d753dbf1aaef3e69f134c756c3b159",
+    "channel": "/sites/{site_id}/stats/clients",
+    "fields": [
+      "mac",
+      "last_seen",
+      "username",
+      "hostname",
+      "os",
+      "manufacture",
+      "family",
+      "model",
+      "ip",
+      "ip6",
+      "ap_mac",
+      "ap_id",
+      "ssid",
+      "wlan_id",
+      "psk_id",
+      "uptime",
+      "idle_time",
+      "power_saving",
+      "band",
+      "proto",
+      "key_mgmt",
+      "dual_band",
+      "channel",
+      "vlan_id",
+      "airespace_ifname",
+      "rssi",
+      "snr",
+      "tx_rate",
+      "rx_rate",
+      "tx_bytes",
+      "tx_bps",
+      "tx_packets",
+      "tx_retries",
+      "rx_bytes",
+      "rx_bps",
+      "rx_packets",
+      "rx_retries",
+      "map_id",
+      "x",
+      "y",
+      "x_m",
+      "num_locating_aps",
+      "is_guest",
+      "guest",
+      "airwatch",
+      "_ttl"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "last_seen": [
+            "number"
+          ],
+          "username": [
+            "string"
+          ],
+          "hostname": [
+            "string"
+          ],
+          "os": [
+            "string"
+          ],
+          "manufacture": [
+            "string"
+          ],
+          "family": [
+            "string"
+          ],
+          "model": [
+            "string"
+          ],
+          "ip": [
+            "string"
+          ],
+          "ip6": [
+            "string"
+          ],
+          "ap_mac": [
+            "string"
+          ],
+          "ap_id": [
+            "string"
+          ],
+          "ssid": [
+            "string"
+          ],
+          "wlan_id": [
+            "string"
+          ],
+          "psk_id": [
+            "string"
+          ],
+          "uptime": [
+            "number"
+          ],
+          "idle_time": [
+            "number"
+          ],
+          "power_saving": [
+            "boolean"
+          ],
+          "band": [
+            "string"
+          ],
+          "proto": [
+            "string"
+          ],
+          "key_mgmt": [
+            "string"
+          ],
+          "dual_band": [
+            "boolean"
+          ],
+          "channel": [
+            "number"
+          ],
+          "vlan_id": [
+            "string"
+          ],
+          "airespace_ifname": [
+            "string"
+          ],
+          "rssi": [
+            "number"
+          ],
+          "snr": [
+            "number"
+          ],
+          "tx_rate": [
+            "number"
+          ],
+          "rx_rate": [
+            "number"
+          ],
+          "tx_bytes": [
+            "number"
+          ],
+          "tx_bps": [
+            "number"
+          ],
+          "tx_packets": [
+            "number"
+          ],
+          "tx_retries": [
+            "number"
+          ],
+          "rx_bytes": [
+            "number"
+          ],
+          "rx_bps": [
+            "number"
+          ],
+          "rx_packets": [
+            "number"
+          ],
+          "rx_retries": [
+            "number"
+          ],
+          "map_id": [
+            "string"
+          ],
+          "x": [
+            "number"
+          ],
+          "y": [
+            "number"
+          ],
+          "x_m": [
+            "number"
+          ],
+          "num_locating_aps": [
+            "number"
+          ],
+          "is_guest": [
+            "boolean"
+          ],
+          "guest": [
+            "object"
+          ],
+          "guest.authorized": [
+            "boolean"
+          ],
+          "guest.authorized_time": [
+            "number"
+          ],
+          "guest.authorized_expiring_time": [
+            "number"
+          ],
+          "guest.name": [
+            "string"
+          ],
+          "guest.email": [
+            "string"
+          ],
+          "guest.company": [
+            "string"
+          ],
+          "guest.field1": [
+            "string"
+          ],
+          "guest.cross_site": [
+            "boolean"
+          ],
+          "airwatch": [
+            "object"
+          ],
+          "airwatch.authorized": [
+            "boolean"
+          ],
+          "_ttl": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "site-device-command-output",
+    "name": "Site Device Command Output",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-device-command-output",
+    "sha256": "3ecd0ad8db3684ca3663405e14b8e9e55ce39790e9a2945ebf0807e1af094afc",
+    "channel": "/sites/{site_id}/devices/{device_id}/cmd",
+    "fields": [],
+    "variants": []
+  },
+  {
+    "id": "site-devices-stats",
+    "name": "Site Devices Stats",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-devices-stats",
+    "sha256": "a9f0a2323505cee28662d9debbafad96d45ec2929bd1adfb628a174a515d61b4",
+    "channel": "/sites/{site_id}/stats/devices",
+    "fields": [
+      "mac",
+      "version",
+      "ip",
+      "ext_ip",
+      "power_src",
+      "uptime",
+      "last_seen",
+      "num_clients",
+      "ip_stat",
+      "radio_stat",
+      "port_stat",
+      "lldp_stat",
+      "l2tp_stat",
+      "rx_bytes",
+      "rx_pkts",
+      "tx_pkts",
+      "tx_bytes",
+      "tx_bps",
+      "rx_bps",
+      "cpu_stat",
+      "memory_stat"
+    ],
+    "detailFields": [],
+    "variants": [
+      {
+        "shape": {
+          "mac": [
+            "string"
+          ],
+          "version": [
+            "string"
+          ],
+          "ip": [
+            "string"
+          ],
+          "ext_ip": [
+            "string"
+          ],
+          "power_src": [
+            "string"
+          ],
+          "uptime": [
+            "number"
+          ],
+          "last_seen": [
+            "number"
+          ],
+          "num_clients": [
+            "number"
+          ],
+          "ip_stat": [
+            "object"
+          ],
+          "ip_stat.ip": [
+            "string"
+          ],
+          "ip_stat.netmask": [
+            "string"
+          ],
+          "ip_stat.gateway": [
+            "string"
+          ],
+          "ip_stat.ip6": [
+            "string"
+          ],
+          "ip_stat.netmask6": [
+            "string"
+          ],
+          "ip_stat.gateway6": [
+            "string"
+          ],
+          "ip_stat.dns": [
+            "array"
+          ],
+          "ip_stat.dns[]": [
+            "string"
+          ],
+          "ip_stat.ips": [
+            "object"
+          ],
+          "ip_stat.ips.vlan1": [
+            "string"
+          ],
+          "radio_stat": [
+            "object"
+          ],
+          "radio_stat.band_5": [
+            "object"
+          ],
+          "radio_stat.band_5.mac": [
+            "string"
+          ],
+          "radio_stat.band_5.tx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_5.bandwidth": [
+            "number"
+          ],
+          "radio_stat.band_5.channel": [
+            "number"
+          ],
+          "radio_stat.band_5.power": [
+            "number"
+          ],
+          "radio_stat.band_5.tx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_5.rx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_5.rx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_5.num_clients": [
+            "number"
+          ],
+          "radio_stat.band_24": [
+            "object"
+          ],
+          "radio_stat.band_24.mac": [
+            "string"
+          ],
+          "radio_stat.band_24.tx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_24.bandwidth": [
+            "number"
+          ],
+          "radio_stat.band_24.channel": [
+            "number"
+          ],
+          "radio_stat.band_24.power": [
+            "number"
+          ],
+          "radio_stat.band_24.tx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_24.rx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_24.rx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_24.num_clients": [
+            "number"
+          ],
+          "radio_stat.band_6": [
+            "object"
+          ],
+          "radio_stat.band_6.mac": [
+            "string"
+          ],
+          "radio_stat.band_6.tx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_6.bandwidth": [
+            "number"
+          ],
+          "radio_stat.band_6.channel": [
+            "number"
+          ],
+          "radio_stat.band_6.power": [
+            "number"
+          ],
+          "radio_stat.band_6.tx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_6.rx_pkts": [
+            "number"
+          ],
+          "radio_stat.band_6.rx_bytes": [
+            "number"
+          ],
+          "radio_stat.band_6.num_clients": [
+            "number"
+          ],
+          "port_stat": [
+            "object"
+          ],
+          "port_stat.module": [
+            "object"
+          ],
+          "port_stat.module.tx_pkts": [
+            "number"
+          ],
+          "port_stat.module.rx_pkts": [
+            "number"
+          ],
+          "port_stat.module.rx_bytes": [
+            "number"
+          ],
+          "port_stat.module.tx_bytes": [
+            "number"
+          ],
+          "port_stat.module.rx_peak_bps": [
+            "number"
+          ],
+          "port_stat.module.tx_peak_bps": [
+            "number"
+          ],
+          "port_stat.module.full_duplex": [
+            "boolean"
+          ],
+          "port_stat.module.speed": [
+            "number"
+          ],
+          "port_stat.module.up": [
+            "boolean"
+          ],
+          "port_stat.module.rx_errors": [
+            "number"
+          ],
+          "port_stat.eth3": [
+            "object"
+          ],
+          "port_stat.eth3.tx_pkts": [
+            "number"
+          ],
+          "port_stat.eth3.rx_pkts": [
+            "number"
+          ],
+          "port_stat.eth3.rx_bytes": [
+            "number"
+          ],
+          "port_stat.eth3.tx_bytes": [
+            "number"
+          ],
+          "port_stat.eth3.rx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth3.tx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth3.full_duplex": [
+            "boolean"
+          ],
+          "port_stat.eth3.speed": [
+            "number"
+          ],
+          "port_stat.eth3.up": [
+            "boolean"
+          ],
+          "port_stat.eth3.rx_errors": [
+            "number"
+          ],
+          "port_stat.eth2": [
+            "object"
+          ],
+          "port_stat.eth2.tx_pkts": [
+            "number"
+          ],
+          "port_stat.eth2.rx_pkts": [
+            "number"
+          ],
+          "port_stat.eth2.rx_bytes": [
+            "number"
+          ],
+          "port_stat.eth2.tx_bytes": [
+            "number"
+          ],
+          "port_stat.eth2.rx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth2.tx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth2.full_duplex": [
+            "boolean"
+          ],
+          "port_stat.eth2.speed": [
+            "number"
+          ],
+          "port_stat.eth2.up": [
+            "boolean"
+          ],
+          "port_stat.eth2.rx_errors": [
+            "number"
+          ],
+          "port_stat.eth1": [
+            "object"
+          ],
+          "port_stat.eth1.tx_pkts": [
+            "number"
+          ],
+          "port_stat.eth1.rx_pkts": [
+            "number"
+          ],
+          "port_stat.eth1.rx_bytes": [
+            "number"
+          ],
+          "port_stat.eth1.tx_bytes": [
+            "number"
+          ],
+          "port_stat.eth1.rx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth1.tx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth1.full_duplex": [
+            "boolean"
+          ],
+          "port_stat.eth1.speed": [
+            "number"
+          ],
+          "port_stat.eth1.up": [
+            "boolean"
+          ],
+          "port_stat.eth1.rx_errors": [
+            "number"
+          ],
+          "port_stat.eth0": [
+            "object"
+          ],
+          "port_stat.eth0.tx_pkts": [
+            "number"
+          ],
+          "port_stat.eth0.rx_pkts": [
+            "number"
+          ],
+          "port_stat.eth0.rx_bytes": [
+            "number"
+          ],
+          "port_stat.eth0.tx_bytes": [
+            "number"
+          ],
+          "port_stat.eth0.rx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth0.tx_peak_bps": [
+            "number"
+          ],
+          "port_stat.eth0.full_duplex": [
+            "boolean"
+          ],
+          "port_stat.eth0.speed": [
+            "number"
+          ],
+          "port_stat.eth0.up": [
+            "boolean"
+          ],
+          "port_stat.eth0.rx_errors": [
+            "number"
+          ],
+          "lldp_stat": [
+            "object"
+          ],
+          "lldp_stat.system_name": [
+            "string"
+          ],
+          "lldp_stat.system_desc": [
+            "string"
+          ],
+          "lldp_stat.mgmt_addr": [
+            "string"
+          ],
+          "lldp_stat.lldp_med_supported": [
+            "boolean"
+          ],
+          "lldp_stat.port_desc": [
+            "string"
+          ],
+          "lldp_stat.port_id": [
+            "string"
+          ],
+          "lldp_stat.power_request_count": [
+            "number"
+          ],
+          "lldp_stat.power_allocated": [
+            "number"
+          ],
+          "lldp_stat.power_draw": [
+            "number"
+          ],
+          "lldp_stat.power_requested": [
+            "number"
+          ],
+          "l2tp_stat": [
+            "object"
+          ],
+          "rx_bytes": [
+            "number"
+          ],
+          "rx_pkts": [
+            "number"
+          ],
+          "tx_pkts": [
+            "number"
+          ],
+          "tx_bytes": [
+            "number"
+          ],
+          "tx_bps": [
+            "number"
+          ],
+          "rx_bps": [
+            "number"
+          ],
+          "cpu_stat": [
+            "object"
+          ],
+          "cpu_stat.system": [
+            "number"
+          ],
+          "cpu_stat.idle": [
+            "number"
+          ],
+          "cpu_stat.interrupt": [
+            "number"
+          ],
+          "cpu_stat.user": [
+            "number"
+          ],
+          "cpu_stat.load_avg": [
+            "array"
+          ],
+          "cpu_stat.load_avg[]": [
+            "number"
+          ],
+          "memory_stat": [
+            "object"
+          ],
+          "memory_stat.usage": [
+            "number"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "site-devices-upgrades",
+    "name": "Site Devices Upgrades",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-devices-upgrades",
+    "sha256": "6cadb00fbe67940ff8d2137834238a5ecc511d77ceda217b1f3ac76096177d6b",
+    "channel": "/sites/{site_id}/devices",
+    "fields": [
+      "site_id",
+      "device_id",
+      "event_type",
+      "detail"
+    ],
+    "detailFields": [
+      "timestamp",
+      "status",
+      "status_id",
+      "progress"
+    ],
+    "sampleEvent": "fwupdate",
+    "variants": [
+      {
+        "shape": {
+          "site_id": [
+            "string"
+          ],
+          "device_id": [
+            "string"
+          ],
+          "event_type": [
+            "string"
+          ],
+          "detail": [
+            "object"
+          ],
+          "detail.timestamp": [
+            "number"
+          ],
+          "detail.status": [
+            "string"
+          ],
+          "detail.status_id": [
+            "number"
+          ],
+          "detail.progress": [
+            "number"
+          ]
+        },
+        "event": "fwupdate"
+      }
+    ]
+  },
+  {
+    "id": "site-mist-edges-stats",
+    "name": "Site Mist Edges Stats",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-mist-edges-stats",
+    "sha256": "aabb3b0553811797573c502b04adf3241c35be57fc91e7773cc25ea731d9390b",
+    "channel": "/sites/{site_id}/stats/mxedges",
+    "fields": [
+      "device_id",
+      "event_type",
+      "detail"
+    ],
+    "detailFields": [
+      "cpu_stat",
+      "oob_ip_stat",
+      "ip_stat",
+      "last_seen",
+      "memory_stat",
+      "mxcluster_id",
+      "sensor_stat",
+      "service_stat",
+      "system_uptime",
+      "uptime",
+      "version",
+      "virtualization_type",
+      "hardware_revision",
+      "mx_oc_proxy_stat",
+      "serial_no",
+      "distro",
+      "fips_enabled",
+      "config_reverted",
+      "config_timestamp",
+      "ext_ip",
+      "_time"
+    ],
+    "sampleEvent": "mxagent-stats",
+    "variants": [
+      {
+        "shape": {
+          "device_id": [
+            "string"
+          ],
+          "event_type": [
+            "string"
+          ],
+          "detail": [
+            "object"
+          ],
+          "detail.cpu_stat": [
+            "object"
+          ],
+          "detail.cpu_stat.cpus": [
+            "object"
+          ],
+          "detail.cpu_stat.cpus.cpu0": [
+            "object"
+          ],
+          "detail.cpu_stat.cpus.cpu0.usage": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu0.interrupt": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu0.idle": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu0.user": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu0.system": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu1": [
+            "object"
+          ],
+          "detail.cpu_stat.cpus.cpu1.usage": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu1.interrupt": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu1.idle": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu1.user": [
+            "number"
+          ],
+          "detail.cpu_stat.cpus.cpu1.system": [
+            "number"
+          ],
+          "detail.cpu_stat.usage": [
+            "number"
+          ],
+          "detail.cpu_stat.interrupt": [
+            "number"
+          ],
+          "detail.cpu_stat.idle": [
+            "number"
+          ],
+          "detail.cpu_stat.user": [
+            "number"
+          ],
+          "detail.cpu_stat.system": [
+            "number"
+          ],
+          "detail.oob_ip_stat": [
+            "object"
+          ],
+          "detail.oob_ip_stat.raw": [
+            "object"
+          ],
+          "detail.oob_ip_stat.raw.Status": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.IP": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.Gw6": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.DNS": [
+            "array"
+          ],
+          "detail.oob_ip_stat.raw.DNS[]": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.IfNameErr": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.IP6": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.Autoconf6": [
+            "boolean"
+          ],
+          "detail.oob_ip_stat.raw.Gw": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.SearchList": [
+            "array"
+          ],
+          "detail.oob_ip_stat.raw.SearchList[]": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.LL4": [
+            "boolean"
+          ],
+          "detail.oob_ip_stat.raw.LL6": [
+            "boolean"
+          ],
+          "detail.oob_ip_stat.raw.DHCP6": [
+            "boolean"
+          ],
+          "detail.oob_ip_stat.raw.IfName": [
+            "string"
+          ],
+          "detail.oob_ip_stat.raw.DHCP4": [
+            "boolean"
+          ],
+          "detail.oob_ip_stat.raw.ResolverOptions": [
+            "array"
+          ],
+          "detail.oob_ip_stat.raw.Nm": [
+            "string"
+          ],
+          "detail.oob_ip_stat.type": [
+            "string"
+          ],
+          "detail.oob_ip_stat.type6": [
+            "string"
+          ],
+          "detail.oob_ip_stat.dns": [
+            "array"
+          ],
+          "detail.oob_ip_stat.dns[]": [
+            "string"
+          ],
+          "detail.ip_stat": [
+            "object"
+          ],
+          "detail.ip_stat.ips": [
+            "object"
+          ],
+          "detail.ip_stat.ips.ens192": [
+            "string"
+          ],
+          "detail.ip_stat.macs": [
+            "object"
+          ],
+          "detail.ip_stat.macs.ens192": [
+            "string"
+          ],
+          "detail.ip_stat.ip": [
+            "string"
+          ],
+          "detail.ip_stat.gateway": [
+            "string"
+          ],
+          "detail.last_seen": [
+            "number"
+          ],
+          "detail.memory_stat": [
+            "object"
+          ],
+          "detail.memory_stat.usage": [
+            "number"
+          ],
+          "detail.memory_stat.total": [
+            "number"
+          ],
+          "detail.memory_stat.free": [
+            "number"
+          ],
+          "detail.memory_stat.buffers": [
+            "number"
+          ],
+          "detail.memory_stat.cached": [
+            "number"
+          ],
+          "detail.memory_stat.available": [
+            "number"
+          ],
+          "detail.memory_stat.swap_cached": [
+            "number"
+          ],
+          "detail.memory_stat.active": [
+            "number"
+          ],
+          "detail.memory_stat.inactive": [
+            "number"
+          ],
+          "detail.memory_stat.swap_total": [
+            "number"
+          ],
+          "detail.memory_stat.swap_free": [
+            "number"
+          ],
+          "detail.mxcluster_id": [
+            "array"
+          ],
+          "detail.mxcluster_id[]": [
+            "string"
+          ],
+          "detail.sensor_stat": [
+            "object"
+          ],
+          "detail.service_stat": [
+            "object"
+          ],
+          "detail.service_stat.mxagent": [
+            "object"
+          ],
+          "detail.service_stat.mxagent.running_state": [
+            "string"
+          ],
+          "detail.service_stat.mxagent.package_state": [
+            "string"
+          ],
+          "detail.service_stat.mxagent.package_name": [
+            "string"
+          ],
+          "detail.service_stat.mxagent.package_version": [
+            "string"
+          ],
+          "detail.service_stat.mxagent.uptime": [
+            "number"
+          ],
+          "detail.service_stat.tunterm": [
+            "object"
+          ],
+          "detail.service_stat.tunterm.running_state": [
+            "string"
+          ],
+          "detail.service_stat.tunterm.package_state": [
+            "string"
+          ],
+          "detail.service_stat.tunterm.package_name": [
+            "string"
+          ],
+          "detail.service_stat.tunterm.package_version": [
+            "string"
+          ],
+          "detail.service_stat.tunterm.uptime": [
+            "number"
+          ],
+          "detail.system_uptime": [
+            "number"
+          ],
+          "detail.uptime": [
+            "number"
+          ],
+          "detail.version": [
+            "string"
+          ],
+          "detail.virtualization_type": [
+            "string"
+          ],
+          "detail.hardware_revision": [
+            "string"
+          ],
+          "detail.mx_oc_proxy_stat": [
+            "object"
+          ],
+          "detail.serial_no": [
+            "string"
+          ],
+          "detail.distro": [
+            "string"
+          ],
+          "detail.fips_enabled": [
+            "boolean"
+          ],
+          "detail.config_reverted": [
+            "boolean"
+          ],
+          "detail.config_timestamp": [
+            "null"
+          ],
+          "detail.ext_ip": [
+            "string"
+          ],
+          "detail._time": [
+            "number"
+          ]
+        },
+        "event": "mxagent-stats"
+      }
+    ]
+  },
+  {
+    "id": "site-mist-edges-upgrades",
+    "name": "Site Mist Edges Upgrades",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-mist-edges-upgrades",
+    "sha256": "f7b42bac54751c96f1ebd18af2517eaee97eb2625fcdaf5102d97acfb7cdc3d3",
+    "channel": "/sites/{site_id}/mxedges",
+    "fields": [
+      "device_id",
+      "event_type",
+      "detail"
+    ],
+    "detailFields": [
+      "timestamp",
+      "status",
+      "progress"
+    ],
+    "sampleEvent": "fwupdate",
+    "variants": [
+      {
+        "shape": {
+          "device_id": [
+            "string"
+          ],
+          "event_type": [
+            "string"
+          ],
+          "detail": [
+            "object"
+          ],
+          "detail.timestamp": [
+            "number"
+          ],
+          "detail.status": [
+            "string"
+          ],
+          "detail.progress": [
+            "number"
+          ]
+        },
+        "event": "fwupdate"
+      }
+    ]
+  },
+  {
+    "id": "site-pcap",
+    "name": "Site PCAP",
+    "source": "https://networkingdocs.hpe.com/documentation/us/en/software/mist/api/http/samples/websocket-samples/site-pcap",
+    "sha256": "2f84dc0268a7ee073964f87a12ce4796cbc520d8845f4bb6bc42e2320aba9124",
+    "channel": "/sites/{site_id}/pcaps",
+    "fields": [],
+    "variants": []
+  }
+]

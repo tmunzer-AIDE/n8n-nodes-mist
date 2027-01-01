@@ -1,0 +1,126 @@
+{
+  "name": "Mist — License destination selectors (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "msps",
+        "resource": "msps:licenses",
+        "operation": "moveOrDeleteMspLicenseToAnotherOrg",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "bodyMode": "fields",
+        "path_msp_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000010",
+          "cachedResultName": "Example MSP"
+        },
+        "bodyField_moveOrDeleteMspLicenseToAnotherOrg_op": "amend",
+        "bodyFields_moveOrDeleteMspLicenseToAnotherOrg": {
+          "dst_org_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000110",
+            "cachedResultName": "One"
+          },
+          "quantity": 1,
+          "subscription_id": "SUB-SYNTHETIC"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-license-msps",
+      "name": "Preview MSP Amendment"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:licenses",
+        "operation": "moveOrDeleteOrgLicenseToAnotherOrg",
+        "executionMode": "preview",
+        "allowLiveLookups": true,
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyField_moveOrDeleteOrgLicenseToAnotherOrg_op": "amend",
+        "bodyFields_moveOrDeleteOrgLicenseToAnotherOrg": {
+          "dst_org_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "00000000-0000-4000-8000-000000000111",
+            "cachedResultName": "East Office"
+          },
+          "quantity": 1,
+          "subscription_id": "SUB-SYNTHETIC"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        540,
+        0
+      ],
+      "id": "preview-license-orgs",
+      "name": "Preview Organization Amendment"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview MSP Amendment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preview MSP Amendment": {
+      "main": [
+        [
+          {
+            "node": "Preview Organization Amendment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

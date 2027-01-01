@@ -1,0 +1,3385 @@
+{
+  "version": "2611.1.5",
+  "requests": 238,
+  "counts": {
+    "Other read-only": 293,
+    "Path owner": 62,
+    "Named path scope": 1,
+    "Invitation identity": 2,
+    "Nested scope selection": 1,
+    "Shared schema across scopes": 20,
+    "Ownership metadata": 8,
+    "Scope flag metadata": 7,
+    "Parent scope metadata": 9,
+    "Reviewed POST exception": 1
+  },
+  "review": {
+    "scopedMatches": 3,
+    "otherIds": 45,
+    "operations": 44,
+    "needsReview": 0
+  },
+  "rows": [
+    {
+      "operation": "createInstallerVirtualChassis",
+      "path": "/api/v1/installer/orgs/{org_id}/devices/{fpc0_mac}/vc",
+      "schema": "virtual_chassis_config",
+      "field": "locating",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "flags",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Named path scope",
+      "discovery": "Unresolved UUID",
+      "reason": "The path supplies site_name for this resource."
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "thumbnail_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createInstallerMap",
+      "path": "/api/v1/installer/orgs/{org_id}/sites/{site_name}/maps/{map_id}",
+      "schema": "map",
+      "field": "url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMsp",
+      "path": "/api/v1/msps",
+      "schema": "msp",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMsp",
+      "path": "/api/v1/msps",
+      "schema": "msp",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMsp",
+      "path": "/api/v1/msps",
+      "schema": "msp",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "admin_id",
+      "candidates": [
+        "/api/v1/msps/{msp_id}/admins/{admin_id}"
+      ],
+      "status": "Invitation identity",
+      "discovery": "Review scoped reference",
+      "reason": "The invitation uses email. The existing identity is addressed by PUT /api/v1/msps/{msp_id}/admins/{admin_id}."
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "enable_two_factor",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "oauth_google",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "session_expiry",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "tags",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "two_factor_verified",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteMspAdmin",
+      "path": "/api/v1/msps/{msp_id}/invites",
+      "schema": "admin",
+      "field": "via_sso",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrgGroup",
+      "path": "/api/v1/msps/{msp_id}/orggroups",
+      "schema": "orggroup",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrgGroup",
+      "path": "/api/v1/msps/{msp_id}/orggroups",
+      "schema": "orggroup",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrgGroup",
+      "path": "/api/v1/msps/{msp_id}/orggroups",
+      "schema": "orggroup",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrgGroup",
+      "path": "/api/v1/msps/{msp_id}/orggroups",
+      "schema": "orggroup",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "msp_logo_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspOrg",
+      "path": "/api/v1/msps/{msp_id}/orgs",
+      "schema": "org",
+      "field": "msp_name",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createMspSsoRole",
+      "path": "/api/v1/msps/{msp_id}/ssoroles",
+      "schema": "sso_role_msp",
+      "field": "org_id",
+      "candidates": [
+        "/api/v1/msps/{msp_id}/orgs/{org_id}"
+      ],
+      "status": "Nested scope selection",
+      "discovery": "Review scoped reference",
+      "reason": "Use privileges[].org_id when scope=org.",
+      "nested": {
+        "field": "privileges[].org_id",
+        "driver": "scope",
+        "choice": "org"
+      }
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "domain",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "org_id",
+      "candidates": [
+        "/api/v1/msps/{msp_id}/orgs/{org_id}"
+      ],
+      "status": "Shared schema across scopes",
+      "discovery": "Review scoped reference",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/ssos.",
+      "peer": "/api/v1/orgs/{org_id}/ssos"
+    },
+    {
+      "operation": "createMspSso",
+      "path": "/api/v1/msps/{msp_id}/ssos",
+      "schema": "sso",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Associated site identifier for this SSO configuration, when site-scoped"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Managed service provider account that owns this organization, when applicable"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "msp_logo_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrg",
+      "path": "/api/v1/orgs",
+      "schema": "org",
+      "field": "msp_name",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAAMWProfile",
+      "path": "/api/v1/orgs/{org_id}/aamwprofiles",
+      "schema": "aamw_profile",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAAMWProfile",
+      "path": "/api/v1/orgs/{org_id}/aamwprofiles",
+      "schema": "aamw_profile",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAAMWProfile",
+      "path": "/api/v1/orgs/{org_id}/aamwprofiles",
+      "schema": "aamw_profile",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAAMWProfile",
+      "path": "/api/v1/orgs/{org_id}/aamwprofiles",
+      "schema": "aamw_profile",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAAMWProfile",
+      "path": "/api/v1/orgs/{org_id}/aamwprofiles",
+      "schema": "aamw_profile",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Site associated with this derived Advanced Anti Malware profile"
+    },
+    {
+      "operation": "createOrgAlarmTemplate",
+      "path": "/api/v1/orgs/{org_id}/alarmtemplates",
+      "schema": "alarm_template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAlarmTemplate",
+      "path": "/api/v1/orgs/{org_id}/alarmtemplates",
+      "schema": "alarm_template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAlarmTemplate",
+      "path": "/api/v1/orgs/{org_id}/alarmtemplates",
+      "schema": "alarm_template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAlarmTemplate",
+      "path": "/api/v1/orgs/{org_id}/alarmtemplates",
+      "schema": "alarm_template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "created_by",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "key",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "last_used",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "oauth_client_id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgApiToken",
+      "path": "/api/v1/orgs/{org_id}/apitokens",
+      "schema": "org_apitoken",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAptemplate",
+      "path": "/api/v1/orgs/{org_id}/aptemplates",
+      "schema": "ap_template",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAssetFilter",
+      "path": "/api/v1/orgs/{org_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/assetfilters.",
+      "peer": "/api/v1/sites/{site_id}/assetfilters"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAsset",
+      "path": "/api/v1/orgs/{org_id}/assets",
+      "schema": "asset",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/assets.",
+      "peer": "/api/v1/sites/{site_id}/assets"
+    },
+    {
+      "operation": "createOrgAntivirusProfile",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "schema": "avprofile",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAntivirusProfile",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "schema": "avprofile",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAntivirusProfile",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "schema": "avprofile",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgAntivirusProfile",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "schema": "avprofile",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgAntivirusProfile",
+      "path": "/api/v1/orgs/{org_id}/avprofiles",
+      "schema": "avprofile",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Associated site identifier for this antivirus profile, when site-scoped"
+    },
+    {
+      "operation": "createOrgEvpnTopology",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgEvpnTopology",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgEvpnTopology",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgEvpnTopology",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgEvpnTopology",
+      "path": "/api/v1/orgs/{org_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/evpn_topologies.",
+      "peer": "/api/v1/sites/{site_id}/evpn_topologies"
+    },
+    {
+      "operation": "createOrgGatewayTemplate",
+      "path": "/api/v1/orgs/{org_id}/gatewaytemplates",
+      "schema": "gateway_template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgGatewayTemplate",
+      "path": "/api/v1/orgs/{org_id}/gatewaytemplates",
+      "schema": "gateway_template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgGatewayTemplate",
+      "path": "/api/v1/orgs/{org_id}/gatewaytemplates",
+      "schema": "gateway_template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgGatewayTemplate",
+      "path": "/api/v1/orgs/{org_id}/gatewaytemplates",
+      "schema": "gateway_template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgIdpProfile",
+      "path": "/api/v1/orgs/{org_id}/idpprofiles",
+      "schema": "idp_profile",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgIdpProfile",
+      "path": "/api/v1/orgs/{org_id}/idpprofiles",
+      "schema": "idp_profile",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgIdpProfile",
+      "path": "/api/v1/orgs/{org_id}/idpprofiles",
+      "schema": "idp_profile",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgIdpProfile",
+      "path": "/api/v1/orgs/{org_id}/idpprofiles",
+      "schema": "idp_profile",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "admin_id",
+      "candidates": [],
+      "status": "Invitation identity",
+      "discovery": "Unresolved UUID",
+      "reason": "The invitation uses email. The existing identity is addressed by PUT /api/v1/orgs/{org_id}/admins/{admin_id}."
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "enable_two_factor",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "oauth_google",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "session_expiry",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "tags",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "two_factor_verified",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "inviteOrgAdmin",
+      "path": "/api/v1/orgs/{org_id}/invites",
+      "schema": "admin",
+      "field": "via_sso",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMarvisClientInvite",
+      "path": "/api/v1/orgs/{org_id}/marvisinvites",
+      "schema": "marvis_client",
+      "field": "enrollment_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMarvisClientInvite",
+      "path": "/api/v1/orgs/{org_id}/marvisinvites",
+      "schema": "marvis_client",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgMxEdgeCluster",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "schema": "mxcluster",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "mac",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "magic",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "mxagent_registered",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "tunterm_registered",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxEdge",
+      "path": "/api/v1/orgs/{org_id}/mxedges",
+      "schema": "mxedge",
+      "field": "versions",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgMxTunnel",
+      "path": "/api/v1/orgs/{org_id}/mxtunnels",
+      "schema": "mxtunnel",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "portal_authorize_jwt_secret",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "portal_authorize_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "portal_sso_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "thumbnail_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacPortal",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "schema": "nac_portal",
+      "field": "ui_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacRule",
+      "path": "/api/v1/orgs/{org_id}/nacrules",
+      "schema": "nac_rule",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacRule",
+      "path": "/api/v1/orgs/{org_id}/nacrules",
+      "schema": "nac_rule",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacRule",
+      "path": "/api/v1/orgs/{org_id}/nacrules",
+      "schema": "nac_rule",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacRule",
+      "path": "/api/v1/orgs/{org_id}/nacrules",
+      "schema": "nac_rule",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgNacTag",
+      "path": "/api/v1/orgs/{org_id}/nactags",
+      "schema": "nac_tag",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacTag",
+      "path": "/api/v1/orgs/{org_id}/nactags",
+      "schema": "nac_tag",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacTag",
+      "path": "/api/v1/orgs/{org_id}/nactags",
+      "schema": "nac_tag",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNacTag",
+      "path": "/api/v1/orgs/{org_id}/nactags",
+      "schema": "nac_tag",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgNetwork",
+      "path": "/api/v1/orgs/{org_id}/networks",
+      "schema": "network",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetwork",
+      "path": "/api/v1/orgs/{org_id}/networks",
+      "schema": "network",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetwork",
+      "path": "/api/v1/orgs/{org_id}/networks",
+      "schema": "network",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetwork",
+      "path": "/api/v1/orgs/{org_id}/networks",
+      "schema": "network",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgNetworkTemplate",
+      "path": "/api/v1/orgs/{org_id}/networktemplates",
+      "schema": "network_template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetworkTemplate",
+      "path": "/api/v1/orgs/{org_id}/networktemplates",
+      "schema": "network_template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetworkTemplate",
+      "path": "/api/v1/orgs/{org_id}/networktemplates",
+      "schema": "network_template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgNetworkTemplate",
+      "path": "/api/v1/orgs/{org_id}/networktemplates",
+      "schema": "network_template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgPskPortal",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "schema": "psk_portal",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPskPortal",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "schema": "psk_portal",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPskPortal",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "schema": "psk_portal",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPskPortal",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "schema": "psk_portal",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "admin_sso_id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgPsk",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "schema": "psk",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/psks.",
+      "peer": "/api/v1/sites/{site_id}/psks"
+    },
+    {
+      "operation": "createOrgRfTemplate",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "schema": "rf_template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgRfTemplate",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "schema": "rf_template",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgRfTemplate",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "schema": "rf_template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgRfTemplate",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "schema": "rf_template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgRfTemplate",
+      "path": "/api/v1/orgs/{org_id}/rftemplates",
+      "schema": "rf_template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSdkInvite",
+      "path": "/api/v1/orgs/{org_id}/sdkinvites",
+      "schema": "sdkinvite",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkInvite",
+      "path": "/api/v1/orgs/{org_id}/sdkinvites",
+      "schema": "sdkinvite",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkInvite",
+      "path": "/api/v1/orgs/{org_id}/sdkinvites",
+      "schema": "sdkinvite",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkInvite",
+      "path": "/api/v1/orgs/{org_id}/sdkinvites",
+      "schema": "sdkinvite",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSdkInvite",
+      "path": "/api/v1/orgs/{org_id}/sdkinvites",
+      "schema": "sdkinvite",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Site identifier associated with the SDK invite, when scoped to a site"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSdkTemplate",
+      "path": "/api/v1/orgs/{org_id}/sdktemplates",
+      "schema": "sdktemplate",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgSecPolicy",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "schema": "secpolicy",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecPolicy",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "schema": "secpolicy",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecPolicy",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "schema": "secpolicy",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecPolicy",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "schema": "secpolicy",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgSecPolicy",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "schema": "secpolicy",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Site identifier associated with the security policy, when scoped to a site"
+    },
+    {
+      "operation": "createOrgSecurityZone",
+      "path": "/api/v1/orgs/{org_id}/securityzones",
+      "schema": "securityzone",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecurityZone",
+      "path": "/api/v1/orgs/{org_id}/securityzones",
+      "schema": "securityzone",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecurityZone",
+      "path": "/api/v1/orgs/{org_id}/securityzones",
+      "schema": "securityzone",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSecurityZone",
+      "path": "/api/v1/orgs/{org_id}/securityzones",
+      "schema": "securityzone",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgServicePolicy",
+      "path": "/api/v1/orgs/{org_id}/servicepolicies",
+      "schema": "org_service_policy",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgServicePolicy",
+      "path": "/api/v1/orgs/{org_id}/servicepolicies",
+      "schema": "org_service_policy",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgServicePolicy",
+      "path": "/api/v1/orgs/{org_id}/servicepolicies",
+      "schema": "org_service_policy",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgServicePolicy",
+      "path": "/api/v1/orgs/{org_id}/servicepolicies",
+      "schema": "org_service_policy",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgService",
+      "path": "/api/v1/orgs/{org_id}/services",
+      "schema": "service",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgService",
+      "path": "/api/v1/orgs/{org_id}/services",
+      "schema": "service",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgService",
+      "path": "/api/v1/orgs/{org_id}/services",
+      "schema": "service",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgService",
+      "path": "/api/v1/orgs/{org_id}/services",
+      "schema": "service",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgSiteGroup",
+      "path": "/api/v1/orgs/{org_id}/sitegroups",
+      "schema": "sitegroup",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSiteGroup",
+      "path": "/api/v1/orgs/{org_id}/sitegroups",
+      "schema": "sitegroup",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSiteGroup",
+      "path": "/api/v1/orgs/{org_id}/sitegroups",
+      "schema": "sitegroup",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSiteGroup",
+      "path": "/api/v1/orgs/{org_id}/sitegroups",
+      "schema": "sitegroup",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgSite",
+      "path": "/api/v1/orgs/{org_id}/sites",
+      "schema": "site",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSite",
+      "path": "/api/v1/orgs/{org_id}/sites",
+      "schema": "site",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSite",
+      "path": "/api/v1/orgs/{org_id}/sites",
+      "schema": "site",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSite",
+      "path": "/api/v1/orgs/{org_id}/sites",
+      "schema": "site",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgSsoRole",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "schema": "sso_role_org",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSsoRole",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "schema": "sso_role_org",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSsoRole",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "schema": "sso_role_org",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSsoRole",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "schema": "sso_role_org",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSsoRole",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "schema": "sso_role_org",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/orgs/{org_id} identifies its parent via msp_id."
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "domain",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/msps/{msp_id}/ssos.",
+      "peer": "/api/v1/msps/{msp_id}/ssos"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgSso",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "schema": "sso",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Associated site identifier for this SSO configuration, when site-scoped"
+    },
+    {
+      "operation": "createOrgTemplate",
+      "path": "/api/v1/orgs/{org_id}/templates",
+      "schema": "template",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTemplate",
+      "path": "/api/v1/orgs/{org_id}/templates",
+      "schema": "template",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTemplate",
+      "path": "/api/v1/orgs/{org_id}/templates",
+      "schema": "template",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTemplate",
+      "path": "/api/v1/orgs/{org_id}/templates",
+      "schema": "template",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgTicket",
+      "path": "/api/v1/orgs/{org_id}/tickets",
+      "schema": "ticket",
+      "field": "case_number",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTicket",
+      "path": "/api/v1/orgs/{org_id}/tickets",
+      "schema": "ticket",
+      "field": "created_at",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTicket",
+      "path": "/api/v1/orgs/{org_id}/tickets",
+      "schema": "ticket",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTicket",
+      "path": "/api/v1/orgs/{org_id}/tickets",
+      "schema": "ticket",
+      "field": "requester",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgTicket",
+      "path": "/api/v1/orgs/{org_id}/tickets",
+      "schema": "ticket",
+      "field": "updated_at",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "addOrgTicketComment",
+      "path": "/api/v1/orgs/{org_id}/tickets/{ticket_id}/comments",
+      "schema": "ticket_comment",
+      "field": "attachment_ids",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "addOrgTicketComment",
+      "path": "/api/v1/orgs/{org_id}/tickets/{ticket_id}/comments",
+      "schema": "ticket_comment",
+      "field": "attachments",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "addOrgTicketComment",
+      "path": "/api/v1/orgs/{org_id}/tickets/{ticket_id}/comments",
+      "schema": "ticket_comment",
+      "field": "author",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "addOrgTicketComment",
+      "path": "/api/v1/orgs/{org_id}/tickets/{ticket_id}/comments",
+      "schema": "ticket_comment",
+      "field": "created_at",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgUiSettings",
+      "path": "/api/v1/orgs/{org_id}/uisettings",
+      "schema": "org_ui_settings",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "updateOrgUiSetting",
+      "path": "/api/v1/orgs/{org_id}/uisettings/{uisetting_id}",
+      "schema": "org_ui_settings",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Scope flag metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "The shared response includes a read-only for_site flag and site_id."
+    },
+    {
+      "operation": "createOrgUserMac",
+      "path": "/api/v1/orgs/{org_id}/usermacs",
+      "schema": "user_mac",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgVpn",
+      "path": "/api/v1/orgs/{org_id}/vpns",
+      "schema": "vpn",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgVpn",
+      "path": "/api/v1/orgs/{org_id}/vpns",
+      "schema": "vpn",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgVpn",
+      "path": "/api/v1/orgs/{org_id}/vpns",
+      "schema": "vpn",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgVpn",
+      "path": "/api/v1/orgs/{org_id}/vpns",
+      "schema": "vpn",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWebhook",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "schema": "webhook",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/webhooks.",
+      "peer": "/api/v1/sites/{site_id}/webhooks"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/orgs/{org_id} identifies its parent via msp_id."
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_image",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_sso_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_template_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/wlans.",
+      "peer": "/api/v1/sites/{site_id}/wlans"
+    },
+    {
+      "operation": "createOrgWlan",
+      "path": "/api/v1/orgs/{org_id}/wlans",
+      "schema": "wlan",
+      "field": "thumbnail",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWxRule",
+      "path": "/api/v1/orgs/{org_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/wxrules.",
+      "peer": "/api/v1/sites/{site_id}/wxrules"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "last_ips",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWxTag",
+      "path": "/api/v1/orgs/{org_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/wxtags.",
+      "peer": "/api/v1/sites/{site_id}/wxtags"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createOrgWxTunnel",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/sites/{site_id}/wxtunnels.",
+      "peer": "/api/v1/sites/{site_id}/wxtunnels"
+    },
+    {
+      "operation": "createOrgZonePolicy",
+      "path": "/api/v1/orgs/{org_id}/zonepolicies",
+      "schema": "zonepolicy",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgZonePolicy",
+      "path": "/api/v1/orgs/{org_id}/zonepolicies",
+      "schema": "zonepolicy",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgZonePolicy",
+      "path": "/api/v1/orgs/{org_id}/zonepolicies",
+      "schema": "zonepolicy",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createOrgZonePolicy",
+      "path": "/api/v1/orgs/{org_id}/zonepolicies",
+      "schema": "zonepolicy",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createApiToken",
+      "path": "/api/v1/self/apitokens",
+      "schema": "user_apitoken",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createApiToken",
+      "path": "/api/v1/self/apitokens",
+      "schema": "user_apitoken",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createApiToken",
+      "path": "/api/v1/self/apitokens",
+      "schema": "user_apitoken",
+      "field": "key",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createApiToken",
+      "path": "/api/v1/self/apitokens",
+      "schema": "user_apitoken",
+      "field": "last_used",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/assetfilters.",
+      "peer": "/api/v1/orgs/{org_id}/assetfilters"
+    },
+    {
+      "operation": "createSiteAssetFilter",
+      "path": "/api/v1/sites/{site_id}/assetfilters",
+      "schema": "asset_filter",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/assets.",
+      "peer": "/api/v1/orgs/{org_id}/assets"
+    },
+    {
+      "operation": "createSiteAsset",
+      "path": "/api/v1/sites/{site_id}/assets",
+      "schema": "asset",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteBeacon",
+      "path": "/api/v1/sites/{site_id}/beacons",
+      "schema": "beacon",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteVirtualChassis",
+      "path": "/api/v1/sites/{site_id}/devices/{device_id}/vc",
+      "schema": "virtual_chassis_config",
+      "field": "locating",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteEvpnTopology",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteEvpnTopology",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteEvpnTopology",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteEvpnTopology",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/evpn_topologies.",
+      "peer": "/api/v1/orgs/{org_id}/evpn_topologies"
+    },
+    {
+      "operation": "createSiteEvpnTopology",
+      "path": "/api/v1/sites/{site_id}/evpn_topologies",
+      "schema": "evpn_topology",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "flags",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "thumbnail_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteMap",
+      "path": "/api/v1/sites/{site_id}/maps",
+      "schema": "map",
+      "field": "url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "admin_sso_id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/psks.",
+      "peer": "/api/v1/orgs/{org_id}/psks"
+    },
+    {
+      "operation": "createSitePsk",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "schema": "psk",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteRssiZone",
+      "path": "/api/v1/sites/{site_id}/rssizones",
+      "schema": "rssi_zone",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "replaceSiteSleThreshold",
+      "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+      "schema": "sle_threshold",
+      "field": "default",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "replaceSiteSleThreshold",
+      "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+      "schema": "sle_threshold",
+      "field": "direction",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "replaceSiteSleThreshold",
+      "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+      "schema": "sle_threshold",
+      "field": "metric",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "replaceSiteSleThreshold",
+      "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+      "schema": "sle_threshold",
+      "field": "threshold",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "replaceSiteSleThreshold",
+      "path": "/api/v1/sites/{site_id}/sle/{scope}/{scope_id}/metric/{metric}/threshold",
+      "schema": "sle_threshold",
+      "field": "units",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteUiSettings",
+      "path": "/api/v1/sites/{site_id}/uisettings",
+      "schema": "ui_settings",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "updateSiteUiSetting",
+      "path": "/api/v1/sites/{site_id}/uisettings/{uisetting_id}",
+      "schema": "ui_settings",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteVBeacon",
+      "path": "/api/v1/sites/{site_id}/vbeacons",
+      "schema": "vbeacon",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/webhooks.",
+      "peer": "/api/v1/orgs/{org_id}/webhooks"
+    },
+    {
+      "operation": "createSiteWebhook",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "schema": "webhook",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "msp_id",
+      "candidates": [],
+      "status": "Ownership metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "Managed service provider identifier associated with this WLAN"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/wlans.",
+      "peer": "/api/v1/orgs/{org_id}/wlans"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_image",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_sso_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "portal_template_url",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteWlan",
+      "path": "/api/v1/sites/{site_id}/wlans",
+      "schema": "wlan",
+      "field": "thumbnail",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/wxrules.",
+      "peer": "/api/v1/orgs/{org_id}/wxrules"
+    },
+    {
+      "operation": "createSiteWxRule",
+      "path": "/api/v1/sites/{site_id}/wxrules",
+      "schema": "wxlan_rule",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "last_ips",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/wxtags.",
+      "peer": "/api/v1/orgs/{org_id}/wxtags"
+    },
+    {
+      "operation": "createSiteWxTag",
+      "path": "/api/v1/sites/{site_id}/wxtags",
+      "schema": "wxlan_tag",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Shared schema across scopes",
+      "discovery": "Unresolved UUID",
+      "reason": "The same schema accepts this scope in the path on POST /api/v1/orgs/{org_id}/wxtunnels.",
+      "peer": "/api/v1/orgs/{org_id}/wxtunnels"
+    },
+    {
+      "operation": "createSiteWxTunnel",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "schema": "wxlan_tunnel",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "created_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "for_site",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "id",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "map_id",
+      "candidates": [
+        "/api/v1/sites/{site_id}/maps/{map_id}"
+      ],
+      "status": "Reviewed POST exception"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "modified_time",
+      "candidates": [],
+      "status": "Other read-only"
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "org_id",
+      "candidates": [],
+      "status": "Parent scope metadata",
+      "discovery": "Unresolved UUID",
+      "reason": "GET /api/v1/sites/{site_id} identifies its parent via org_id."
+    },
+    {
+      "operation": "createSiteZone",
+      "path": "/api/v1/sites/{site_id}/zones",
+      "schema": "zone",
+      "field": "site_id",
+      "candidates": [],
+      "status": "Path owner"
+    }
+  ]
+}

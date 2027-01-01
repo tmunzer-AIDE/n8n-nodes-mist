@@ -1,0 +1,124 @@
+{
+  "name": "Mist — Meeting ID selectors (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:stats-calls",
+        "operation": "listSiteTroubleshootCalls",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "queryParameters": {
+          "duration": "1d",
+          "app": "zoom",
+          "meeting_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "alpha",
+            "cachedResultName": "alpha"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-listSiteTroubleshootCalls",
+      "name": "List Troubleshoot Calls"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:stats-calls",
+        "operation": "troubleshootSiteCall",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "queryParameters": {
+          "duration": "1d",
+          "app": "zoom"
+        },
+        "path_client_mac": "001122334455",
+        "query_meeting_id_useList": true,
+        "query_meeting_id_selection": {
+          "__rl": true,
+          "mode": "list",
+          "value": "beta",
+          "cachedResultName": "beta"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ],
+      "id": "preview-troubleshootSiteCall",
+      "name": "Troubleshoot Client Call"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "List Troubleshoot Calls",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "List Troubleshoot Calls": {
+      "main": [
+        [
+          {
+            "node": "Troubleshoot Client Call",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

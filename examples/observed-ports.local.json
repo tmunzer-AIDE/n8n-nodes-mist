@@ -1,0 +1,226 @@
+{
+  "name": "Mist — Observed switch and gateway ports (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:stats-ports",
+        "operation": "countOrgSwOrGwPorts",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        220,
+        0
+      ],
+      "id": "preview-countOrgSwOrGwPorts",
+      "name": "Count Organization Ports"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:stats-ports",
+        "operation": "searchOrgSwOrGwPorts",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "queryParameters": {
+          "port_id_selection": {
+            "selection": {
+              "ids": [
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/1",
+                  "cachedResultName": "ge-0/0/1"
+                },
+                {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "xe-0/0/4",
+                  "cachedResultName": "xe-0/0/4"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        440,
+        0
+      ],
+      "id": "preview-searchOrgSwOrGwPorts",
+      "name": "Search Organization Ports"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:stats-ports",
+        "operation": "countSiteSwOrGwPorts",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ],
+      "id": "preview-countSiteSwOrGwPorts",
+      "name": "Count Site Ports"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:stats-ports",
+        "operation": "searchSiteSwOrGwPorts",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        880,
+        0
+      ],
+      "id": "preview-searchSiteSwOrGwPorts",
+      "name": "Search Site Ports"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Count Organization Ports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count Organization Ports": {
+      "main": [
+        [
+          {
+            "node": "Search Organization Ports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search Organization Ports": {
+      "main": [
+        [
+          {
+            "node": "Count Site Ports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Count Site Ports": {
+      "main": [
+        [
+          {
+            "node": "Search Site Ports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

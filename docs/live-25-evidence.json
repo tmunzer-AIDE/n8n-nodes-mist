@@ -1,0 +1,67 @@
+{
+  "journals": 7,
+  "sites": 6,
+  "versions": [
+    1,
+    1.1
+  ],
+  "reads": 18,
+  "totals": {
+    "listOrgMxEdgeClusters": {
+      "groups": 1,
+      "created": 3,
+      "updated": 1,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgSecPolicies": {
+      "groups": 1,
+      "created": 3,
+      "updated": 1,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgWxTunnels": {
+      "groups": 2,
+      "created": 4,
+      "updated": 1,
+      "deleted": 4,
+      "interrupted": 1,
+      "paged": 1
+    },
+    "listSiteWxTunnels": {
+      "groups": 1,
+      "created": 3,
+      "updated": 1,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgPsks": {
+      "groups": 3,
+      "created": 5,
+      "updated": 1,
+      "deleted": 5,
+      "interrupted": 2,
+      "paged": 1
+    },
+    "listSitePsks": {
+      "groups": 2,
+      "created": 6,
+      "updated": 2,
+      "deleted": 6,
+      "interrupted": 1,
+      "paged": 1
+    },
+    "listOrgSites": {
+      "groups": 3,
+      "created": 3,
+      "updated": 3,
+      "deleted": 3,
+      "interrupted": 1,
+      "paged": 0
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "version": "2611.1.5",
+  "scanned": 74,
+  "operations": [
+    {
+      "id": "getOrgStats",
+      "schema": "stats_org",
+      "collection": false,
+      "pairs": [
+        "devices"
+      ],
+      "reviewed": []
+    },
+    {
+      "id": "getSiteStats",
+      "schema": "stats_site",
+      "collection": false,
+      "pairs": [
+        "ap",
+        "devices",
+        "gateway",
+        "switch"
+      ],
+      "reviewed": [
+        "num_router",
+        "num_router_connected"
+      ],
+      "family": "router",
+      "enumSources": [
+        "device_versions_type",
+        "upgrade_org_devices_device_type"
+      ],
+      "reason": "Global 02 returned both router counters as integers on site statistics. Treat each as optional and independent of gateway counts."
+    },
+    {
+      "id": "listMspOrgStats",
+      "schema": "stats_org",
+      "collection": true,
+      "pairs": [
+        "devices"
+      ],
+      "reviewed": []
+    },
+    {
+      "id": "listOrgSiteStats",
+      "schema": "stats_site",
+      "collection": true,
+      "pairs": [
+        "ap",
+        "devices",
+        "gateway",
+        "switch"
+      ],
+      "reviewed": [
+        "num_router",
+        "num_router_connected"
+      ],
+      "family": "router",
+      "enumSources": [
+        "device_versions_type",
+        "upgrade_org_devices_device_type"
+      ],
+      "reason": "Global 02 returned both router counters as integers on site statistics. Treat each as optional and independent of gateway counts."
+    }
+  ]
+}

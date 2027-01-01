@@ -1,0 +1,68 @@
+{
+  "journals": 4,
+  "parents": 2,
+  "records": {
+    "listOrgAssetFilters": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgRfTemplates": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgWxTags": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgAntivirusProfiles": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1,
+      "derivedRows": 3
+    },
+    "listOrgIdpProfiles": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1,
+      "derivedRows": 3
+    },
+    "listSiteAssetFilters": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listSiteWxTags": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listSiteWlans": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listSiteMaps": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listSiteMapStacks": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    }
+  }
+}

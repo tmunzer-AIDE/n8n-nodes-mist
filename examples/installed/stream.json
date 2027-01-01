@@ -1,0 +1,61 @@
+{
+  "name": "Mist Offline Updates",
+  "active": false,
+  "nodes": [
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Mist Offline Updates",
+      "type": "n8n-nodes-mist.mistWebSocketTrigger",
+      "typeVersion": 1,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "stream": "site-clients-stats",
+        "orgId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "10000000-0000-4000-8000-000000000011"
+        },
+        "siteId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "10000000-0000-4000-8000-000000000012"
+        },
+        "testMode": "sample",
+        "sampleOptions": {
+          "sampleCount": 3,
+          "simulateRecovery": true
+        }
+      }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Inspect",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Mist Offline Updates": {
+      "main": [
+        [
+          {
+            "node": "Inspect",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

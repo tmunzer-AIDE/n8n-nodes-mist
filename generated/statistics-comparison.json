@@ -1,0 +1,1747 @@
+{
+  "version": "2611.1.5",
+  "operations": 1093,
+  "statistics": [
+    {
+      "id": "countOrgAssetsByDistanceField",
+      "path": "/api/v1/orgs/{org_id}/stats/assets/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgBgpStats",
+      "path": "/api/v1/orgs/{org_id}/stats/bgp_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgMarvisClientsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/marvisclients/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgOspfStats",
+      "path": "/api/v1/orgs/{org_id}/stats/ospf_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgPeerPathStats",
+      "path": "/api/v1/orgs/{org_id}/stats/vpn_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgSwOrGwPorts",
+      "path": "/api/v1/orgs/{org_id}/stats/ports/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgTunnelsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/tunnels/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countOrgVtepStats",
+      "path": "/api/v1/orgs/{org_id}/stats/vtep_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteApps",
+      "path": "/api/v1/sites/{site_id}/stats/apps/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteAssets",
+      "path": "/api/v1/sites/{site_id}/stats/assets/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteBgpStats",
+      "path": "/api/v1/sites/{site_id}/stats/bgp_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteCalls",
+      "path": "/api/v1/sites/{site_id}/stats/calls/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteDiscoveredSwitches",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_switches/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteOspfStats",
+      "path": "/api/v1/sites/{site_id}/stats/ospf_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteSwOrGwPorts",
+      "path": "/api/v1/sites/{site_id}/stats/ports/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "countSiteVtepStats",
+      "path": "/api/v1/sites/{site_id}/stats/vtep_peers/count",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getOrgMxEdgeStats",
+      "path": "/api/v1/orgs/{org_id}/stats/mxedges/{mxedge_id}",
+      "configuration": "getOrgMxEdge",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "stats_mxedge",
+      "configurationSchema": "mxedge",
+      "configurationOnly": [
+        {
+          "key": "mxedge_mgmt",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "notes",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "ntp_servers",
+          "type": "array",
+          "decision": "reviewed",
+          "reason": "Check infrastructure server list item types without interpreting or exposing addresses.",
+          "contract": "stringArray"
+        },
+        {
+          "key": "proxy",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_dhcpd_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_extra_routes",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_igmp_snooping_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_monitoring",
+          "type": "array",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_multicast_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_other_ip_configs",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_switch_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "versions",
+          "type": "object",
+          "decision": "object",
+          "contract": {
+            "kind": "object",
+            "fields": {
+              "mxagent": "string",
+              "tunterm": "string"
+            },
+            "required": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "getOrgOtherDeviceStats",
+      "path": "/api/v1/orgs/{org_id}/stats/otherdevices/{device_mac}",
+      "configuration": "getOrgOtherDevice",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "stats_device_other",
+      "configurationSchema": "device_other",
+      "undocumentedIdentity": "id",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "device_mac",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "existing identity"
+        },
+        {
+          "key": "model",
+          "type": "string",
+          "decision": "reviewed",
+          "reason": "Inspect vendor model and state as opaque strings only. State does not establish statistics status.",
+          "contract": "string"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "name",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "serial",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "state",
+          "type": "string",
+          "decision": "reviewed",
+          "reason": "Inspect vendor model and state as opaque strings only. State does not establish statistics status.",
+          "contract": "string"
+        },
+        {
+          "key": "vendor_api_id",
+          "type": "string",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        }
+      ]
+    },
+    {
+      "id": "getOrgStats",
+      "path": "/api/v1/orgs/{org_id}/stats",
+      "configuration": "getOrg",
+      "fields": [
+        {
+          "key": "orggroup_ids",
+          "comparison": "configuration optional",
+          "uuidArray": true
+        },
+        {
+          "key": "name",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "msp_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "created_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "modified_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "allow_mist",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "session_expiry",
+          "comparison": "incompatible or opaque",
+          "uuidArray": false
+        },
+        {
+          "key": "alarmtemplate_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "num_sites",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_inventory",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_disconnected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "sle",
+          "comparison": "statistics only",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_org",
+      "configurationSchema": "org",
+      "configurationOnly": [
+        {
+          "key": "msp_logo_url",
+          "type": "string",
+          "format": "uri",
+          "decision": "excluded"
+        },
+        {
+          "key": "msp_name",
+          "type": "string",
+          "decision": "excluded"
+        }
+      ]
+    },
+    {
+      "id": "getSiteAllClientsStatsByDevice",
+      "path": "/api/v1/sites/{site_id}/stats/devices/{device_id}/clients",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteAssetsOfInterest",
+      "path": "/api/v1/sites/{site_id}/stats/filtered_assets",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteAssetStats",
+      "path": "/api/v1/sites/{site_id}/stats/assets/{asset_id}",
+      "configuration": "getSiteAsset",
+      "fields": [
+        {
+          "key": "mac",
+          "comparison": "also required",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_asset",
+      "configurationSchema": "asset",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "tag_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": "uuid"
+        }
+      ]
+    },
+    {
+      "id": "getSiteCallsSummary",
+      "path": "/api/v1/sites/{site_id}/stats/calls/summary",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteDeviceStats",
+      "path": "/api/v1/sites/{site_id}/stats/devices/{device_id}",
+      "configuration": "getSiteDevice",
+      "fields": [],
+      "status": "ambiguous or incompatible shape"
+    },
+    {
+      "id": "getSiteDiscoveredAssetByMap",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/discovered_assets",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteGatewayMetrics",
+      "path": "/api/v1/sites/{site_id}/stats/gateways/metrics",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteInsightMetricsForAP",
+      "path": "/api/v1/sites/{site_id}/insights/ap/{device_id}/stats",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteInsightMetricsForGateway",
+      "path": "/api/v1/sites/{site_id}/insights/gateway/{device_id}/stats",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteInsightMetricsForSite",
+      "path": "/api/v1/sites/{site_id}/insights/site/{site_id}/stats",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteMxEdgeStats",
+      "path": "/api/v1/sites/{site_id}/stats/mxedges/{mxedge_id}",
+      "configuration": "getSiteMxEdge",
+      "fields": [],
+      "status": "ambiguous or incompatible shape"
+    },
+    {
+      "id": "getSiteRssiZoneStats",
+      "path": "/api/v1/sites/{site_id}/stats/rssizones/{zone_id}",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteSdkStats",
+      "path": "/api/v1/sites/{site_id}/stats/sdkclients/{sdkclient_id}",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteSdkStatsByMap",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/sdkclients",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteStats",
+      "path": "/api/v1/sites/{site_id}/stats",
+      "configuration": "getSiteInfo",
+      "fields": [
+        {
+          "key": "country_code",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "created_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "latlng",
+          "comparison": "incompatible or opaque",
+          "uuidArray": false
+        },
+        {
+          "key": "modified_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "num_ap",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_ap_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_clients",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_gateway",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_gateway_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_switch",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_switch_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "org_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "timezone",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "tzoffset",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_site",
+      "configurationSchema": "site",
+      "configurationOnly": [
+        {
+          "key": "routertemplate_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": {
+            "kind": "uuid",
+            "nullable": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "getSiteSwitchesMetrics",
+      "path": "/api/v1/sites/{site_id}/stats/switches/metrics",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteWirelessClientsStatsByMap",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/clients",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteWirelessClientStats",
+      "path": "/api/v1/sites/{site_id}/stats/clients/{client_mac}",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "getSiteWxRulesUsage",
+      "path": "/api/v1/sites/{site_id}/stats/wxrules",
+      "configuration": "listSiteWxRules",
+      "fields": [
+        {
+          "key": "name",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "order",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "src_wxtags",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "dst_wxtags",
+          "comparison": "configuration optional",
+          "uuidArray": true
+        },
+        {
+          "key": "dst_allow_wxtags",
+          "comparison": "configuration optional",
+          "uuidArray": true
+        },
+        {
+          "key": "dst_deny_wxtags",
+          "comparison": "configuration optional",
+          "uuidArray": true
+        },
+        {
+          "key": "client_mac",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "usage",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "action",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_wxrule",
+      "configurationSchema": "wxlan_rule",
+      "undocumentedIdentity": "id",
+      "configurationOnly": [
+        {
+          "key": "apply_tags",
+          "type": "array",
+          "decision": "stringArray",
+          "contract": "stringArray"
+        },
+        {
+          "key": "blocked_apps",
+          "type": "array",
+          "decision": "stringArray",
+          "contract": "stringArray"
+        },
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "enabled",
+          "type": "boolean",
+          "decision": "writable boolean",
+          "contract": "boolean"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "existing identity"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "template_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "scoped UUID",
+          "contract": "uuid"
+        }
+      ],
+      "inferred": [
+        "dst_allow_wxtags",
+        "dst_deny_wxtags"
+      ],
+      "explicit": [
+        "name"
+      ]
+    },
+    {
+      "id": "getSiteZoneStats",
+      "path": "/api/v1/sites/{site_id}/stats/zones/{zone_id}",
+      "configuration": "getSiteZone",
+      "fields": [
+        {
+          "key": "client_waits",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "map_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "num_clients",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_sdkclients",
+          "comparison": "statistics only",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_zone_details",
+      "configurationSchema": "zone",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "vertices",
+          "type": "array",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        }
+      ]
+    },
+    {
+      "id": "listMspOrgLicenses",
+      "path": "/api/v1/msps/{msp_id}/stats/licenses",
+      "configuration": "listMspLicenses",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "license",
+      "configurationSchema": "license",
+      "configurationOnly": []
+    },
+    {
+      "id": "listMspOrgStats",
+      "path": "/api/v1/msps/{msp_id}/stats/orgs",
+      "configuration": "listMspOrgs",
+      "fields": [
+        {
+          "key": "orggroup_ids",
+          "comparison": "configuration optional",
+          "uuidArray": true
+        },
+        {
+          "key": "name",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "msp_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "created_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "modified_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "allow_mist",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "session_expiry",
+          "comparison": "incompatible or opaque",
+          "uuidArray": false
+        },
+        {
+          "key": "alarmtemplate_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "num_sites",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_inventory",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_disconnected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "sle",
+          "comparison": "statistics only",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_org",
+      "configurationSchema": "org",
+      "configurationOnly": [
+        {
+          "key": "msp_logo_url",
+          "type": "string",
+          "format": "uri",
+          "decision": "excluded"
+        },
+        {
+          "key": "msp_name",
+          "type": "string",
+          "decision": "excluded"
+        }
+      ]
+    },
+    {
+      "id": "listOrgAssetsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/assets",
+      "configuration": "listOrgAssets",
+      "fields": [
+        {
+          "key": "mac",
+          "comparison": "also required",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_asset",
+      "configurationSchema": "asset",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "tag_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": "uuid"
+        }
+      ]
+    },
+    {
+      "id": "listOrgDevicesStats",
+      "path": "/api/v1/orgs/{org_id}/stats/devices",
+      "configuration": "listOrgDevices",
+      "fields": [],
+      "status": "ambiguous or incompatible shape"
+    },
+    {
+      "id": "listOrgMxEdgesStats",
+      "path": "/api/v1/orgs/{org_id}/stats/mxedges",
+      "configuration": "listOrgMxEdges",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "stats_mxedge",
+      "configurationSchema": "mxedge",
+      "configurationOnly": [
+        {
+          "key": "mxedge_mgmt",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "notes",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "ntp_servers",
+          "type": "array",
+          "decision": "reviewed",
+          "reason": "Check infrastructure server list item types without interpreting or exposing addresses.",
+          "contract": "stringArray"
+        },
+        {
+          "key": "proxy",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_dhcpd_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_extra_routes",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_igmp_snooping_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_monitoring",
+          "type": "array",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_multicast_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_other_ip_configs",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_switch_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "versions",
+          "type": "object",
+          "decision": "object",
+          "contract": {
+            "kind": "object",
+            "fields": {
+              "mxagent": "string",
+              "tunterm": "string"
+            },
+            "required": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "listOrgSiteStats",
+      "path": "/api/v1/orgs/{org_id}/stats/sites",
+      "configuration": "listOrgSites",
+      "fields": [
+        {
+          "key": "country_code",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "created_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "latlng",
+          "comparison": "incompatible or opaque",
+          "uuidArray": false
+        },
+        {
+          "key": "modified_time",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "also required",
+          "uuidArray": false
+        },
+        {
+          "key": "num_ap",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_ap_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_clients",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_devices_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_gateway",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_gateway_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_switch",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "num_switch_connected",
+          "comparison": "statistics only",
+          "uuidArray": false
+        },
+        {
+          "key": "org_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "timezone",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "tzoffset",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_site",
+      "configurationSchema": "site",
+      "configurationOnly": [
+        {
+          "key": "routertemplate_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": {
+            "kind": "uuid",
+            "nullable": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "listSiteAssetsStats",
+      "path": "/api/v1/sites/{site_id}/stats/assets",
+      "configuration": "listSiteAssets",
+      "fields": [
+        {
+          "key": "mac",
+          "comparison": "also required",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_asset",
+      "configurationSchema": "asset",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "tag_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": "uuid"
+        }
+      ]
+    },
+    {
+      "id": "listSiteBeaconsStats",
+      "path": "/api/v1/sites/{site_id}/stats/beacons",
+      "configuration": "listSiteBeacons",
+      "fields": [
+        {
+          "key": "mac",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "type",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "power",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "map_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "x",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "y",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_beacon",
+      "configurationSchema": "beacon",
+      "undocumentedIdentity": "id",
+      "configurationOnly": [
+        {
+          "key": "created_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "eddystone_url",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        },
+        {
+          "key": "ibeacon_major",
+          "type": "integer",
+          "decision": "integer",
+          "contract": {
+            "kind": "integer",
+            "nullable": true,
+            "min": 1,
+            "max": 65535
+          }
+        },
+        {
+          "key": "ibeacon_minor",
+          "type": "integer",
+          "decision": "integer",
+          "contract": {
+            "kind": "integer",
+            "nullable": true,
+            "min": 1,
+            "max": 65535
+          }
+        },
+        {
+          "key": "ibeacon_uuid",
+          "type": "string",
+          "format": "uuid",
+          "decision": "uuid",
+          "contract": {
+            "kind": "uuid",
+            "nullable": true
+          }
+        },
+        {
+          "key": "id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "existing identity"
+        },
+        {
+          "key": "modified_time",
+          "type": "number",
+          "format": "double",
+          "decision": "read-only",
+          "contract": "number"
+        },
+        {
+          "key": "org_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        },
+        {
+          "key": "site_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "read-only",
+          "contract": "uuid"
+        }
+      ]
+    },
+    {
+      "id": "listSiteDevicesStats",
+      "path": "/api/v1/sites/{site_id}/stats/devices",
+      "configuration": "listSiteDevices",
+      "fields": [],
+      "status": "ambiguous or incompatible shape"
+    },
+    {
+      "id": "listSiteDiscoveredAssets",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_assets",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "listSiteDiscoveredSwitchesMetrics",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_switches/metrics",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "listSiteMxEdgesStats",
+      "path": "/api/v1/sites/{site_id}/stats/mxedges",
+      "configuration": "listSiteMxEdges",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "stats_mxedge",
+      "configurationSchema": "mxedge",
+      "configurationOnly": [
+        {
+          "key": "mxedge_mgmt",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "notes",
+          "type": "string",
+          "decision": "excluded"
+        },
+        {
+          "key": "ntp_servers",
+          "type": "array",
+          "decision": "reviewed",
+          "reason": "Check infrastructure server list item types without interpreting or exposing addresses.",
+          "contract": "stringArray"
+        },
+        {
+          "key": "proxy",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_dhcpd_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_extra_routes",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_igmp_snooping_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_monitoring",
+          "type": "array",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_multicast_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "tunterm_other_ip_configs",
+          "type": "object",
+          "decision": "manual",
+          "reason": "No safe automatic metadata shape"
+        },
+        {
+          "key": "tunterm_switch_config",
+          "type": "object",
+          "decision": "excluded"
+        },
+        {
+          "key": "versions",
+          "type": "object",
+          "decision": "object",
+          "contract": {
+            "kind": "object",
+            "fields": {
+              "mxagent": "string",
+              "tunterm": "string"
+            },
+            "required": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "listSiteRssiZonesStats",
+      "path": "/api/v1/sites/{site_id}/stats/rssizones",
+      "configuration": "listSiteRssiZones",
+      "fields": [
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "devices",
+          "comparison": "incompatible or opaque",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_rssi_zone",
+      "configurationSchema": "rssi_zone",
+      "configurationOnly": [
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        }
+      ]
+    },
+    {
+      "id": "listSiteSpectrumAnalysis",
+      "path": "/api/v1/sites/{site_id}/stats/analyze_spectrum",
+      "configuration": "getSiteRunningSpectrumAnalysis",
+      "fields": [],
+      "status": "compared",
+      "statisticsSchema": "response_past_spectrum_analysis",
+      "configurationSchema": "response_running_spectrum_analysis",
+      "metadataExclusion": "incompatible envelope",
+      "configurationOnly": [
+        {
+          "key": "band",
+          "type": "string",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "channels",
+          "type": "array",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "device_id",
+          "type": "string",
+          "format": "uuid",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "duration",
+          "type": "integer",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "format",
+          "type": "string",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "started_time",
+          "type": "integer",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        },
+        {
+          "key": "width",
+          "type": "integer",
+          "decision": "incompatible envelope",
+          "reason": "Paged results and current object have different scopes"
+        }
+      ]
+    },
+    {
+      "id": "listSiteTroubleshootCalls",
+      "path": "/api/v1/sites/{site_id}/stats/calls/troubleshoot",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "listSiteUnconnectedClientStats",
+      "path": "/api/v1/sites/{site_id}/stats/maps/{map_id}/unconnected_clients",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "listSiteWirelessClientsStats",
+      "path": "/api/v1/sites/{site_id}/stats/clients",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "listSiteZonesStats",
+      "path": "/api/v1/sites/{site_id}/stats/zones",
+      "configuration": "listSiteZones",
+      "fields": [
+        {
+          "key": "id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "map_id",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        },
+        {
+          "key": "name",
+          "comparison": "configuration optional",
+          "uuidArray": false
+        }
+      ],
+      "status": "compared",
+      "statisticsSchema": "stats_zone",
+      "configurationSchema": "zone",
+      "configurationOnly": [
+        {
+          "key": "for_site",
+          "type": "boolean",
+          "decision": "read-only",
+          "contract": "boolean"
+        }
+      ]
+    },
+    {
+      "id": "searchOrgAssets",
+      "path": "/api/v1/orgs/{org_id}/stats/assets/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgBgpStats",
+      "path": "/api/v1/orgs/{org_id}/stats/bgp_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgMarvisClientsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/marvisclients/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgOspfStats",
+      "path": "/api/v1/orgs/{org_id}/stats/ospf_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgPeerPathStats",
+      "path": "/api/v1/orgs/{org_id}/stats/vpn_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgSwOrGwPorts",
+      "path": "/api/v1/orgs/{org_id}/stats/ports/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgTunnelsStats",
+      "path": "/api/v1/orgs/{org_id}/stats/tunnels/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchOrgVtepStats",
+      "path": "/api/v1/orgs/{org_id}/stats/vtep_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteAssets",
+      "path": "/api/v1/sites/{site_id}/stats/assets/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteBgpStats",
+      "path": "/api/v1/sites/{site_id}/stats/bgp_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteCalls",
+      "path": "/api/v1/sites/{site_id}/stats/calls/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteDiscoveredSwitches",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_switches/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteDiscoveredSwitchesMetrics",
+      "path": "/api/v1/sites/{site_id}/stats/discovered_switch_metrics/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteOspfStats",
+      "path": "/api/v1/sites/{site_id}/stats/ospf_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteSwOrGwPorts",
+      "path": "/api/v1/sites/{site_id}/stats/ports/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "searchSiteVtepStats",
+      "path": "/api/v1/sites/{site_id}/stats/vtep_peers/search",
+      "fields": [],
+      "status": "no corresponding GET"
+    },
+    {
+      "id": "troubleshootSiteCall",
+      "path": "/api/v1/sites/{site_id}/stats/calls/client/{client_mac}/troubleshoot",
+      "fields": [],
+      "status": "no corresponding GET"
+    }
+  ]
+}

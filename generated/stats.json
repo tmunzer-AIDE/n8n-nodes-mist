@@ -1,0 +1,71 @@
+{
+  "oasVersion": "2611.1.5",
+  "sourceCommit": "91576b77be6477284869d11831873b799069cd84",
+  "operations": 1093,
+  "resources": 232,
+  "scopes": [
+    {
+      "id": "account",
+      "name": "Account",
+      "operations": 31,
+      "resources": 12
+    },
+    {
+      "id": "orgs",
+      "name": "Organization",
+      "operations": 503,
+      "resources": 103
+    },
+    {
+      "id": "sites",
+      "name": "Site",
+      "operations": 453,
+      "resources": 91
+    },
+    {
+      "id": "msps",
+      "name": "MSP",
+      "operations": 51,
+      "resources": 13
+    },
+    {
+      "id": "installer",
+      "name": "Installer",
+      "operations": 23,
+      "resources": 8
+    },
+    {
+      "id": "constants",
+      "name": "Constants",
+      "operations": 28,
+      "resources": 3
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "operations": 4,
+      "resources": 2
+    }
+  ],
+  "properties": 5150,
+  "guardedSelections": 1429,
+  "clouds": 12,
+  "savedQueryCompatibility": 10,
+  "timeRanges": 180,
+  "apiOperations": 1093,
+  "previewOnly": 3,
+  "apiReads": 536,
+  "confirmedActions": 554,
+  "bodyEditors": 365,
+  "objectReferences": {
+    "nestedBodyFields": 154,
+    "bodyFields": 312,
+    "queryFields": 153
+  },
+  "selectors": {
+    "parameterTypes": 77,
+    "occurrences": 1532,
+    "actions": 1027,
+    "definitions": 271
+  }
+}

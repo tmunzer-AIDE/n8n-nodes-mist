@@ -1,0 +1,273 @@
+{
+  "name": "Mist — Offline mock responses",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:sites",
+        "operation": "listOrgSites",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000021"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "mock-listOrgSites",
+      "name": "Sample Sites"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:details",
+        "operation": "getSiteInfo",
+        "executionMode": "preview",
+        "previewOutput": "both",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $json.id }}"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        500,
+        0
+      ],
+      "id": "mock-getSiteInfo",
+      "name": "Preview Each Site"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:clients-nac",
+        "operation": "countOrgNacClients",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000021"
+        },
+        "outputMode": "full"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        180
+      ],
+      "id": "mock-countOrgNacClients",
+      "name": "Client Counts"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:sites",
+        "operation": "createOrgSite",
+        "executionMode": "preview",
+        "previewOutput": "both",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000021"
+        },
+        "body": "{\"name\": \"Demo Office\"}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        360
+      ],
+      "id": "mock-createOrgSite",
+      "name": "Create Site Preview"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-lan",
+        "operation": "showSiteDeviceArpTable",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000022"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000023"
+        },
+        "body": "{}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        540
+      ],
+      "id": "mock-showSiteDeviceArpTable",
+      "name": "Command Session"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices",
+        "operation": "exportSiteDevices",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000022"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        720
+      ],
+      "id": "mock-exportSiteDevices",
+      "name": "Download Metadata"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:details",
+        "operation": "deleteSite",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000022"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        900
+      ],
+      "id": "mock-deleteSite",
+      "name": "Delete Acknowledgment"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Sample Sites",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Client Counts",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Create Site Preview",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Command Session",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Download Metadata",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Delete Acknowledgment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sample Sites": {
+      "main": [
+        [
+          {
+            "node": "Preview Each Site",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

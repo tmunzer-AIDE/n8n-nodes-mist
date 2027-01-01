@@ -1,0 +1,38 @@
+{
+  "journals": 7,
+  "parents": 3,
+  "maps": 2,
+  "records": {
+    "listSiteBeacons": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgAssets": {
+      "created": 5,
+      "deleted": 5,
+      "interrupted": 2,
+      "paged": 1
+    },
+    "listSiteAssets": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listOrgMxTunnels": {
+      "created": 3,
+      "deleted": 3,
+      "interrupted": 0,
+      "paged": 1
+    },
+    "listSiteZones": {
+      "created": 0,
+      "deleted": 0,
+      "interrupted": 0,
+      "paged": 0,
+      "rejected": 400
+    }
+  }
+}

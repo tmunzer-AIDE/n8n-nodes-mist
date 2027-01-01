@@ -1,0 +1,31 @@
+{
+  "name": "Mist site-group payload selectors — preview",
+  "nodes": [
+    { "parameters": {}, "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0], "id": "body-references-trigger", "name": "When clicking Execute workflow" },
+    {
+      "parameters": {
+        "executionMode": "preview", "allowLiveLookups": true,
+        "scope": "orgs", "resource": "orgs:sites", "operation": "createOrgSite",
+        "path_org_id": { "__rl": true, "mode": "id", "value": "" },
+        "bodyMode": "fields", "bodyField_createOrgSite_name": "Example Office",
+        "bodyFields_createOrgSite": { "sitegroup_ids_selection": { "selection": { "ids": [{ "__rl": true, "mode": "list", "value": "00000000-0000-4000-8000-000000000101", "cachedResultName": "France" }] } } }
+      },
+      "credentials": { "mistTokenApi": { "id": "mist-api-smoke-synthetic", "name": "Mist — Isolated Synthetic API" } },
+      "type": "CUSTOM.mist", "typeVersion": 1, "position": [260, -120], "id": "body-references-create", "name": "Preview Create Site Groups"
+    },
+    {
+      "parameters": {
+        "executionMode": "preview", "allowLiveLookups": true,
+        "scope": "sites", "resource": "sites:details", "operation": "updateSiteInfo",
+        "lookupOrgId": { "__rl": true, "mode": "id", "value": "" },
+        "path_site_id": { "__rl": true, "mode": "list", "value": "50000000-0000-4000-8000-000000000001", "cachedResultName": "Paris Office" },
+        "bodyMode": "fields", "bodyField_updateSiteInfo_name": "Paris Office",
+        "bodyFields_updateSiteInfo": { "sitegroup_ids_selection": { "selection": { "ids": [{ "__rl": true, "mode": "list", "value": "00000000-0000-4000-8000-000000000101", "cachedResultName": "France" }, { "__rl": true, "mode": "id", "value": "={{ '00000000-0000-4000-8000-000000000102' }}" }] } } }
+      },
+      "credentials": { "mistTokenApi": { "id": "mist-api-smoke-synthetic", "name": "Mist — Isolated Synthetic API" } },
+      "type": "CUSTOM.mist", "typeVersion": 1, "position": [260, 120], "id": "body-references-update", "name": "Preview Update Site Groups"
+    }
+  ],
+  "connections": { "When clicking Execute workflow": { "main": [[{ "node": "Preview Create Site Groups", "type": "main", "index": 0 }, { "node": "Preview Update Site Groups", "type": "main", "index": 0 }]] } },
+  "settings": { "executionOrder": "v1" }, "active": false
+}

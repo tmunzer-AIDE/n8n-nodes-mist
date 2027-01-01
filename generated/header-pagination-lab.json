@@ -1,0 +1,1090 @@
+{
+  "version": "2611.1.5",
+  "operations": [
+    {
+      "id": "getOrgInventory",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteAssetsOfInterest",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteSiteRfdiagRecording",
+      "category": "Prerequisite",
+      "result": "Prerequisite",
+      "reason": "Requires existing RF diagnostics. Do not start a recording.",
+      "blockers": [
+        "ambiguous or non-object rows"
+      ],
+      "termination": "headers"
+    },
+    {
+      "id": "getSiteWirelessClientsStatsByMap",
+      "category": "Baseline read",
+      "result": "Headerless empty array",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": null,
+        "size": null,
+        "total": null
+      },
+      "blockers": [],
+      "termination": "emptyArrayPage"
+    },
+    {
+      "id": "listInstallerListOfRecentlyClaimedDevices",
+      "category": "Other scope",
+      "result": "Other scope",
+      "reason": "Installer context required.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listMspOrgStats",
+      "category": "Other scope",
+      "result": "Other scope",
+      "reason": "MSP access and identifier required.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAlarmTemplates",
+      "category": "Baseline read",
+      "result": "Single row",
+      "sample": {
+        "rows": 1,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 1
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAntivirusProfiles",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgApsMacs",
+      "category": "Baseline read",
+      "result": "Headerless empty array",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": null,
+        "size": null,
+        "total": null
+      },
+      "blockers": [
+        "empty array not established"
+      ],
+      "termination": "emptyArrayPage"
+    },
+    {
+      "id": "listOrgAptemplates",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssetFilters",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssets",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgAssetsStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgDeviceProfiles",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgDevicesStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgEvpnTopologies",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgGatewayTemplates",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 2,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 2,
+        "forced": {
+          "size": 1,
+          "allPages": 2,
+          "limit": 1,
+          "limitPages": 1,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgIdpProfiles",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgJsiDevices",
+      "category": "Prerequisite",
+      "result": "Prerequisite",
+      "reason": "Confirm linked JSI account and lab inventory.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgJsiPastPurchases",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Commercial data",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdgeClusters",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Sensitive configuration",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdges",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxEdgesStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgMxTunnels",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacPortals",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacRules",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNacTags",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNetworks",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 3,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 3,
+        "forced": {
+          "size": 1,
+          "allPages": 3,
+          "limit": 2,
+          "limitPages": 2,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgNetworkTemplates",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 2,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 2,
+        "forced": {
+          "size": 1,
+          "allPages": 2,
+          "limit": 1,
+          "limitPages": 1,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgOtherDevices",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPmaDashboards",
+      "category": "Prerequisite",
+      "result": "Prerequisite",
+      "reason": "Confirm Premium Analytics entitlement and dashboard.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPskPortals",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgPsks",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgRfTemplates",
+      "category": "Baseline read",
+      "result": "Single row",
+      "sample": {
+        "rows": 1,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 1
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecIntelProfiles",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecPolicies",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Sensitive configuration",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSecurityZones",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgServicePolicies",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 2,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 2,
+        "forced": {
+          "size": 1,
+          "allPages": 2,
+          "limit": 1,
+          "limitPages": 1,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgServices",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 4,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 4,
+        "forced": {
+          "size": 1,
+          "allPages": 4,
+          "limit": 3,
+          "limitPages": 3,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteGroups",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 2,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 2,
+        "forced": {
+          "size": 1,
+          "allPages": 2,
+          "limit": 1,
+          "limitPages": 1,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSites",
+      "category": "Multi-page verified",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 6,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 6,
+        "forced": {
+          "size": 2,
+          "allPages": 3,
+          "limit": 5,
+          "limitPages": 3,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteStats",
+      "category": "Multi-page candidate",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 6,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 6,
+        "forced": {
+          "size": 2,
+          "allPages": 3,
+          "limit": 5,
+          "limitPages": 3,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSiteTemplates",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSsoRoles",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgSsos",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgTemplates",
+      "category": "Baseline read",
+      "result": "Single row",
+      "sample": {
+        "rows": 1,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 1
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgVpns",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWebhooks",
+      "category": "Defer webhook",
+      "result": "Defer webhook",
+      "reason": "Previously read. Leave webhook work deferred.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWlans",
+      "category": "Check row count",
+      "result": "Multi-page",
+      "sample": {
+        "rows": 2,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 2,
+        "forced": {
+          "size": 1,
+          "allPages": 2,
+          "limit": 1,
+          "limitPages": 1,
+          "ordered": true
+        }
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxRules",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxTags",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgWxTunnels",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Sensitive configuration",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listOrgZonePolicies",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAAMWProfilesDerived",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAntivirusProfilesDerived",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssetFilters",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssets",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteAssetsStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteBeacons",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteDevices",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteDevicesStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "variants": {
+        "property": "type",
+        "values": [
+          "ap",
+          "gateway",
+          "switch"
+        ]
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteDiscoveredAssets",
+      "category": "Existing exception",
+      "result": "Zero bytes",
+      "sample": {
+        "rows": 0,
+        "body": "zeroBytes",
+        "page": null,
+        "size": null,
+        "total": null
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteEvpnTopologies",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteIdpProfilesDerived",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMaps",
+      "category": "Baseline read",
+      "result": "Single row",
+      "sample": {
+        "rows": 1,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 1
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMapStacks",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMxEdges",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Sensitive configuration",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteMxEdgesStats",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteOtherDevices",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSitePsks",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Secrets and access control",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteRssiZones",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteVBeacons",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWebhooks",
+      "category": "Defer webhook",
+      "result": "Defer webhook",
+      "reason": "Operator-deferred webhook work.",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWlans",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxRules",
+      "category": "Baseline read",
+      "result": "Single row",
+      "sample": {
+        "rows": 1,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 1
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxTags",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteWxTunnels",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "Sensitive configuration",
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "listSiteZones",
+      "category": "Baseline read",
+      "result": "Empty with headers",
+      "sample": {
+        "rows": 0,
+        "body": "array",
+        "page": 1,
+        "size": 100,
+        "total": 0
+      },
+      "blockers": [],
+      "termination": "headers"
+    },
+    {
+      "id": "searchOrgUserMacs",
+      "category": "Manual review",
+      "result": "Manual review",
+      "reason": "User and support records",
+      "blockers": [],
+      "termination": "headers"
+    }
+  ]
+}

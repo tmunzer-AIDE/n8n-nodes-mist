@@ -1,0 +1,3104 @@
+{
+  "version": "2611.1.5",
+  "topics": [
+    {
+      "topic": "alarms",
+      "source": "alarms",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Alarm event delivered inside an `alarms` webhook payload",
+        "required": [
+          "id",
+          "org_id",
+          "site_id",
+          "timestamp",
+          "type"
+        ],
+        "properties": {
+          "aps": {
+            "type": "array",
+            "description": "Representative AP MAC addresses related to this alarm event",
+            "items": {
+              "type": "string"
+            }
+          },
+          "bssids": {
+            "type": "array",
+            "description": "Representative BSSIDs related to this alarm event",
+            "items": {
+              "type": "string"
+            }
+          },
+          "count": {
+            "type": "integer",
+            "description": "If present, number of events of this type that occurred in the current interval; defaults to 1"
+          },
+          "event_id": {
+            "type": "string",
+            "description": "Unique identifier for this alarm webhook event",
+            "format": "uuid"
+          },
+          "for_site": {
+            "type": "boolean",
+            "description": "Whether this alarm event is scoped to a site rather than only to the organization"
+          },
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the alarm associated with this event",
+            "format": "uuid"
+          },
+          "last_seen": {
+            "type": "number",
+            "nullable": true,
+            "description": "Time when the most recent incident in the alarm window was seen, in epoch seconds",
+            "format": "double"
+          },
+          "node": {
+            "type": "string",
+            "description": "HA cluster node associated with this alarm event when applicable. enum: `node0`, `node1`.",
+            "enum": [
+              "node0",
+              "node1"
+            ]
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with this alarm event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with this alarm event",
+            "format": "uuid"
+          },
+          "ssids": {
+            "type": "array",
+            "description": "Representative wireless SSIDs related to this alarm event",
+            "items": {
+              "type": "string"
+            }
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when this alarm event was raised, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Alarm type key for this event"
+          },
+          "update": {
+            "type": "boolean",
+            "description": "Whether this payload updates an alarm event that was sent earlier; defaults to false"
+          }
+        }
+      }
+    },
+    {
+      "topic": "asset-raw-rssi",
+      "source": "asset_raw_rssi",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Raw RSSI sample reported for an asset or beacon packet",
+        "required": [],
+        "properties": {
+          "ap_loc": {
+            "type": "array",
+            "description": "Location coordinates of the reporting AP when available, updated about once per minute per client",
+            "items": {
+              "type": "number"
+            }
+          },
+          "beam": {
+            "type": "integer",
+            "description": "antenna index, clock-wise starting from the LED",
+            "minimum": 1,
+            "maximum": 9
+          },
+          "device_id": {
+            "type": "string",
+            "description": "Identifier of the AP or device that reported the raw RSSI sample",
+            "format": "uuid"
+          },
+          "ibeacon_major": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon major value decoded from the packet when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_minor": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon minor value decoded from the packet when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_uuid": {
+            "type": "string",
+            "nullable": true,
+            "description": "iBeacon UUID decoded from the packet when present",
+            "format": "uuid"
+          },
+          "is_asset": {
+            "type": "boolean",
+            "description": "Whether the advertising MAC address is recognized as an asset"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address for the asset or beacon that emitted the packet"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the reporting AP when location context is available",
+            "format": "uuid"
+          },
+          "mfg_company_id": {
+            "type": "integer",
+            "nullable": true,
+            "description": "optional, BLE manufacturing company ID"
+          },
+          "mfg_data": {
+            "type": "string",
+            "nullable": true,
+            "description": "optional, BLE manufacturing data in hex byte-string format (ie “112233AABBCC”)"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the raw RSSI sample",
+            "format": "uuid"
+          },
+          "rssi": {
+            "type": "integer",
+            "description": "Received signal strength of the packet at the reporting AP, in dBm"
+          },
+          "service_packets": {
+            "type": "array",
+            "description": "BLE service data packets decoded from the advertised payload",
+            "items": {
+              "type": "object",
+              "description": "BLE service data decoded from an asset raw RSSI packet",
+              "required": [],
+              "properties": {
+                "service_data": {
+                  "type": "string",
+                  "nullable": true,
+                  "description": "optional, data from service data"
+                },
+                "service_uuid": {
+                  "type": "string",
+                  "nullable": true,
+                  "description": "optional, UUID from service data"
+                }
+              }
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the raw RSSI sample",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the raw RSSI sample was observed, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "audits",
+      "source": "audits",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [
+        "site_id"
+      ],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Audit log event recorded for an organization or site",
+        "required": [
+          "message",
+          "org_id",
+          "timestamp"
+        ],
+        "properties": {
+          "admin_id": {
+            "type": "string",
+            "nullable": true,
+            "description": "Admin user identifier associated with the log event",
+            "format": "uuid"
+          },
+          "admin_name": {
+            "type": "string",
+            "nullable": true,
+            "description": "Name of the admin that performs the action"
+          },
+          "after": {
+            "type": "object",
+            "description": "field values after the change",
+            "required": [],
+            "properties": {},
+            "open": true
+          },
+          "before": {
+            "type": "object",
+            "description": "field values prior to the change",
+            "required": [],
+            "properties": {},
+            "open": true
+          },
+          "device_id": {
+            "type": "string",
+            "nullable": true,
+            "description": "Device identifier associated with the log event",
+            "format": "uuid"
+          },
+          "for_site": {
+            "type": "boolean",
+            "description": "Whether this log event is scoped to a site"
+          },
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the log event",
+            "format": "uuid"
+          },
+          "message": {
+            "type": "string",
+            "description": "Human-readable log message describing the event"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the log event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "nullable": true,
+            "description": "Site associated with the log event, if any",
+            "format": "uuid"
+          },
+          "src_ip": {
+            "type": "string",
+            "description": "sender source IP address"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the log event occurred",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "client-info",
+      "source": "client_info",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [],
+      "enforcedByPolicy": [
+        "events",
+        "topic"
+      ],
+      "event": {
+        "type": "object",
+        "description": "Client identity and addressing details delivered by a `client-info` webhook",
+        "required": [],
+        "properties": {
+          "hostname": {
+            "type": "string",
+            "description": "Client hostname reported in the event"
+          },
+          "ip": {
+            "type": "string",
+            "description": "Client IP address reported in the event"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address reported in the event"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the client information event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the client information event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the client information event was generated, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "client-join",
+      "source": "client_join",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Wireless client association event delivered when a client joins a WLAN",
+        "required": [
+          "ap",
+          "ap_name",
+          "band",
+          "bssid",
+          "connect",
+          "connect_float",
+          "mac",
+          "org_id",
+          "rssi",
+          "site_id",
+          "site_name",
+          "ssid",
+          "timestamp",
+          "version",
+          "wlan_id"
+        ],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "MAC address of the AP the client connected to"
+          },
+          "ap_name": {
+            "type": "string",
+            "description": "user-friendly name of the AP the client connected to."
+          },
+          "band": {
+            "type": "string",
+            "description": "5GHz or 2.4GHz band"
+          },
+          "bssid": {
+            "type": "string",
+            "description": "WLAN radio BSSID that the client associated with"
+          },
+          "connect": {
+            "type": "integer",
+            "description": "Time when the client connected, in epoch seconds"
+          },
+          "connect_float": {
+            "type": "number",
+            "description": "Client connection timestamp with millisecond precision"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address that joined the WLAN"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the client join event",
+            "format": "uuid"
+          },
+          "rssi": {
+            "type": "number",
+            "description": "Signal strength when the client associated, in dBm"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the client join event",
+            "format": "uuid"
+          },
+          "site_name": {
+            "type": "string",
+            "description": "Site name associated with the client join event"
+          },
+          "ssid": {
+            "type": "string",
+            "description": "WLAN SSID that the client joined"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the client join event was generated, in epoch seconds",
+            "format": "double"
+          },
+          "version": {
+            "type": "number",
+            "description": "schema version of this message"
+          },
+          "wlan_id": {
+            "type": "string",
+            "description": "Unique identifier of the WLAN the client joined",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    {
+      "topic": "client-latency",
+      "source": "client_latency",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [],
+      "enforcedByPolicy": [
+        "events",
+        "topic"
+      ],
+      "event": {
+        "type": "object",
+        "description": "Site-level client latency metrics for authentication, DHCP, and DNS operations",
+        "required": [],
+        "properties": {
+          "avg_auth": {
+            "type": "number",
+            "description": "Average authentication latency observed during the reporting interval"
+          },
+          "avg_dhcp": {
+            "type": "number",
+            "description": "Average DHCP latency observed during the reporting interval"
+          },
+          "avg_dns": {
+            "type": "number",
+            "description": "Average DNS latency observed during the reporting interval"
+          },
+          "max_auth": {
+            "type": "number",
+            "description": "Maximum authentication latency observed during the reporting interval"
+          },
+          "max_dhcp": {
+            "type": "number",
+            "description": "Maximum DHCP latency observed during the reporting interval"
+          },
+          "max_dns": {
+            "type": "number",
+            "description": "Maximum DNS latency observed during the reporting interval"
+          },
+          "min_auth": {
+            "type": "number",
+            "description": "Minimum authentication latency observed during the reporting interval"
+          },
+          "min_dhcp": {
+            "type": "number",
+            "description": "Minimum DHCP latency observed during the reporting interval"
+          },
+          "min_dns": {
+            "type": "number",
+            "description": "Minimum DNS latency observed during the reporting interval"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the client latency metrics",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the client latency metrics",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the client latency metrics were reported, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "client-sessions",
+      "source": "client_sessions",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Wireless client session event delivered when a client roams or disconnects",
+        "required": [
+          "ap",
+          "ap_name",
+          "band",
+          "bssid",
+          "client_family",
+          "client_manufacture",
+          "client_model",
+          "client_os",
+          "connect",
+          "connect_float",
+          "disconnect",
+          "disconnect_float",
+          "duration",
+          "mac",
+          "next_ap",
+          "org_id",
+          "rssi",
+          "site_id",
+          "site_name",
+          "ssid",
+          "termination_reason",
+          "timestamp",
+          "version",
+          "wlan_id"
+        ],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "MAC address of the AP the client roamed or disconnected from"
+          },
+          "ap_name": {
+            "type": "string",
+            "description": "user-friendly name of the AP the client roamed or disconnected from."
+          },
+          "band": {
+            "type": "string",
+            "description": "5GHz or 2.4GHz band"
+          },
+          "bssid": {
+            "type": "string",
+            "description": "WLAN radio BSSID that the client was associated with"
+          },
+          "client_family": {
+            "type": "string",
+            "description": "Device family E.g. \"Mac\", \"iPhone\", \"Apple watch\""
+          },
+          "client_manufacture": {
+            "type": "string",
+            "description": "Device manufacturer E.g. \"Apple\""
+          },
+          "client_model": {
+            "type": "string",
+            "description": "Device model E.g. \"8+\", \"XS\""
+          },
+          "client_os": {
+            "type": "string",
+            "description": "Device operating system E.g. \"Mojave\", \"Windows 10\", \"Linux\""
+          },
+          "connect": {
+            "type": "integer",
+            "description": "Time when the client connected, in epoch seconds"
+          },
+          "connect_float": {
+            "type": "number",
+            "description": "Client connection timestamp with millisecond precision"
+          },
+          "disconnect": {
+            "type": "integer",
+            "description": "Time when the client disconnected, in epoch seconds"
+          },
+          "disconnect_float": {
+            "type": "number",
+            "description": "Client disconnect timestamp with millisecond precision"
+          },
+          "duration": {
+            "type": "integer",
+            "description": "Length of the roamed or completed client session indicated by the `termination_reason` value"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address for the roaming or disconnected session"
+          },
+          "next_ap": {
+            "type": "string",
+            "description": "the AP the client has roamed to."
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the client session event",
+            "format": "uuid"
+          },
+          "rssi": {
+            "type": "number",
+            "description": "Latest average RSSI before the user disconnects"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the client session event",
+            "format": "uuid"
+          },
+          "site_name": {
+            "type": "string",
+            "description": "Site name associated with the client session event"
+          },
+          "ssid": {
+            "type": "string",
+            "description": "WLAN SSID for the client session"
+          },
+          "termination_reason": {
+            "type": "integer",
+            "description": "1 disassociate - when the client disassociates. 2 inactive - when the client is timeout. 3 roamed - when the client is roamed between APs"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the client session event was generated, in epoch seconds",
+            "format": "double"
+          },
+          "version": {
+            "type": "number",
+            "description": "schema version of this message"
+          },
+          "wlan_id": {
+            "type": "string",
+            "description": "Unique identifier of the WLAN for the client session",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    {
+      "topic": "device-events",
+      "source": "device_events",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Device event payload returned by search and webhook APIs",
+        "required": [
+          "org_id",
+          "timestamp",
+          "type"
+        ],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "Deprecated AP MAC address field; use `mac` instead",
+            "deprecated": true
+          },
+          "ap_name": {
+            "type": "string",
+            "description": "Deprecated AP name field; use `device_name` instead",
+            "deprecated": true
+          },
+          "apfw": {
+            "type": "string",
+            "description": "AP firmware version associated with the device event"
+          },
+          "audit_id": {
+            "type": "string",
+            "description": "Audit log identifier associated with the device event",
+            "format": "uuid"
+          },
+          "bandwidth": {
+            "type": "integer",
+            "description": "Channel bandwidth associated with a radio event, in MHz"
+          },
+          "channel": {
+            "type": "integer",
+            "description": "RF channel associated with the device event"
+          },
+          "chassis_mac": {
+            "type": "string",
+            "description": "Chassis MAC address associated with the device event"
+          },
+          "count": {
+            "type": "integer",
+            "description": "Event count reported in the device event payload"
+          },
+          "device_name": {
+            "type": "string",
+            "description": "Name of the device associated with the event"
+          },
+          "device_type": {
+            "type": "string",
+            "description": "Device type associated with the event. enum: `ap`, `gateway`, `switch`.",
+            "enum": [
+              "ap",
+              "gateway",
+              "switch"
+            ]
+          },
+          "ev_type": {
+            "type": "string",
+            "description": "Advisory severity for the device event. enum: `notice`, `warn`.",
+            "enum": [
+              "notice",
+              "warn"
+            ]
+          },
+          "ext_ip": {
+            "type": "string",
+            "description": "External IP address reported for the device event"
+          },
+          "job_id": {
+            "type": "string",
+            "description": "Job identifier associated with a tunnel provisioning event (present when `includes`==`ext_tunnel`)",
+            "format": "uuid"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Device MAC address associated with the event"
+          },
+          "model": {
+            "type": "string",
+            "description": "Device model associated with the event"
+          },
+          "node": {
+            "type": "string",
+            "description": "Cluster node identifier associated with the device event"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization identifier associated with the device event",
+            "format": "uuid"
+          },
+          "port_id": {
+            "type": "string",
+            "description": "Port identifier associated with the device event"
+          },
+          "power": {
+            "type": "integer",
+            "description": "Transmit power associated with a radio event"
+          },
+          "pre_bandwidth": {
+            "type": "integer",
+            "description": "Previous channel bandwidth before an RRM change, in MHz"
+          },
+          "pre_channel": {
+            "type": "integer",
+            "description": "Previous RF channel before an RRM change"
+          },
+          "pre_power": {
+            "type": "integer",
+            "description": "Previous transmit power before an RRM change"
+          },
+          "pre_usage": {
+            "type": "integer",
+            "description": "Previous radio usage band before an RRM change"
+          },
+          "reason": {
+            "type": "string",
+            "description": "Optional reason text reported for the device event"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site identifier associated with the device event",
+            "format": "uuid"
+          },
+          "site_name": {
+            "type": "string",
+            "description": "Name of the site associated with the event"
+          },
+          "status": {
+            "type": "string",
+            "description": "Tunnel provisioning status for ext_tunnel events (e.g. `PROVISION_IN_PROGRESS`)"
+          },
+          "template_id": {
+            "type": "string",
+            "description": "Gateway template identifier associated with a tunnel provisioning event (present when `includes`==`ext_tunnel`)",
+            "format": "uuid"
+          },
+          "text": {
+            "type": "string",
+            "description": "Optional human-readable text for the device event"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the device event occurred",
+            "format": "double"
+          },
+          "tunnel_name": {
+            "type": "string",
+            "description": "Tunnel name associated with a tunnel provisioning event (present when `includes`==`ext_tunnel`)"
+          },
+          "type": {
+            "type": "string",
+            "description": "Device event type key"
+          },
+          "usage": {
+            "type": "integer",
+            "description": "Current radio usage band for an RRM event"
+          },
+          "version": {
+            "type": "string",
+            "description": "Firmware or software version associated with the device event"
+          }
+        }
+      }
+    },
+    {
+      "topic": "device-updowns",
+      "source": "device_updowns",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Device availability event delivered when a monitored AP changes up/down state",
+        "required": [
+          "ap",
+          "ap_name",
+          "org_id",
+          "site_id",
+          "site_name",
+          "timestamp",
+          "type"
+        ],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "MAC address for the AP whose availability changed"
+          },
+          "ap_name": {
+            "type": "string",
+            "description": "AP name for the device whose availability changed"
+          },
+          "for_site": {
+            "type": "boolean",
+            "description": "Whether this device up/down event is scoped to a site rather than only to the organization"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the device up/down event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the device up/down event",
+            "format": "uuid"
+          },
+          "site_name": {
+            "type": "string",
+            "description": "Site name associated with the device up/down event"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the device availability event occurred, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Reported up/down event type for the device"
+          }
+        }
+      }
+    },
+    {
+      "topic": "discovered-raw-rssi",
+      "source": "discovered_raw_rssi",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "topic"
+      ],
+      "enforcedByPolicy": [
+        "events"
+      ],
+      "event": {
+        "type": "object",
+        "description": "Raw RSSI sample reported for a passive BLE device packet",
+        "required": [
+          "beam",
+          "device_id",
+          "mac",
+          "map_id",
+          "org_id",
+          "rssi",
+          "site_id"
+        ],
+        "properties": {
+          "ap_loc": {
+            "type": "array",
+            "description": "Location coordinates of the reporting AP when available, updated about once per minute per client",
+            "items": {
+              "type": "number"
+            }
+          },
+          "beam": {
+            "type": "integer",
+            "description": "Antenna index, from 1-8, clock-wise starting from the LED"
+          },
+          "device_id": {
+            "type": "string",
+            "description": "Identifier of the AP that reported the raw RSSI sample",
+            "format": "uuid"
+          },
+          "ibeacon_major": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon major value decoded from the packet when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_minor": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon minor value decoded from the packet when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_uuid": {
+            "type": "string",
+            "nullable": true,
+            "description": "iBeacon UUID decoded from the packet when present",
+            "format": "uuid"
+          },
+          "is_asset": {
+            "type": "boolean",
+            "description": "Whether the advertising MAC address is recognized as an asset"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address for the passive BLE device or beacon that emitted the packet"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the reporting AP when location context is available",
+            "format": "uuid"
+          },
+          "mfg_company_id": {
+            "type": "string",
+            "description": "BLE manufacturing company ID"
+          },
+          "mfg_data": {
+            "type": "string",
+            "description": "BLE manufacturing data in hex byte-string format (ie: \"112233AABBCC\")"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the raw RSSI sample",
+            "format": "uuid"
+          },
+          "rssi": {
+            "type": "number",
+            "description": "Received signal strength of the packet at the reporting AP, in dBm"
+          },
+          "service_packets": {
+            "type": "array",
+            "description": "BLE service data packets decoded from the advertised payload",
+            "items": {
+              "type": "object",
+              "description": "Service data packet observed from an asset or beacon",
+              "required": [],
+              "properties": {
+                "service_data": {
+                  "type": "string",
+                  "description": "ata from service data"
+                },
+                "service_uuid": {
+                  "type": "string",
+                  "description": "UUID from service data"
+                }
+              }
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the raw RSSI sample",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the raw RSSI sample was observed, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "guest-authorizations",
+      "source": "guest_authorizations",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [],
+      "enforcedByPolicy": [
+        "events",
+        "topic"
+      ],
+      "event": {
+        "type": "object",
+        "description": "Guest portal authorization event with registration and WLAN context",
+        "required": [],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "MAC address of the AP handling the guest authorization"
+          },
+          "auth_method": {
+            "type": "string",
+            "description": "Guest portal authentication method used for this authorization event"
+          },
+          "authorized_expiring_time": {
+            "type": "integer",
+            "description": "Unix timestamp when the guest authorization expires"
+          },
+          "authorized_time": {
+            "type": "integer",
+            "description": "Unix timestamp when the guest authorization was granted"
+          },
+          "carrier": {
+            "type": "string",
+            "description": "Mobile carrier used when authentication relies on a cellular provider"
+          },
+          "client": {
+            "type": "string",
+            "description": "MAC address of the guest client device"
+          },
+          "company": {
+            "type": "string",
+            "description": "Guest company name provided during registration"
+          },
+          "email": {
+            "type": "string",
+            "description": "Guest email address provided during registration"
+          },
+          "field1": {
+            "type": "string",
+            "description": "Value submitted for custom guest field 1"
+          },
+          "field2": {
+            "type": "string",
+            "description": "Value submitted for custom guest field 2"
+          },
+          "field3": {
+            "type": "string",
+            "description": "Value submitted for custom guest field 3"
+          },
+          "field4": {
+            "type": "string",
+            "description": "Value submitted for custom guest field 4"
+          },
+          "mobile": {
+            "type": "string",
+            "description": "Guest mobile phone number provided during registration"
+          },
+          "name": {
+            "type": "string",
+            "description": "Full name provided by the guest during registration"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the guest authorization event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the guest authorization event",
+            "format": "uuid"
+          },
+          "sms_gateway": {
+            "type": "string",
+            "description": "SMS provider used for text-message authentication"
+          },
+          "sponsor_email": {
+            "type": "string",
+            "description": "Sponsor email address associated with the guest authorization"
+          },
+          "ssid": {
+            "type": "string",
+            "description": "WLAN SSID on which the guest was authorized"
+          },
+          "wlan_id": {
+            "type": "string",
+            "description": "WLAN identifier on which the guest was authorized"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location",
+      "source": "location",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Generic location update with map coordinates and optional BLE or Wi-Fi metadata",
+        "required": [
+          "id",
+          "map_id",
+          "site_id",
+          "timestamp",
+          "type",
+          "x",
+          "y"
+        ],
+        "properties": {
+          "battery_voltage": {
+            "type": "integer",
+            "description": "Battery voltage value reported by the located entity"
+          },
+          "eddystone_uid_instance": {
+            "type": "string",
+            "description": "Eddystone UID instance value advertised by the located entity"
+          },
+          "eddystone_uid_namespace": {
+            "type": "string",
+            "description": "Eddystone UID namespace value advertised by the located entity"
+          },
+          "eddystone_url_url": {
+            "type": "string",
+            "description": "Eddystone URL advertised by the located entity"
+          },
+          "ibeacon_major": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon major value advertised by the located entity when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_minor": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon minor value advertised by the located entity when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_uuid": {
+            "type": "string",
+            "nullable": true,
+            "description": "iBeacon UUID advertised by the located entity when present",
+            "format": "uuid"
+          },
+          "id": {
+            "type": "string",
+            "description": "Unique identifier for the located entity in this event",
+            "format": "uuid"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Located entity MAC address for this location event"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Identifier of the map where the location was calculated",
+            "format": "uuid"
+          },
+          "mfg_company_id": {
+            "type": "integer",
+            "description": "Optional, BLE manufacturing company ID"
+          },
+          "mfg_data": {
+            "type": "string",
+            "description": "Optional, BLE manufacturing data in hex byte-string format (ie \"112233AABBCC\")"
+          },
+          "name": {
+            "type": "string",
+            "description": "Client or asset display name, when available"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for this event"
+          },
+          "wifi_beacon_extended_info": {
+            "type": "array",
+            "description": "Extended Wi-Fi beacon metadata included with this location event",
+            "items": {
+              "type": "object",
+              "description": "Extended Wi-Fi beacon packet metadata with frame and sequence control fields",
+              "required": [],
+              "properties": {
+                "frame_ctrl": {
+                  "type": "integer",
+                  "description": "Frame control field of 802.11 header"
+                },
+                "payload": {
+                  "type": "string",
+                  "description": "Extended Info Payload associated with frame"
+                },
+                "seq_ctrl": {
+                  "type": "integer",
+                  "description": "Sequence control field of 802.11 header"
+                }
+              }
+            }
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the located entity, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the located entity, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location-asset",
+      "source": "location_asset",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Asset location update with map coordinates and optional BLE beacon metadata",
+        "required": [],
+        "properties": {
+          "battery_voltage": {
+            "type": "integer",
+            "description": "Battery voltage value reported by the asset tag"
+          },
+          "eddystone_uid_instance": {
+            "type": "string",
+            "description": "Eddystone UID instance value advertised by the asset tag"
+          },
+          "eddystone_uid_namespace": {
+            "type": "string",
+            "description": "Eddystone UID namespace value advertised by the asset tag"
+          },
+          "eddystone_url_url": {
+            "type": "string",
+            "description": "Eddystone URL advertised by the asset tag"
+          },
+          "ibeacon_major": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon major value advertised by the asset tag when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_minor": {
+            "type": "integer",
+            "nullable": true,
+            "description": "iBeacon minor value advertised by the asset tag when present",
+            "minimum": 1,
+            "maximum": 65535
+          },
+          "ibeacon_uuid": {
+            "type": "string",
+            "nullable": true,
+            "description": "iBeacon UUID advertised by the asset tag when present",
+            "format": "uuid"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Asset MAC address used as the location identifier"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map where the asset location was calculated",
+            "format": "uuid"
+          },
+          "mfg_company_id": {
+            "type": "integer",
+            "description": "Optional, BLE manufacturing company ID"
+          },
+          "mfg_data": {
+            "type": "string",
+            "description": "Optional, BLE manufacturing data in hex byte-string format (ie: \"112233AABBCC\")"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the asset location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the asset location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for the asset event; defaults to `asset`"
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the asset position, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the asset position, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location-centrak",
+      "source": "location_centrak",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "CenTrak location update with map coordinates and Wi-Fi beacon metadata",
+        "required": [],
+        "properties": {
+          "mac": {
+            "type": "string",
+            "description": "Device MAC address used as the CenTrak location identifier"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Identifier of the map where the CenTrak location was calculated"
+          },
+          "mfg_company_id": {
+            "type": "integer",
+            "description": "Optional, BLE manufacturing company ID"
+          },
+          "mfg_data": {
+            "type": "string",
+            "description": "Optional, BLE manufacturing data in hex byte-string format (i.e. \"112233AABBCC\")"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the CenTrak location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the CenTrak location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for the CenTrak event. enum: `wifi`.",
+            "enum": [
+              "wifi"
+            ]
+          },
+          "wifi_beacon_extended_info": {
+            "type": "array",
+            "description": "Extended Wi-Fi beacon metadata included with this CenTrak location event",
+            "items": {
+              "type": "object",
+              "description": "Extended Wi-Fi beacon packet metadata with frame and sequence control fields",
+              "required": [],
+              "properties": {
+                "frame_ctrl": {
+                  "type": "integer",
+                  "description": "Frame control field of 802.11 header"
+                },
+                "payload": {
+                  "type": "string",
+                  "description": "Extended Info Payload associated with frame"
+                },
+                "seq_ctrl": {
+                  "type": "integer",
+                  "description": "Sequence control field of 802.11 header"
+                }
+              }
+            }
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the CenTrak device, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the CenTrak device, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location-client",
+      "source": "location_client",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Connected Wi-Fi client location update with map coordinates",
+        "required": [],
+        "properties": {
+          "mac": {
+            "type": "string",
+            "description": "Connected client MAC address used as the location identifier"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map where the connected client location was calculated",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the connected client location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the connected client location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for the connected client event; defaults to `wifi`"
+          },
+          "wifi_beacon_extended_info": {
+            "type": "array",
+            "description": "Extended Wi-Fi beacon metadata included with this connected client location event",
+            "items": {
+              "type": "object",
+              "description": "Extended Wi-Fi beacon packet metadata with frame and sequence control fields",
+              "required": [],
+              "properties": {
+                "frame_ctrl": {
+                  "type": "integer",
+                  "description": "Frame control field of 802.11 header"
+                },
+                "payload": {
+                  "type": "string",
+                  "description": "Extended Info Payload associated with frame"
+                },
+                "seq_ctrl": {
+                  "type": "integer",
+                  "description": "Sequence control field of 802.11 header"
+                }
+              }
+            }
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the connected client, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the connected client, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location-sdk",
+      "source": "location_sdk",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "SDK client location update with map coordinates",
+        "required": [],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the SDK client for this location event",
+            "format": "uuid"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map where the SDK client location was calculated",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string",
+            "description": "Display name of the SDK client when available"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the SDK client location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the SDK client location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for the SDK client event; defaults to `sdk`"
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the SDK client, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the SDK client, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "location-unclient",
+      "source": "location_unclient",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Unconnected Wi-Fi client location update with map coordinates",
+        "required": [],
+        "properties": {
+          "mac": {
+            "type": "string",
+            "description": "Unconnected client MAC address used as the location identifier"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map where the unconnected client location was calculated",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the unconnected client location event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the unconnected client location was calculated, in epoch seconds",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "Location object type for the unconnected client event; defaults to `wifi`"
+          },
+          "wifi_beacon_extended_info": {
+            "type": "array",
+            "description": "Extended Wi-Fi beacon metadata included with this unconnected client location event",
+            "items": {
+              "type": "object",
+              "description": "Extended Wi-Fi beacon packet metadata with frame and sequence control fields",
+              "required": [],
+              "properties": {
+                "frame_ctrl": {
+                  "type": "integer",
+                  "description": "Frame control field of 802.11 header"
+                },
+                "payload": {
+                  "type": "string",
+                  "description": "Extended Info Payload associated with frame"
+                },
+                "seq_ctrl": {
+                  "type": "integer",
+                  "description": "Sequence control field of 802.11 header"
+                }
+              }
+            }
+          },
+          "x": {
+            "type": "number",
+            "description": "Horizontal map coordinate of the unconnected client, in meters",
+            "format": "double"
+          },
+          "y": {
+            "type": "number",
+            "description": "Vertical map coordinate of the unconnected client, in meters",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "minis-application",
+      "source": "minis_application",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Marvis Minis application synthetic test result",
+        "required": [],
+        "properties": {
+          "device_mac": {
+            "type": "string",
+            "description": "MAC address of the device"
+          },
+          "ip": {
+            "type": "string",
+            "description": "Destination IP address used for the application test"
+          },
+          "latency": {
+            "type": "integer",
+            "description": "Application test latency measured in milliseconds"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the Minis application test result",
+            "format": "uuid"
+          },
+          "probe_name": {
+            "type": "string",
+            "description": "Name of the probe"
+          },
+          "probe_type": {
+            "type": "string",
+            "description": "Probe category used for the Minis application test"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the Minis application test result",
+            "format": "uuid"
+          },
+          "src_ip": {
+            "type": "string",
+            "description": "Source IP address of the test"
+          },
+          "success": {
+            "type": "boolean",
+            "description": "Whether the test was successful"
+          },
+          "test_type": {
+            "type": "string",
+            "description": "Synthetic test type used for the Minis application result. enum: `application`, `curl`, `icmp`, `reachability`, `tcp`.",
+            "enum": [
+              "application",
+              "curl",
+              "icmp",
+              "reachability",
+              "tcp"
+            ]
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the Minis application test result was reported, in epoch seconds",
+            "format": "double"
+          },
+          "vlan": {
+            "type": "integer",
+            "description": "Network VLAN ID used for the application test"
+          }
+        }
+      }
+    },
+    {
+      "topic": "minis-reachability",
+      "source": "minis_reachability",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Marvis Minis reachability synthetic test result",
+        "required": [],
+        "properties": {
+          "avg_latency": {
+            "type": "number",
+            "description": "Average latency in milliseconds",
+            "format": "double"
+          },
+          "device_mac": {
+            "type": "string",
+            "description": "MAC address of the device performing the test"
+          },
+          "loss_percentage": {
+            "type": "number",
+            "description": "Percentage of packets lost during the reachability test",
+            "format": "double"
+          },
+          "max_latency": {
+            "type": "number",
+            "description": "Maximum latency in milliseconds",
+            "format": "double"
+          },
+          "min_latency": {
+            "type": "number",
+            "description": "Minimum latency in milliseconds",
+            "format": "double"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the Minis reachability test result",
+            "format": "uuid"
+          },
+          "probe_name": {
+            "type": "string",
+            "description": "Name of the probe"
+          },
+          "probe_target": {
+            "type": "string",
+            "description": "Target host or IP for the probe"
+          },
+          "probe_type": {
+            "type": "string",
+            "description": "Probe category used for the Minis reachability test"
+          },
+          "protocol": {
+            "type": "string",
+            "description": "Network protocol used for the reachability test"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the Minis reachability test result",
+            "format": "uuid"
+          },
+          "test_type": {
+            "type": "string",
+            "description": "Type of test performed"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the Minis reachability test result was reported, in epoch seconds",
+            "format": "double"
+          },
+          "vlan": {
+            "type": "integer",
+            "description": "Network VLAN ID used for the reachability test"
+          }
+        }
+      }
+    },
+    {
+      "topic": "mxedge-events",
+      "source": "mxedge_events",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Event reported for a Mist Edge appliance or service",
+        "required": [],
+        "properties": {
+          "audit_id": {
+            "type": "string",
+            "description": "Audit log identifier associated with this event, when available",
+            "format": "uuid"
+          },
+          "component": {
+            "type": "string",
+            "nullable": true,
+            "description": "Mist Edge component that reported the event, such as a power supply or fan"
+          },
+          "device_id": {
+            "type": "string",
+            "nullable": true,
+            "description": "Identifier of the device associated with the event, when available",
+            "format": "uuid"
+          },
+          "device_type": {
+            "type": "string",
+            "description": "Device type associated with the event"
+          },
+          "from_version": {
+            "type": "string",
+            "description": "Service version before an upgrade-related event"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Mist Edge MAC address associated with the event"
+          },
+          "mxcluster_id": {
+            "type": "string",
+            "description": "Mist Edge cluster identifier associated with the event"
+          },
+          "mxedge_id": {
+            "type": "string",
+            "description": "Mist Edge identifier associated with the event"
+          },
+          "mxedge_name": {
+            "type": "string",
+            "description": "Display name of the Mist Edge associated with the event"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Identifier of the org where the event occurred",
+            "format": "uuid"
+          },
+          "package": {
+            "type": "string",
+            "description": "Software package associated with the event"
+          },
+          "service": {
+            "type": "string",
+            "description": "Mist Edge service associated with the event"
+          },
+          "severity": {
+            "type": "string",
+            "description": "Event severity level reported for this Mist Edge event. enum: `normal`, `critical`, `high`, `warning`.",
+            "enum": [
+              "normal",
+              "critical",
+              "high",
+              "warning"
+            ]
+          },
+          "sys_info.usage": {
+            "type": "object",
+            "description": "System resource usage details associated with the event",
+            "required": [],
+            "properties": {
+              "resource": {
+                "type": "string",
+                "description": "System resource referenced by the event"
+              },
+              "severity": {
+                "type": "string",
+                "description": "Event severity for the system resource condition. enum: `normal`, `critical`, `high`, `warning`.",
+                "enum": [
+                  "normal",
+                  "critical",
+                  "high",
+                  "warning"
+                ]
+              }
+            }
+          },
+          "text": {
+            "type": "string",
+            "description": "Human-readable message describing the Mist Edge event"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the Mist Edge event occurred",
+            "format": "double"
+          },
+          "to_version": {
+            "type": "string",
+            "description": "Service version after an upgrade-related event"
+          },
+          "type": {
+            "type": "string",
+            "description": "Mist Edge event type code"
+          }
+        }
+      }
+    },
+    {
+      "topic": "nac-accounting",
+      "source": "nac_accounting",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [],
+      "enforcedByPolicy": [
+        "events",
+        "topic"
+      ],
+      "event": {
+        "type": "object",
+        "description": "NAC accounting event for a client session with traffic counters",
+        "required": [],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "MAC address of the AP the client roamed or disconnected from"
+          },
+          "auth_type": {
+            "type": "string",
+            "description": "Authentication method used for the NAC accounting session. enum: `cert`, `device-auth`, `eap-teap`, `eap-tls`, `eap-ttls`, `idp`, `mab`, `eap-peap`.",
+            "enum": [
+              "cert",
+              "device-auth",
+              "eap-teap",
+              "eap-tls",
+              "eap-ttls",
+              "idp",
+              "mab",
+              "eap-peap"
+            ]
+          },
+          "bssid": {
+            "type": "string",
+            "description": "Wireless BSSID used for the NAC accounting session"
+          },
+          "client_ip": {
+            "type": "string",
+            "description": "Client IP address observed for the NAC accounting session"
+          },
+          "client_type": {
+            "type": "string",
+            "description": "Client type E.g. \"wired\", \"wireless\", \"vty\""
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address for the NAC accounting session"
+          },
+          "nas_vendor": {
+            "type": "string",
+            "description": "NAS Device vendor name E.g. \"Juniper\", \"Cisco\""
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the NAC accounting event",
+            "format": "uuid"
+          },
+          "rx_pkts": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Number of packets received during the NAC accounting session",
+            "format": "int64"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the NAC accounting event",
+            "format": "uuid"
+          },
+          "ssid": {
+            "type": "string",
+            "description": "Wireless SSID used for the NAC accounting session"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the NAC accounting event was reported, in epoch seconds",
+            "format": "double"
+          },
+          "tx_pkts": {
+            "type": "integer",
+            "nullable": true,
+            "description": "Number of packets sent during the NAC accounting session",
+            "format": "int64"
+          },
+          "type": {
+            "type": "string",
+            "description": "NAC accounting event type, such as `ACCOUNTING_START`, `ACCOUNTING_UPDATE`, or `ACCOUNTING_STOP`"
+          },
+          "username": {
+            "type": "string",
+            "description": "Client-presented username for NAC authentication"
+          }
+        }
+      }
+    },
+    {
+      "topic": "nac-events",
+      "source": "nac_events",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [],
+      "enforcedByPolicy": [
+        "events",
+        "topic"
+      ],
+      "event": {
+        "type": "object",
+        "description": "NAC authentication event for a wired or wireless client",
+        "required": [],
+        "properties": {
+          "ap": {
+            "type": "string",
+            "description": "Access point MAC address for the client session"
+          },
+          "auth_type": {
+            "type": "string",
+            "description": "Authentication method used for the NAC event. enum: `cert`, `device-auth`, `eap-teap`, `eap-tls`, `eap-ttls`, `idp`, `mab`, `eap-peap`.",
+            "enum": [
+              "cert",
+              "device-auth",
+              "eap-teap",
+              "eap-tls",
+              "eap-ttls",
+              "idp",
+              "mab",
+              "eap-peap"
+            ]
+          },
+          "bssid": {
+            "type": "string",
+            "description": "Wireless BSSID used for the client session"
+          },
+          "client_type": {
+            "type": "string",
+            "description": "Access type for the NAC client event. enum: `wireless`, `wired`, `vty`.",
+            "enum": [
+              "wireless",
+              "wired",
+              "vty"
+            ]
+          },
+          "device_mac": {
+            "type": "string",
+            "description": "Network device MAC address for the AP or switch handling the client session"
+          },
+          "dryrun_nacrule_id": {
+            "type": "string",
+            "description": "Dry-run NAC rule ID that matched the event, when present",
+            "format": "uuid"
+          },
+          "dryrun_nacrule_matched": {
+            "type": "boolean",
+            "description": "Whether a dry-run NAC rule matched the event"
+          },
+          "idp_id": {
+            "type": "string",
+            "description": "Identity provider configuration ID used for the event",
+            "format": "uuid"
+          },
+          "idp_role": {
+            "type": "array",
+            "description": "Roles or groups returned by the identity provider",
+            "items": {
+              "type": "string"
+            }
+          },
+          "idp_username": {
+            "type": "string",
+            "description": "Username presented to the identity provider"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address for the NAC event"
+          },
+          "mxedge_id": {
+            "type": "string",
+            "description": "Mist Edge ID used to connect to cloud"
+          },
+          "nacrule_id": {
+            "type": "string",
+            "description": "NAC rule ID that matched the event",
+            "format": "uuid"
+          },
+          "nacrule_matched": {
+            "type": "boolean",
+            "description": "Whether a NAC rule matched the event"
+          },
+          "nas_vendor": {
+            "type": "string",
+            "description": "Vendor of the network access server"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Identifier of the org where the NAC event occurred",
+            "format": "uuid"
+          },
+          "port_id": {
+            "type": "string",
+            "description": "Switch port identifier where the NAC event occurred"
+          },
+          "port_type": {
+            "type": "string",
+            "description": "Access type of the port where the NAC event occurred. enum: `wireless`, `wired`, `vty`.",
+            "enum": [
+              "wireless",
+              "wired",
+              "vty"
+            ]
+          },
+          "random_mac": {
+            "type": "string",
+            "description": "Whether the client used a randomized MAC address. enum: `true`, `false`.",
+            "enum": [
+              "true",
+              "false"
+            ]
+          },
+          "resp_attrs": {
+            "type": "array",
+            "description": "RADIUS response attributes returned by NAC to the NAS",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Identifier of the site where the NAC event occurred",
+            "format": "uuid"
+          },
+          "ssid": {
+            "type": "string",
+            "description": "Wireless network SSID used for the NAC session"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the NAC event occurred",
+            "format": "double"
+          },
+          "type": {
+            "type": "string",
+            "description": "NAC event type code"
+          },
+          "usermac_label": {
+            "type": "array",
+            "description": "Labels derived from the usermac entry matched by the client",
+            "items": {
+              "type": "string"
+            }
+          },
+          "username": {
+            "type": "string",
+            "description": "Client-presented username for the NAC event"
+          },
+          "vlan": {
+            "type": "string",
+            "description": "Network VLAN name or ID returned for the NAC client"
+          },
+          "vlan_source": {
+            "type": "string",
+            "description": "Source of the assigned VLAN, for example `nactag` or `usermac`"
+          }
+        }
+      }
+    },
+    {
+      "topic": "occupancy-alerts",
+      "source": "occupancy_alerts",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Site-level occupancy alert batch containing one or more zone alerts",
+        "required": [
+          "site_id",
+          "site_name"
+        ],
+        "properties": {
+          "alert_events": {
+            "type": "array",
+            "description": "Occupancy zone alerts detected for this site around the same time",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "description": "Occupancy compliance alert for a single zone",
+              "required": [
+                "current_occupancy",
+                "map_id",
+                "occupancy_limit",
+                "org_id",
+                "timestamp",
+                "type",
+                "zone_id",
+                "zone_name"
+              ],
+              "properties": {
+                "current_occupancy": {
+                  "type": "integer",
+                  "description": "Current number of occupants detected in the zone"
+                },
+                "map_id": {
+                  "type": "string",
+                  "description": "Map associated with the occupancy zone",
+                  "format": "uuid"
+                },
+                "occupancy_limit": {
+                  "type": "integer",
+                  "description": "Configured occupancy limit for the zone"
+                },
+                "org_id": {
+                  "type": "string",
+                  "description": "Organization associated with the occupancy alert",
+                  "format": "uuid"
+                },
+                "timestamp": {
+                  "type": "number",
+                  "description": "Time when the occupancy alert was generated, in epoch seconds",
+                  "format": "double"
+                },
+                "type": {
+                  "type": "string",
+                  "description": "Occupancy compliance state reported for the zone. enum: `COMPLIANCE-OK`, `COMPLIANCE-VIOLATION`.",
+                  "enum": [
+                    "COMPLIANCE-OK",
+                    "COMPLIANCE-VIOLATION"
+                  ]
+                },
+                "zone_id": {
+                  "type": "string",
+                  "description": "Zone identifier associated with the occupancy alert",
+                  "format": "uuid"
+                },
+                "zone_name": {
+                  "type": "string",
+                  "description": "Zone name associated with the occupancy alert"
+                }
+              }
+            }
+          },
+          "for_site": {
+            "type": "boolean",
+            "description": "Whether this occupancy alert batch is scoped to a site rather than only to the organization"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the occupancy alert batch",
+            "format": "uuid"
+          },
+          "site_name": {
+            "type": "string",
+            "description": "Site name associated with the occupancy alert batch"
+          }
+        }
+      }
+    },
+    {
+      "topic": "ping",
+      "source": "ping",
+      "diagnostic": true,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Ping webhook event generated to verify webhook delivery",
+        "required": [
+          "id",
+          "name",
+          "site_id",
+          "timestamp"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "Unique identifier of the webhook ping event",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string",
+            "description": "Display name associated with the webhook ping event"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the webhook ping event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the webhook ping event was generated, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "rssizone",
+      "source": "rssizone",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [
+        "site_id"
+      ],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "RSSI zone transition event for a Wi-Fi, SDK, or asset client",
+        "required": [
+          "mac",
+          "map_id",
+          "rssizone_id",
+          "site_id",
+          "timestamp",
+          "trigger",
+          "type"
+        ],
+        "properties": {
+          "mac": {
+            "type": "string",
+            "description": "Client MAC address associated with the RSSI zone event"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the RSSI zone event",
+            "format": "uuid"
+          },
+          "rssizone_id": {
+            "type": "string",
+            "description": "RSSI zone identifier associated with the event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the RSSI zone event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the RSSI zone transition was reported, in epoch seconds",
+            "format": "double"
+          },
+          "trigger": {
+            "type": "string",
+            "description": "Whether the client entered or exited the RSSI zone. enum: `enter`, `exit`.",
+            "enum": [
+              "enter",
+              "exit"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "description": "Client type reported for the RSSI zone event. enum: `asset`, `sdk`, `wifi`.",
+            "enum": [
+              "asset",
+              "sdk",
+              "wifi"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "topic": "sdkclient-scan-data",
+      "source": "sdkclient_scan_data",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "topic",
+        "events"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "SDK client connection state and background Wi-Fi scan observations",
+        "required": [
+          "connection_ap",
+          "connection_band",
+          "connection_channel",
+          "connection_bssid",
+          "mac",
+          "connection_rssi",
+          "site_id"
+        ],
+        "properties": {
+          "connection_ap": {
+            "type": "string",
+            "description": "MAC address of the AP the client is connected to"
+          },
+          "connection_band": {
+            "type": "string",
+            "description": "5GHz or 2.4GHz band, of the BSSID the client is connected to"
+          },
+          "connection_bssid": {
+            "type": "string",
+            "description": "Connected AP BSSID for the SDK client"
+          },
+          "connection_channel": {
+            "type": "integer",
+            "description": "Channel of the band the client is connected to"
+          },
+          "connection_rssi": {
+            "type": "number",
+            "description": "RSSI of the client’s connection to the AP/BSSID"
+          },
+          "last_seen": {
+            "type": "number",
+            "nullable": true,
+            "description": "Time when the SDK client scan data was last observed, in epoch seconds",
+            "format": "double"
+          },
+          "mac": {
+            "type": "string",
+            "description": "SDK client MAC address"
+          },
+          "scan_data": {
+            "type": "array",
+            "description": "Background Wi-Fi scan observations reported by the SDK client",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "description": "Single BSSID observation from an SDK client's background Wi-Fi scan",
+              "required": [
+                "ap",
+                "bssid",
+                "band",
+                "channel",
+                "rssi",
+                "ssid",
+                "timestamp"
+              ],
+              "properties": {
+                "ap": {
+                  "type": "string",
+                  "description": "MAC address of the AP associated with the BSSID scanned"
+                },
+                "band": {
+                  "type": "string",
+                  "description": "Radio band on which the SDK client scanned the BSSID. enum: `2.4`, `5`.",
+                  "enum": [
+                    "2.4",
+                    "5"
+                  ],
+                  "minLength": 1
+                },
+                "bssid": {
+                  "type": "string",
+                  "description": "Scanned BSSID found during the SDK client's background Wi-Fi scan"
+                },
+                "channel": {
+                  "type": "integer",
+                  "description": "Radio channel found in the SDK client's background scan"
+                },
+                "rssi": {
+                  "type": "number",
+                  "description": "Signal strength measured by the SDK client for the scanned BSSID"
+                },
+                "ssid": {
+                  "type": "string",
+                  "description": "Network SSID containing the BSSID scanned by the SDK client"
+                },
+                "timestamp": {
+                  "type": "number",
+                  "description": "Time when the SDK client scan observation was recorded, in epoch seconds",
+                  "format": "double"
+                }
+              }
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the SDK client scan data event",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    {
+      "topic": "site-sle",
+      "source": "site_sle",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Site-level Wi-Fi SLE score snapshot",
+        "required": [],
+        "properties": {
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the site SLE score event",
+            "format": "uuid"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the SLE score event",
+            "format": "uuid"
+          },
+          "sle": {
+            "type": "object",
+            "description": "Service-level experience scores reported for the site",
+            "required": [],
+            "properties": {
+              "ap-availability": {
+                "type": "number",
+                "description": "Wireless AP availability SLE score for the site"
+              },
+              "successful-connect": {
+                "type": "number",
+                "description": "Connection success SLE score for the site"
+              },
+              "time-to-connect": {
+                "type": "number",
+                "description": "Client connection-time SLE score for the site"
+              }
+            }
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the site SLE scores were reported, in epoch seconds",
+            "format": "double"
+          }
+        }
+      }
+    },
+    {
+      "topic": "wifi-conn-raw",
+      "source": "wifi_conn_raw",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Raw packet observation for a connected Wi-Fi client",
+        "required": [],
+        "properties": {
+          "ap_id": {
+            "type": "string",
+            "description": "AP MAC address that reported the connected client packet"
+          },
+          "ap_loc": {
+            "type": "array",
+            "description": "Location coordinates of the reporting AP when available, updated about once per minute per client",
+            "items": {
+              "type": "number"
+            }
+          },
+          "client_id": {
+            "type": "string",
+            "description": "Client MAC address that emitted the connected Wi-Fi packet"
+          },
+          "connected_site": {
+            "type": "boolean",
+            "description": "Whether the client is connected to the reporting site"
+          },
+          "extended_info_list": {
+            "type": "array",
+            "description": "Extended telemetry packets decoded from the connected Wi-Fi client payload",
+            "items": {
+              "type": "object",
+              "description": "Extended telemetry details decoded from a connected Wi-Fi packet",
+              "required": [],
+              "properties": {
+                "frame_ctrl": {
+                  "type": "integer",
+                  "description": "IEEE 802.11 frame control value from the telemetry packet"
+                },
+                "payload": {
+                  "type": "string",
+                  "description": "Raw telemetry payload carried by the connected Wi-Fi packet"
+                },
+                "sequence_ctrl": {
+                  "type": "integer",
+                  "description": "IEEE 802.11 sequence control value from the telemetry packet"
+                }
+              }
+            }
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the reporting AP when location context is available",
+            "format": "uuid"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the connected Wi-Fi raw event",
+            "format": "uuid"
+          },
+          "packets": {
+            "type": "array",
+            "description": "RSSI packet observations reported for the connected Wi-Fi client",
+            "items": {
+              "type": "object",
+              "description": "RSSI observation for a connected Wi-Fi client packet",
+              "required": [],
+              "properties": {
+                "band": {
+                  "type": "string",
+                  "description": "Radio band on which the connected Wi-Fi packet was observed"
+                },
+                "rssi": {
+                  "type": "integer",
+                  "description": "Received signal strength of the connected Wi-Fi packet at the reporting AP, in dBm"
+                }
+              }
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the connected Wi-Fi raw event",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    {
+      "topic": "wifi-unconn-raw",
+      "source": "wifi_unconn_raw",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Raw packet observation for an unconnected Wi-Fi client",
+        "required": [],
+        "properties": {
+          "ap_id": {
+            "type": "string",
+            "description": "AP MAC address that reported the unconnected client packet"
+          },
+          "ap_loc": {
+            "type": "array",
+            "description": "Location coordinates of the reporting AP when available, updated about once per minute per client",
+            "items": {
+              "type": "number"
+            }
+          },
+          "client_id": {
+            "type": "string",
+            "description": "Client MAC address that emitted the unconnected Wi-Fi packet"
+          },
+          "connected_site": {
+            "type": "boolean",
+            "description": "Whether the observed client is connected to the reporting site"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the reporting AP when location context is available",
+            "format": "uuid"
+          },
+          "org_id": {
+            "type": "string",
+            "description": "Organization associated with the unconnected Wi-Fi raw event",
+            "format": "uuid"
+          },
+          "packets": {
+            "type": "array",
+            "description": "RSSI packet observations reported for the unconnected Wi-Fi client",
+            "items": {
+              "type": "object",
+              "description": "RSSI observation for an unconnected Wi-Fi client packet",
+              "required": [],
+              "properties": {
+                "band": {
+                  "type": "string",
+                  "description": "Radio band on which the unconnected Wi-Fi packet was observed"
+                },
+                "rssi": {
+                  "type": "integer",
+                  "description": "Received signal strength of the unconnected Wi-Fi packet at the reporting AP, in dBm"
+                }
+              }
+            }
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the unconnected Wi-Fi raw event",
+            "format": "uuid"
+          }
+        }
+      }
+    },
+    {
+      "topic": "zone",
+      "source": "zone",
+      "diagnostic": false,
+      "managedRegistration": false,
+      "method": "POST",
+      "contentType": "application/json",
+      "acknowledgment": 200,
+      "signatureHeader": "X-Mist-Signature-v2",
+      "nullableScope": [],
+      "exampleWarnings": [],
+      "required": [
+        "events",
+        "topic"
+      ],
+      "oasRequired": [
+        "events",
+        "topic"
+      ],
+      "enforcedByPolicy": [],
+      "event": {
+        "type": "object",
+        "description": "Zone enter or exit event for a Wi-Fi client, SDK client, or asset",
+        "required": [
+          "map_id",
+          "site_id",
+          "timestamp",
+          "trigger",
+          "type",
+          "zone_id"
+        ],
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "description": "Only if `type`==`asset`. UUID of named asset",
+            "format": "uuid"
+          },
+          "id": {
+            "type": "string",
+            "description": "Only if `type`==`sdk`. UUID of the SDK Client",
+            "format": "uuid"
+          },
+          "mac": {
+            "type": "string",
+            "description": "Client or asset MAC address associated with the zone event"
+          },
+          "map_id": {
+            "type": "string",
+            "description": "Map associated with the zone event",
+            "format": "uuid"
+          },
+          "name": {
+            "type": "string",
+            "description": "Display name of the client or asset, when available"
+          },
+          "site_id": {
+            "type": "string",
+            "description": "Site associated with the zone event",
+            "format": "uuid"
+          },
+          "timestamp": {
+            "type": "number",
+            "description": "Time when the zone transition was reported, in epoch seconds",
+            "format": "double"
+          },
+          "trigger": {
+            "type": "string",
+            "description": "Whether the client or asset entered or exited the zone. enum: `enter`, `exit`.",
+            "enum": [
+              "enter",
+              "exit"
+            ]
+          },
+          "type": {
+            "type": "string",
+            "description": "Client or asset type reported for the zone event. enum: `asset`, `sdk`, `wifi`.",
+            "enum": [
+              "asset",
+              "sdk",
+              "wifi"
+            ]
+          },
+          "zone_id": {
+            "type": "string",
+            "description": "Zone identifier associated with the event",
+            "format": "uuid"
+          }
+        }
+      }
+    }
+  ]
+}

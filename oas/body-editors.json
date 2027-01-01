@@ -1,0 +1,12 @@
+{
+  "operations": {
+    "createOrgSite": ["name", "address", "country_code", "timezone", "notes", "sitegroup_ids", "latlng", "networktemplate_id", "rftemplate_id", "gatewaytemplate_id", "alarmtemplate_id"],
+    "updateSiteInfo": ["name", "address", "country_code", "timezone", "notes", "sitegroup_ids", "latlng", "networktemplate_id", "rftemplate_id", "gatewaytemplate_id", "alarmtemplate_id"],
+    "createSiteWlan": ["ssid", "enabled", "hide_ssid", "bands", "isolation", "vlan_enabled", "vlan_id"],
+    "updateSiteWlan": ["ssid", "enabled", "hide_ssid", "bands", "isolation", "vlan_enabled", "vlan_id"],
+    "createOrgNetwork": ["name", "vlan_id", "subnet", "gateway", "isolation", "zone_id"],
+    "updateOrgNetwork": ["name", "vlan_id", "subnet", "gateway", "isolation", "zone_id"],
+    "createOrgWebhook": ["name", "url", "enabled", "topics", "verify_cert", "single_event_per_message", "assetfilter_ids"],
+    "updateOrgWebhook": ["name", "url", "enabled", "topics", "verify_cert", "single_event_per_message", "assetfilter_ids"]
+  }
+}

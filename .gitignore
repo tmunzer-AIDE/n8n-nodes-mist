@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.local/
+artifacts/
+release/check-*/
+.DS_Store
+.env*
+*.pem
+*.key
+*.sqlite*
+*.jsonl

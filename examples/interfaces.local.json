@@ -1,0 +1,628 @@
+{
+  "name": "Mist — Device interfaces (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-lan",
+        "operation": "showSiteDeviceArpTable",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000016"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteDeviceArpTable": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1.0",
+            "cachedResultName": "ge-0/0/1.0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-showSiteDeviceArpTable",
+      "name": "Arp Table"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-common",
+        "operation": "showSiteDeviceDot1xTable",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000016"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteDeviceDot1xTable": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1.0",
+            "cachedResultName": "ge-0/0/1.0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ],
+      "id": "preview-showSiteDeviceDot1xTable",
+      "name": "Dot1x Table"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-common",
+        "operation": "showSiteDeviceEvpnDatabase",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000016"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteDeviceEvpnDatabase": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1.0",
+            "cachedResultName": "ge-0/0/1.0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        780,
+        0
+      ],
+      "id": "preview-showSiteDeviceEvpnDatabase",
+      "name": "Evpn Database"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-common",
+        "operation": "showSiteDeviceMacTable",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000016"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteDeviceMacTable": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1.0",
+            "cachedResultName": "ge-0/0/1.0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "preview-showSiteDeviceMacTable",
+      "name": "Mac Table"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-wan",
+        "operation": "showSiteGatewayOspfInterfaces",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000014"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteGatewayOspfInterfaces": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1300,
+        0
+      ],
+      "id": "preview-showSiteGatewayOspfInterfaces",
+      "name": "Ospf Interfaces"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:utilities-wan",
+        "operation": "showSiteGatewayOspfNeighbors",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000014"
+        },
+        "bodyMode": "fields",
+        "bodyFields_showSiteGatewayOspfNeighbors": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1560,
+        0
+      ],
+      "id": "preview-showSiteGatewayOspfNeighbors",
+      "name": "Ospf Neighbors"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices",
+        "operation": "updateSiteDevice",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000014"
+        },
+        "bodyMode": "fields",
+        "bodyFields_updateSiteDevice": {
+          "device_gateway": {
+            "port_mirroring": {
+              "port_mirror": {
+                "ingress_port_ids_selection": {
+                  "selection": {
+                    "ids": [
+                      {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "ge-0/0/1",
+                        "cachedResultName": "ge-0/0/1"
+                      },
+                      {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "ge-0/0/2",
+                        "cachedResultName": "ge-0/0/2"
+                      }
+                    ]
+                  }
+                },
+                "output_port_id_selection": {
+                  "__rl": true,
+                  "mode": "list",
+                  "value": "ge-0/0/3",
+                  "cachedResultName": "ge-0/0/3"
+                }
+              }
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1820,
+        0
+      ],
+      "id": "preview-updateSiteDevice",
+      "name": "Mirror Gateway Ports"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:insights",
+        "operation": "getSiteInsightMetricsForDevice",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_mac": "020000000001",
+        "path_metric": "rx_bytes",
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "eth0",
+            "cachedResultName": "eth0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        2080,
+        0
+      ],
+      "id": "preview-getSiteInsightMetricsForDevice",
+      "name": "Device Insights"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:insights",
+        "operation": "getSiteInsightMetricsForGateway",
+        "query_metrics": "tx_bps,rx_bps",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000014"
+        },
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        2340,
+        0
+      ],
+      "id": "preview-getSiteInsightMetricsForGateway",
+      "name": "Gateway Insights"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:insights",
+        "operation": "getSiteInsightMetricsForMxEdge",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_mac": "020000000005",
+        "path_metric": "rx_bytes",
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "port0",
+            "cachedResultName": "port0"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        2600,
+        0
+      ],
+      "id": "preview-getSiteInsightMetricsForMxEdge",
+      "name": "Mx Edge Insights"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:insights",
+        "operation": "getSiteInsightMetricsForSwitch",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "50000000-0000-4000-8000-000000000001"
+        },
+        "path_device_mac": "020000000003",
+        "path_metric": "rx_bytes",
+        "queryParameters": {
+          "port_id_selection": {
+            "__rl": true,
+            "mode": "list",
+            "value": "ge-0/0/1",
+            "cachedResultName": "ge-0/0/1"
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        2860,
+        0
+      ],
+      "id": "preview-getSiteInsightMetricsForSwitch",
+      "name": "Switch Insights"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Arp Table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Arp Table": {
+      "main": [
+        [
+          {
+            "node": "Dot1x Table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dot1x Table": {
+      "main": [
+        [
+          {
+            "node": "Evpn Database",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Evpn Database": {
+      "main": [
+        [
+          {
+            "node": "Mac Table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mac Table": {
+      "main": [
+        [
+          {
+            "node": "Ospf Interfaces",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ospf Interfaces": {
+      "main": [
+        [
+          {
+            "node": "Ospf Neighbors",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ospf Neighbors": {
+      "main": [
+        [
+          {
+            "node": "Mirror Gateway Ports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mirror Gateway Ports": {
+      "main": [
+        [
+          {
+            "node": "Device Insights",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Device Insights": {
+      "main": [
+        [
+          {
+            "node": "Gateway Insights",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gateway Insights": {
+      "main": [
+        [
+          {
+            "node": "Mx Edge Insights",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mx Edge Insights": {
+      "main": [
+        [
+          {
+            "node": "Switch Insights",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

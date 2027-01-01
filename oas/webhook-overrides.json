@@ -1,0 +1,11 @@
+{
+  "diagnostic": ["ping"],
+  "requireEnvelope": {
+    "client-info": ["events", "topic"],
+    "client-latency": ["events", "topic"],
+    "discovered-raw-rssi": ["events"],
+    "guest-authorizations": ["events", "topic"],
+    "nac-accounting": ["events", "topic"],
+    "nac-events": ["events", "topic"]
+  }
+}

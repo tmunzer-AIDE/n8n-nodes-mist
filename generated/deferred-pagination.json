@@ -1,0 +1,234 @@
+{
+  "version": "2611.1.5",
+  "operations": [
+    {
+      "id": "getSiteSiteRfdiagRecording",
+      "path": "/api/v1/sites/{site_id}/rfdiags",
+      "review": "prerequisite",
+      "flags": 12,
+      "reason": "Requires existing RF diagnostics. Do not start a recording.",
+      "required": [
+        "site_id"
+      ],
+      "shape": "array"
+    },
+    {
+      "id": "listInstallerListOfRecentlyClaimedDevices",
+      "path": "/api/v1/installer/orgs/{org_id}/devices",
+      "review": "prerequisite",
+      "flags": 20,
+      "reason": "Installer context required.",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listMspOrgStats",
+      "path": "/api/v1/msps/{msp_id}/stats/orgs",
+      "review": "prerequisite",
+      "flags": 2,
+      "reason": "MSP access and identifier required.",
+      "required": [
+        "msp_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgJsiDevices",
+      "path": "/api/v1/orgs/{org_id}/jsi/devices",
+      "review": "prerequisite",
+      "flags": 6,
+      "reason": "Confirm linked JSI account and lab inventory.",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgJsiPastPurchases",
+      "path": "/api/v1/orgs/{org_id}/jsi/inventory",
+      "review": "manual",
+      "flags": 6,
+      "reason": "Commercial data",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgMxEdgeClusters",
+      "path": "/api/v1/orgs/{org_id}/mxclusters",
+      "review": "manual",
+      "flags": 26,
+      "reason": "Sensitive configuration",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgNacPortals",
+      "path": "/api/v1/orgs/{org_id}/nacportals",
+      "review": "manual",
+      "flags": 28,
+      "reason": "Secrets and access control",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgPmaDashboards",
+      "path": "/api/v1/orgs/{org_id}/pma/dashboards",
+      "review": "prerequisite",
+      "flags": 4,
+      "reason": "Confirm Premium Analytics entitlement and dashboard.",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgPskPortals",
+      "path": "/api/v1/orgs/{org_id}/pskportals",
+      "review": "manual",
+      "flags": 19,
+      "reason": "Secrets and access control",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgPsks",
+      "path": "/api/v1/orgs/{org_id}/psks",
+      "review": "manual",
+      "flags": 15,
+      "reason": "Secrets and access control",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgSecPolicies",
+      "path": "/api/v1/orgs/{org_id}/secpolicies",
+      "review": "manual",
+      "flags": 108,
+      "reason": "Sensitive configuration",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgSsoRoles",
+      "path": "/api/v1/orgs/{org_id}/ssoroles",
+      "review": "manual",
+      "flags": 2,
+      "reason": "Secrets and access control",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgSsos",
+      "path": "/api/v1/orgs/{org_id}/ssos",
+      "review": "manual",
+      "flags": 32,
+      "reason": "Secrets and access control",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgWebhooks",
+      "path": "/api/v1/orgs/{org_id}/webhooks",
+      "review": "webhook",
+      "flags": 22,
+      "reason": "Previously read. Leave webhook work deferred.",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listOrgWxTunnels",
+      "path": "/api/v1/orgs/{org_id}/wxtunnels",
+      "review": "manual",
+      "flags": 10,
+      "reason": "Sensitive configuration",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listSiteMxEdges",
+      "path": "/api/v1/sites/{site_id}/mxedges",
+      "review": "emptyInventory",
+      "flags": 38,
+      "reason": "Only after a fresh complete empty parent inventory and verified site ownership.",
+      "required": [
+        "site_id"
+      ],
+      "shape": "object",
+      "inventory": {
+        "sites": "listOrgSites",
+        "parent": "listOrgMxEdges",
+        "child": "listSiteMxEdges",
+        "filters": {
+          "for_site": "any"
+        },
+        "row": "mxedge"
+      }
+    },
+    {
+      "id": "listSitePsks",
+      "path": "/api/v1/sites/{site_id}/psks",
+      "review": "manual",
+      "flags": 15,
+      "reason": "Secrets and access control",
+      "required": [
+        "site_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listSiteWebhooks",
+      "path": "/api/v1/sites/{site_id}/webhooks",
+      "review": "webhook",
+      "flags": 22,
+      "reason": "Operator-deferred webhook work.",
+      "required": [
+        "site_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "listSiteWxTunnels",
+      "path": "/api/v1/sites/{site_id}/wxtunnels",
+      "review": "manual",
+      "flags": 10,
+      "reason": "Sensitive configuration",
+      "required": [
+        "site_id"
+      ],
+      "shape": "object"
+    },
+    {
+      "id": "searchOrgUserMacs",
+      "path": "/api/v1/orgs/{org_id}/usermacs/search",
+      "review": "prerequisite",
+      "flags": 6,
+      "reason": "Dedicated synthetic records and an approved exact MAC filter.",
+      "required": [
+        "org_id"
+      ],
+      "shape": "object"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "name": "Mist — Preview mock policies",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:rfdiags",
+        "operation": "startSiteRecording",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "body": "{\"name\":\"Lab Radio\",\"type\":\"client\",\"mac\":\"020000001123\",\"duration\":180}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        0
+      ],
+      "id": "preview-startSiteRecording",
+      "name": "Start Recording"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:rfdiags",
+        "operation": "getSiteRfdiagRecording",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "path_rfdiag_id": "={{ $json.id }}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        590,
+        0
+      ],
+      "id": "preview-getSiteRfdiagRecording",
+      "name": "Recording by ID"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:maps-auto-placement",
+        "operation": "runSiteApAutoplacement",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "path_map_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000018"
+        },
+        "body": "{\"dryrun\":true,\"macs\":[\"020000001123\",\"020000001124\"]}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        180
+      ],
+      "id": "preview-runSiteApAutoplacement",
+      "name": "Placement Dry Run"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:devices-wireless",
+        "operation": "setSiteDeviceIotPort",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        },
+        "path_device_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000019"
+        },
+        "body": "{\"A1\":1,\"DO\":0}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        360
+      ],
+      "id": "preview-setSiteDeviceIotPort",
+      "name": "Output Pins"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:tickets",
+        "operation": "listOrgTickets",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        },
+        "queryParameters": {
+          "start": "1735776000",
+          "end": "1735779600"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        540
+      ],
+      "id": "preview-listOrgTickets",
+      "name": "Ticket Window"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:device-profiles",
+        "operation": "listSiteDeviceProfilesDerived",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000017"
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        720
+      ],
+      "id": "preview-listSiteDeviceProfilesDerived",
+      "name": "Local and Inherited"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:integration-skyatp",
+        "operation": "udpateOrgAtpAllowedList",
+        "executionMode": "preview",
+        "previewOutput": "mock",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000020"
+        },
+        "body": "{\"domains\":[{\"value\":\"lab.example.test\",\"comment\":\"Synthetic note\"}],\"ip\":[{\"value\":\"192.0.2.10\"}]}"
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        300,
+        900
+      ],
+      "id": "preview-udpateOrgAtpAllowedList",
+      "name": "Network Entries"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Start Recording",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Placement Dry Run",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Output Pins",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Ticket Window",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Local and Inherited",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Network Entries",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Start Recording": {
+      "main": [
+        [
+          {
+            "node": "Recording by ID",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

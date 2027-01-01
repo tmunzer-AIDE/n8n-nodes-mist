@@ -1,0 +1,160 @@
+{
+  "name": "Mist — Lookup-only parents in repeated privileges",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "msps",
+        "resource": "msps:admins",
+        "operation": "inviteMspAdmin",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "path_msp_id": {
+          "__rl": true,
+          "mode": "id",
+          "value": "50000000-0000-4000-8000-000000000010"
+        },
+        "bodyMode": "fields",
+        "bodyFields_inviteMspAdmin": {
+          "privileges": {
+            "entry": [
+              {
+                "scope": "site",
+                "role": "read",
+                "_optional": {
+                  "site_id_selection": {
+                    "selection": {
+                      "lookupParent": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000001501",
+                        "cachedResultName": "One"
+                      },
+                      "id": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000000112",
+                        "cachedResultName": "North Office Site"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "scope": "site",
+                "role": "read",
+                "_optional": {
+                  "site_id_selection": {
+                    "selection": {
+                      "lookupParent": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000001502",
+                        "cachedResultName": "Two"
+                      },
+                      "id": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000000113",
+                        "cachedResultName": "South Office Site"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "scope": "sitegroup",
+                "role": "read",
+                "_optional": {
+                  "sitegroup_ids_selection": {
+                    "selection": {
+                      "lookupParent": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000001501",
+                        "cachedResultName": "One"
+                      },
+                      "ids": [
+                        {
+                          "__rl": true,
+                          "mode": "list",
+                          "value": "00000000-0000-4000-8000-000000000114",
+                          "cachedResultName": "North Office Group"
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "scope": "sitegroup",
+                "role": "read",
+                "_optional": {
+                  "sitegroup_ids_selection": {
+                    "selection": {
+                      "lookupParent": {
+                        "__rl": true,
+                        "mode": "list",
+                        "value": "00000000-0000-4000-8000-000000001502",
+                        "cachedResultName": "Two"
+                      },
+                      "ids": [
+                        {
+                          "__rl": true,
+                          "mode": "list",
+                          "value": "00000000-0000-4000-8000-000000000115",
+                          "cachedResultName": "South Office Group"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "id": "preview-msp-privileges",
+      "name": "Preview MSP Privileges"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Preview MSP Privileges",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

@@ -1,0 +1,72 @@
+{
+  "name": "Mist REST Preview",
+  "active": false,
+  "nodes": [
+    {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "name": "Mist REST Preview",
+      "type": "n8n-nodes-mist.mist",
+      "typeVersion": 1.1,
+      "position": [
+        250,
+        0
+      ],
+      "parameters": {
+        "scope": "constants",
+        "resource": "constants:definitions",
+        "operation": "listCountryCodes",
+        "executionMode": "preview",
+        "previewOutput": "both"
+      }
+    },
+    {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "name": "Inspect",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {}
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Mist REST Preview",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mist REST Preview": {
+      "main": [
+        [
+          {
+            "node": "Inspect",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

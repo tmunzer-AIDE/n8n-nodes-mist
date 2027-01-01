@@ -1,0 +1,530 @@
+{
+  "name": "Mist — Hostname bandwidth limits (Preview)",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "body-fields-trigger",
+      "name": "When clicking Execute workflow"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:wlans",
+        "operation": "createOrgWlan",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyField_createOrgWlan_ssid": "Staff",
+        "bodyFields_createOrgWlan": {
+          "app_limit": {
+            "enabled": true,
+            "wxtag_ids_selection": {
+              "entry": [
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001571",
+                    "cachedResultName": "Office Hosts"
+                  },
+                  "value": 1200
+                },
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001573",
+                    "cachedResultName": "Lab Hosts"
+                  },
+                  "value": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        260,
+        0
+      ],
+      "id": "preview-createOrgWlan",
+      "name": "Create Organization WLAN"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:wlans",
+        "operation": "updateOrgWlan",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "path_wlan_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000007",
+          "cachedResultName": "Corporate Wi-Fi"
+        },
+        "bodyField_updateOrgWlan_ssid": "Staff",
+        "bodyFields_updateOrgWlan": {
+          "app_limit": {
+            "enabled": true,
+            "wxtag_ids_selection": {
+              "entry": [
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001571",
+                    "cachedResultName": "Office Hosts"
+                  },
+                  "value": 1200
+                },
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001573",
+                    "cachedResultName": "Lab Hosts"
+                  },
+                  "value": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        520,
+        0
+      ],
+      "id": "preview-updateOrgWlan",
+      "name": "Update Organization WLAN"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:wlans",
+        "operation": "createSiteWlan",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "bodyField_createSiteWlan_ssid": "Staff",
+        "bodyFields_createSiteWlan": {
+          "app_limit": {
+            "enabled": true,
+            "wxtag_ids_selection": {
+              "entry": [
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001571",
+                    "cachedResultName": "Office Hosts"
+                  },
+                  "value": 1200
+                },
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001573",
+                    "cachedResultName": "Lab Hosts"
+                  },
+                  "value": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        780,
+        0
+      ],
+      "id": "preview-createSiteWlan",
+      "name": "Create Site WLAN"
+    },
+    {
+      "parameters": {
+        "scope": "sites",
+        "resource": "sites:wlans",
+        "operation": "updateSiteWlan",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_site_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000001",
+          "cachedResultName": "Paris Office"
+        },
+        "path_wlan_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000007",
+          "cachedResultName": "Corporate Wi-Fi"
+        },
+        "bodyField_updateSiteWlan_ssid": "Staff",
+        "bodyFields_updateSiteWlan": {
+          "app_limit": {
+            "enabled": true,
+            "wxtag_ids_selection": {
+              "entry": [
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001571",
+                    "cachedResultName": "Office Hosts"
+                  },
+                  "value": 1200
+                },
+                {
+                  "key": {
+                    "__rl": true,
+                    "mode": "list",
+                    "value": "00000000-0000-4000-8000-000000001573",
+                    "cachedResultName": "Lab Hosts"
+                  },
+                  "value": 300
+                }
+              ]
+            }
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "preview-updateSiteWlan",
+      "name": "Update Site WLAN"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:security-policies",
+        "operation": "createOrgSecPolicy",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "bodyFields_createOrgSecPolicy": {
+          "wlans": {
+            "entry": [
+              {
+                "ssid": "Staff",
+                "_optional": {
+                  "app_limit": {
+                    "enabled": true,
+                    "wxtag_ids_selection": {
+                      "entry": [
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001571",
+                            "cachedResultName": "Office Hosts"
+                          },
+                          "value": 1200
+                        },
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001573",
+                            "cachedResultName": "Lab Hosts"
+                          },
+                          "value": 300
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "ssid": "Guest",
+                "_optional": {
+                  "app_limit": {
+                    "enabled": true,
+                    "wxtag_ids_selection": {
+                      "entry": [
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001571",
+                            "cachedResultName": "Office Hosts"
+                          },
+                          "value": 600
+                        },
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001573",
+                            "cachedResultName": "Lab Hosts"
+                          },
+                          "value": 300
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1300,
+        0
+      ],
+      "id": "preview-createOrgSecPolicy",
+      "name": "Create Security Policy"
+    },
+    {
+      "parameters": {
+        "scope": "orgs",
+        "resource": "orgs:security-policies",
+        "operation": "updateOrgSecPolicy",
+        "allowLiveLookups": true,
+        "executionMode": "preview",
+        "bodyMode": "fields",
+        "path_org_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000004",
+          "cachedResultName": "Synthetic Organization"
+        },
+        "path_secpolicy_id": {
+          "__rl": true,
+          "mode": "list",
+          "value": "50000000-0000-4000-8000-000000000015",
+          "cachedResultName": "Paris Edge"
+        },
+        "bodyFields_updateOrgSecPolicy": {
+          "wlans": {
+            "entry": [
+              {
+                "ssid": "Staff",
+                "_optional": {
+                  "app_limit": {
+                    "enabled": true,
+                    "wxtag_ids_selection": {
+                      "entry": [
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001571",
+                            "cachedResultName": "Office Hosts"
+                          },
+                          "value": 1200
+                        },
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001573",
+                            "cachedResultName": "Lab Hosts"
+                          },
+                          "value": 300
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "ssid": "Guest",
+                "_optional": {
+                  "app_limit": {
+                    "enabled": true,
+                    "wxtag_ids_selection": {
+                      "entry": [
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001571",
+                            "cachedResultName": "Office Hosts"
+                          },
+                          "value": 600
+                        },
+                        {
+                          "key": {
+                            "__rl": true,
+                            "mode": "list",
+                            "value": "00000000-0000-4000-8000-000000001573",
+                            "cachedResultName": "Lab Hosts"
+                          },
+                          "value": 300
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "credentials": {
+        "mistTokenApi": {
+          "id": "mist-api-smoke-synthetic",
+          "name": "Mist — Isolated Synthetic API"
+        }
+      },
+      "type": "CUSTOM.mist",
+      "typeVersion": 1,
+      "position": [
+        1560,
+        0
+      ],
+      "id": "preview-updateOrgSecPolicy",
+      "name": "Update Security Policy"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": {
+      "main": [
+        [
+          {
+            "node": "Create Organization WLAN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Organization WLAN": {
+      "main": [
+        [
+          {
+            "node": "Update Organization WLAN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Organization WLAN": {
+      "main": [
+        [
+          {
+            "node": "Create Site WLAN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Site WLAN": {
+      "main": [
+        [
+          {
+            "node": "Update Site WLAN",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Site WLAN": {
+      "main": [
+        [
+          {
+            "node": "Create Security Policy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Security Policy": {
+      "main": [
+        [
+          {
+            "node": "Update Security Policy",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

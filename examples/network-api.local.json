@@ -1,0 +1,29 @@
+{
+  "name": "Mist network APIs — list and get",
+  "nodes": [
+    { "parameters": {}, "type": "n8n-nodes-base.manualTrigger", "typeVersion": 1, "position": [0, 0], "id": "network-api-trigger", "name": "When clicking Execute workflow" },
+    {
+      "parameters": {
+        "executionMode": "request", "scope": "orgs", "resource": "orgs:networks", "operation": "listOrgNetworks",
+        "path_org_id": { "__rl": true, "mode": "id", "value": "" }, "returnAll": true, "outputMode": "items"
+      },
+      "credentials": { "mistTokenApi": { "id": "mist-api-smoke-synthetic", "name": "Mist — Isolated Synthetic API" } },
+      "type": "CUSTOM.mist", "typeVersion": 1, "position": [240, 0], "id": "network-api-list", "name": "List Org Networks"
+    },
+    {
+      "parameters": {
+        "executionMode": "request", "scope": "orgs", "resource": "orgs:networks", "operation": "getOrgNetwork",
+        "path_org_id": { "__rl": true, "mode": "id", "value": "" },
+        "path_network_id": { "__rl": true, "mode": "id", "value": "={{ $json.id }}" }, "outputMode": "items"
+      },
+      "credentials": { "mistTokenApi": { "id": "mist-api-smoke-synthetic", "name": "Mist — Isolated Synthetic API" } },
+      "type": "CUSTOM.mist", "typeVersion": 1, "position": [480, 0], "id": "network-api-get", "name": "Get Each Network"
+    }
+  ],
+  "connections": {
+    "When clicking Execute workflow": { "main": [[{ "node": "List Org Networks", "type": "main", "index": 0 }]] },
+    "List Org Networks": { "main": [[{ "node": "Get Each Network", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "active": false
+}

@@ -1,0 +1,584 @@
+[
+  {
+    "operation": "countMspAuditLogs",
+    "path": "/api/v1/msps/{msp_id}/logs/count",
+    "searches": [],
+    "status": "unpaired"
+  },
+  {
+    "operation": "countMspsMarvisActions",
+    "path": "/api/v1/msps/{msp_id}/suggestion/count",
+    "searches": [],
+    "status": "unpaired"
+  },
+  {
+    "operation": "countMspTickets",
+    "path": "/api/v1/msps/{msp_id}/tickets/count",
+    "searches": [],
+    "status": "unpaired"
+  },
+  {
+    "operation": "countOrgAlarms",
+    "path": "/api/v1/orgs/{org_id}/alarms/count",
+    "searches": [
+      "searchOrgAlarms"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgAssetsByDistanceField",
+    "path": "/api/v1/orgs/{org_id}/stats/assets/count",
+    "searches": [
+      "searchOrgAssets"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgAuditLogs",
+    "path": "/api/v1/orgs/{org_id}/logs/count",
+    "searches": [
+      "listOrgAuditLogs"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgBgpStats",
+    "path": "/api/v1/orgs/{org_id}/stats/bgp_peers/count",
+    "searches": [
+      "searchOrgBgpStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgClientFingerprints",
+    "path": "/api/v1/orgs/{org_id}/insights/fingerprints/count",
+    "searches": [
+      "searchOrgClientFingerprints"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgDeviceEvents",
+    "path": "/api/v1/orgs/{org_id}/devices/events/count",
+    "searches": [
+      "searchOrgDeviceEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgDeviceLastConfigs",
+    "path": "/api/v1/orgs/{org_id}/devices/last_config/count",
+    "searches": [
+      "searchOrgDeviceLastConfigs"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgDevices",
+    "path": "/api/v1/orgs/{org_id}/devices/count",
+    "searches": [
+      "searchOrgDevices"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgGuestAuthorizations",
+    "path": "/api/v1/orgs/{org_id}/guests/count",
+    "searches": [
+      "searchOrgGuestAuthorization"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgInventory",
+    "path": "/api/v1/orgs/{org_id}/inventory/count",
+    "searches": [
+      "searchOrgInventory"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgJsiAssetsAndContracts",
+    "path": "/api/v1/orgs/{org_id}/jsi/inventory/count",
+    "searches": [
+      "searchOrgJsiAssetsAndContracts"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgJsiPbn",
+    "path": "/api/v1/orgs/{org_id}/jsi/pbn/count",
+    "searches": [
+      "searchOrgJsiPbn"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgJsiSirt",
+    "path": "/api/v1/orgs/{org_id}/jsi/sirt/count",
+    "searches": [
+      "searchOrgJsiSirt"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgMarvisClientEvents",
+    "path": "/api/v1/orgs/{org_id}/marvisclients/events/count",
+    "searches": [
+      "searchOrgMarvisClientEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgMarvisClientsStats",
+    "path": "/api/v1/orgs/{org_id}/stats/marvisclients/count",
+    "searches": [
+      "searchOrgMarvisClientsStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgMxEdges",
+    "path": "/api/v1/orgs/{org_id}/mxedges/count",
+    "searches": [
+      "searchOrgMxEdges"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgNacClientEvents",
+    "path": "/api/v1/orgs/{org_id}/nac_clients/events/count",
+    "searches": [
+      "searchOrgNacClientEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgNacClients",
+    "path": "/api/v1/orgs/{org_id}/nac_clients/count",
+    "searches": [
+      "searchOrgNacClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgOspfStats",
+    "path": "/api/v1/orgs/{org_id}/stats/ospf_peers/count",
+    "searches": [
+      "searchOrgOspfStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgOtherDeviceEvents",
+    "path": "/api/v1/orgs/{org_id}/otherdevices/events/count",
+    "searches": [
+      "searchOrgOtherDeviceEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgPeerPathStats",
+    "path": "/api/v1/orgs/{org_id}/stats/vpn_peers/count",
+    "searches": [
+      "searchOrgPeerPathStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgPskPortalLogs",
+    "path": "/api/v1/orgs/{org_id}/pskportals/logs/count",
+    "searches": [
+      "searchOrgPskPortalLogs"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgSiteMxEdgeEvents",
+    "path": "/api/v1/orgs/{org_id}/mxedges/events/count",
+    "searches": [
+      "searchOrgMistEdgeEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgSites",
+    "path": "/api/v1/orgs/{org_id}/sites/count",
+    "searches": [
+      "searchOrgSites"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgSwOrGwPorts",
+    "path": "/api/v1/orgs/{org_id}/stats/ports/count",
+    "searches": [
+      "searchOrgSwOrGwPorts"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgSystemEvents",
+    "path": "/api/v1/orgs/{org_id}/events/system/count",
+    "searches": [
+      "searchOrgSystemEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgTickets",
+    "path": "/api/v1/orgs/{org_id}/tickets/count",
+    "searches": [],
+    "status": "unpaired"
+  },
+  {
+    "operation": "countOrgTunnelsStats",
+    "path": "/api/v1/orgs/{org_id}/stats/tunnels/count",
+    "searches": [
+      "searchOrgTunnelsStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgUserMacs",
+    "path": "/api/v1/orgs/{org_id}/usermacs/count",
+    "searches": [
+      "searchOrgUserMacs"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgVars",
+    "path": "/api/v1/orgs/{org_id}/vars/count",
+    "searches": [
+      "searchOrgVars"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgVtepStats",
+    "path": "/api/v1/orgs/{org_id}/stats/vtep_peers/count",
+    "searches": [
+      "searchOrgVtepStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWanClientEvents",
+    "path": "/api/v1/orgs/{org_id}/wan_client/events/count",
+    "searches": [
+      "searchOrgWanClientEvents"
+    ],
+    "status": "corrected",
+    "requestPath": "/api/v1/orgs/{org_id}/wan_clients/events/count"
+  },
+  {
+    "operation": "countOrgWanClients",
+    "path": "/api/v1/orgs/{org_id}/wan_clients/count",
+    "searches": [
+      "searchOrgWanClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWebhooksDeliveries",
+    "path": "/api/v1/orgs/{org_id}/webhooks/{webhook_id}/events/count",
+    "searches": [
+      "searchOrgWebhooksDeliveries"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWiredClients",
+    "path": "/api/v1/orgs/{org_id}/wired_clients/count",
+    "searches": [
+      "searchOrgWiredClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWirelessClientEvents",
+    "path": "/api/v1/orgs/{org_id}/clients/events/count",
+    "searches": [
+      "searchOrgWirelessClientEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWirelessClients",
+    "path": "/api/v1/orgs/{org_id}/clients/count",
+    "searches": [
+      "searchOrgWirelessClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countOrgWirelessClientsSessions",
+    "path": "/api/v1/orgs/{org_id}/clients/sessions/count",
+    "searches": [
+      "searchOrgWirelessClientSessions"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteAlarms",
+    "path": "/api/v1/sites/{site_id}/alarms/count",
+    "searches": [
+      "searchSiteAlarms"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteApps",
+    "path": "/api/v1/sites/{site_id}/stats/apps/count",
+    "searches": [],
+    "status": "unpaired"
+  },
+  {
+    "operation": "countSiteAssets",
+    "path": "/api/v1/sites/{site_id}/stats/assets/count",
+    "searches": [
+      "searchSiteAssets"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteBgpStats",
+    "path": "/api/v1/sites/{site_id}/stats/bgp_peers/count",
+    "searches": [
+      "searchSiteBgpStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteCalls",
+    "path": "/api/v1/sites/{site_id}/stats/calls/count",
+    "searches": [
+      "searchSiteCalls"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteDeviceConfigHistory",
+    "path": "/api/v1/sites/{site_id}/devices/config_history/count",
+    "searches": [
+      "searchSiteDeviceConfigHistory"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteDeviceEvents",
+    "path": "/api/v1/sites/{site_id}/devices/events/count",
+    "searches": [
+      "searchSiteDeviceEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteDeviceLastConfig",
+    "path": "/api/v1/sites/{site_id}/devices/last_config/count",
+    "searches": [
+      "searchSiteDeviceLastConfigs"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteDevices",
+    "path": "/api/v1/sites/{site_id}/devices/count",
+    "searches": [
+      "searchSiteDevices"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteDiscoveredSwitches",
+    "path": "/api/v1/sites/{site_id}/stats/discovered_switches/count",
+    "searches": [
+      "searchSiteDiscoveredSwitches"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteGuestAuthorizations",
+    "path": "/api/v1/sites/{site_id}/guests/count",
+    "searches": [
+      "searchSiteGuestAuthorization"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteIotEndpoints",
+    "path": "/api/v1/sites/{site_id}/iotendpoints/count",
+    "searches": [
+      "searchSiteIotEndpoints"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteMarvisConfigActions",
+    "path": "/api/v1/sites/{site_id}/marvis_configs/count",
+    "searches": [
+      "searchSiteMarvisConfigActions"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteMxEdgeEvents",
+    "path": "/api/v1/sites/{site_id}/mxedges/events/count",
+    "searches": [
+      "searchSiteMistEdgeEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteNacClientEvents",
+    "path": "/api/v1/sites/{site_id}/nac_clients/events/count",
+    "searches": [
+      "searchSiteNacClientEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteNacClients",
+    "path": "/api/v1/sites/{site_id}/nac_clients/count",
+    "searches": [
+      "searchSiteNacClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteOspfStats",
+    "path": "/api/v1/sites/{site_id}/stats/ospf_peers/count",
+    "searches": [
+      "searchSiteOspfStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteOtherDeviceEvents",
+    "path": "/api/v1/sites/{site_id}/otherdevices/events/count",
+    "searches": [
+      "searchSiteOtherDeviceEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteRogueEvents",
+    "path": "/api/v1/sites/{site_id}/rogues/events/count",
+    "searches": [
+      "searchSiteRogueEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteServicePathEvents",
+    "path": "/api/v1/sites/{site_id}/services/events/count",
+    "searches": [
+      "searchSiteServicePathEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteSkyatpEvents",
+    "path": "/api/v1/sites/{site_id}/skyatp/events/count",
+    "searches": [
+      "searchSiteSkyatpEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteSwOrGwPorts",
+    "path": "/api/v1/sites/{site_id}/stats/ports/count",
+    "searches": [
+      "searchSiteSwOrGwPorts"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteSystemEvents",
+    "path": "/api/v1/sites/{site_id}/events/system/count",
+    "searches": [
+      "searchSiteSystemEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteVtepStats",
+    "path": "/api/v1/sites/{site_id}/stats/vtep_peers/count",
+    "searches": [
+      "searchSiteVtepStats"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWanClientEvents",
+    "path": "/api/v1/sites/{site_id}/wan_client/events/count",
+    "searches": [
+      "searchSiteWanClientEvents"
+    ],
+    "status": "corrected",
+    "requestPath": "/api/v1/sites/{site_id}/wan_clients/events/count"
+  },
+  {
+    "operation": "countSiteWanClients",
+    "path": "/api/v1/sites/{site_id}/wan_clients/count",
+    "searches": [
+      "searchSiteWanClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWanUsage",
+    "path": "/api/v1/sites/{site_id}/wan_usages/count",
+    "searches": [
+      "searchSiteWanUsage"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWebhooksDeliveries",
+    "path": "/api/v1/sites/{site_id}/webhooks/{webhook_id}/events/count",
+    "searches": [
+      "searchSiteWebhooksDeliveries"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWiredClients",
+    "path": "/api/v1/sites/{site_id}/wired_clients/count",
+    "searches": [
+      "searchSiteWiredClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWirelessClientEvents",
+    "path": "/api/v1/sites/{site_id}/clients/events/count",
+    "searches": [
+      "searchSiteWirelessClientEvents"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWirelessClients",
+    "path": "/api/v1/sites/{site_id}/clients/count",
+    "searches": [
+      "searchSiteWirelessClients"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteWirelessClientSessions",
+    "path": "/api/v1/sites/{site_id}/clients/sessions/count",
+    "searches": [
+      "searchSiteWirelessClientSessions"
+    ],
+    "status": "exact"
+  },
+  {
+    "operation": "countSiteZoneSessions",
+    "path": "/api/v1/sites/{site_id}/{zone_type}/count",
+    "searches": [],
+    "status": "unpaired"
+  }
+]
